@@ -35,6 +35,7 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
 
 Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örneklem küçük (3 video), yön gösterir.
 **Sahip hedefi (30 Kasım):** video başına ~100 bin izlenme. vidIQ ile 100 bin+ alan küçük kanal "what if" Shorts'ları incelendi (20 örnek, 2,6–46 bin abone, 130 bin–3,7 M izlenme). Ortak noktalar: 3D uzay simülasyonu/CG görüntü, gündelik ve görsel felaket konusu (Ay yaklaşırsa, cebinde kara delik 5 saniye), 20–26 sn, emoji'li kısa başlık. Bizimkiler: bilimsel grafik ve fotoğraf, akademik konu.
+**Gelir tahmini (vidIQ, 30 Kasım, ABD/eğitim, kanal gelir ortaklığındaysa):** 100 bin izlenmelik Short 7–19 $; 100 bin izlenmelik uzun video 205–547 $; Space Journey'nin 2,4 M'lik Short'u 113–301 $. Gelir ortaklığı şartı: 1.000 abone + 90 günde 10 M Shorts izlenmesi (günde ~110 bin). Şu an gelir 0.
 **Sıradaki:** sahip görüntü kaynağını seçer (3D simülasyon / yapay zeka video / stok). Sonra aynı yöntemle 3 videoluk test.
 Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
