@@ -39,7 +39,10 @@ Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örn
 **Bulgu (30 Kasım):** NASA video kütüphanesi zaten hatta bağlı; fark görüntüde değil formatta. Rakip kapaklar: tek dramatik YZ görseli, üstte beyaz "POV:" kutusu, her sahnede dev rakam, müzik, seslendirme yok.
 **Prototip:** "POV: The Moon keeps getting closer..." 20,5 sn, 4 YZ görseli (gpt_image_2_6, vidIQ) + YZ müzik, ffmpeg ile birleştirildi. Rakamlar: gelgit kuvveti 1/d³ (192.000 km → 8×, 50.000 km → ~454×), Roche sınırı ~18.000 km (akışkan yaklaşımı). vidIQ kredisi: 73 harcandı, 42 kaldı (19 Aralık'ta yenilenir).
 **Prototip v2 (30 Kasım):** açılışta parçalanan Ay (1,3 sn), sonra 384.400 → 18.000 km geri sayımı, 7 sahne ~3 sn, sert kesmeler, beyaz kutu kaldırıldı (başlık yalnızca açılış ve kapanışta), sonda "Earth gets a ring" (döngü açılışa bağlanır). 6 görsel. Kurgu betiği: `scripts/prototypes/pov-moon-v2.sh`. vidIQ kredisi: 18 kaldı.
-**Sıradaki:** sahip v2'yi izler. Beğenirse: üretim için görsel API anahtarı (video başına ~0,2–1 $ tahmini) ve 3 videoluk test (ölçüt: biri 7 günde 50 bin+).
+**Karar (30 Kasım):** sahip v2'yi onayladı, otomatik yayın istedi; 3 videoluk POV testi (ölçüt: biri 7 günde 50 bin+; erken net sonuçta erken değerlendirme).
+- PR #523: elle başlatılan `upload-prepared-short.yml`; `media/prepared-shorts` dalındaki hazır MP4'ü 21:00 slotuna yükler. Sahip birleştirince önce dry run, sonra yükleme.
+- Video 2–3 (Dünya hızlanırsa, Güneş yok olursa) için görsel kaynağı sahipte: görsel API anahtarı / vidIQ ek kredi / 19 Aralık.
+Eski not: sahip v2'yi izler. Beğenirse: üretim için görsel API anahtarı (video başına ~0,2–1 $ tahmini) ve 3 videoluk test (ölçüt: biri 7 günde 50 bin+).
 Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
