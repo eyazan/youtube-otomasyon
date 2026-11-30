@@ -34,7 +34,9 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
 | Hiç yağmur yağmasa (UQmcPc4keRo) | 25 Kas | 5 | 1.255 | 7 |
 
 Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örneklem küçük (3 video), yön gösterir.
-**Sıradaki:** stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
+**Sahip hedefi (30 Kasım):** video başına ~100 bin izlenme. vidIQ ile 100 bin+ alan küçük kanal "what if" Shorts'ları incelendi (20 örnek, 2,6–46 bin abone, 130 bin–3,7 M izlenme). Ortak noktalar: 3D uzay simülasyonu/CG görüntü, gündelik ve görsel felaket konusu (Ay yaklaşırsa, cebinde kara delik 5 saniye), 20–26 sn, emoji'li kısa başlık. Bizimkiler: bilimsel grafik ve fotoğraf, akademik konu.
+**Sıradaki:** sahip görüntü kaynağını seçer (3D simülasyon / yapay zeka video / stok). Sonra aynı yöntemle 3 videoluk test.
+Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
 - `tests/js/ib-premium.test.js` "IB readiness" testi ana dalda da başarısız (IB-OTH-020 artık hazır değil; durum verisi kayması). Bu değişiklikle ilgisi yok.
