@@ -38,7 +38,8 @@ Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örn
 **Gelir tahmini (vidIQ, 30 Kasım, ABD/eğitim, kanal gelir ortaklığındaysa):** 100 bin izlenmelik Short 7–19 $; 100 bin izlenmelik uzun video 205–547 $; Space Journey'nin 2,4 M'lik Short'u 113–301 $. Gelir ortaklığı şartı: 1.000 abone + 90 günde 10 M Shorts izlenmesi (günde ~110 bin). Şu an gelir 0.
 **Bulgu (30 Kasım):** NASA video kütüphanesi zaten hatta bağlı; fark görüntüde değil formatta. Rakip kapaklar: tek dramatik YZ görseli, üstte beyaz "POV:" kutusu, her sahnede dev rakam, müzik, seslendirme yok.
 **Prototip:** "POV: The Moon keeps getting closer..." 20,5 sn, 4 YZ görseli (gpt_image_2_6, vidIQ) + YZ müzik, ffmpeg ile birleştirildi. Rakamlar: gelgit kuvveti 1/d³ (192.000 km → 8×, 50.000 km → ~454×), Roche sınırı ~18.000 km (akışkan yaklaşımı). vidIQ kredisi: 73 harcandı, 42 kaldı (19 Aralık'ta yenilenir).
-**Sıradaki:** sahip prototipi izler. Beğenirse: üretim için görsel API anahtarı (video başına ~0,2–1 $ tahmini) ve 3 videoluk test (ölçüt: biri 7 günde 50 bin+).
+**Prototip v2 (30 Kasım):** açılışta parçalanan Ay (1,3 sn), sonra 384.400 → 18.000 km geri sayımı, 7 sahne ~3 sn, sert kesmeler, beyaz kutu kaldırıldı (başlık yalnızca açılış ve kapanışta), sonda "Earth gets a ring" (döngü açılışa bağlanır). 6 görsel. Kurgu betiği: `scripts/prototypes/pov-moon-v2.sh`. vidIQ kredisi: 18 kaldı.
+**Sıradaki:** sahip v2'yi izler. Beğenirse: üretim için görsel API anahtarı (video başına ~0,2–1 $ tahmini) ve 3 videoluk test (ölçüt: biri 7 günde 50 bin+).
 Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
