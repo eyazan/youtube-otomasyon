@@ -36,7 +36,9 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
 Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örneklem küçük (3 video), yön gösterir.
 **Sahip hedefi (30 Kasım):** video başına ~100 bin izlenme. vidIQ ile 100 bin+ alan küçük kanal "what if" Shorts'ları incelendi (20 örnek, 2,6–46 bin abone, 130 bin–3,7 M izlenme). Ortak noktalar: 3D uzay simülasyonu/CG görüntü, gündelik ve görsel felaket konusu (Ay yaklaşırsa, cebinde kara delik 5 saniye), 20–26 sn, emoji'li kısa başlık. Bizimkiler: bilimsel grafik ve fotoğraf, akademik konu.
 **Gelir tahmini (vidIQ, 30 Kasım, ABD/eğitim, kanal gelir ortaklığındaysa):** 100 bin izlenmelik Short 7–19 $; 100 bin izlenmelik uzun video 205–547 $; Space Journey'nin 2,4 M'lik Short'u 113–301 $. Gelir ortaklığı şartı: 1.000 abone + 90 günde 10 M Shorts izlenmesi (günde ~110 bin). Şu an gelir 0.
-**Sıradaki:** sahip görüntü kaynağını seçer (3D simülasyon / yapay zeka video / stok). Sonra aynı yöntemle 3 videoluk test.
+**Bulgu (30 Kasım):** NASA video kütüphanesi zaten hatta bağlı; fark görüntüde değil formatta. Rakip kapaklar: tek dramatik YZ görseli, üstte beyaz "POV:" kutusu, her sahnede dev rakam, müzik, seslendirme yok.
+**Prototip:** "POV: The Moon keeps getting closer..." 20,5 sn, 4 YZ görseli (gpt_image_2_6, vidIQ) + YZ müzik, ffmpeg ile birleştirildi. Rakamlar: gelgit kuvveti 1/d³ (192.000 km → 8×, 50.000 km → ~454×), Roche sınırı ~18.000 km (akışkan yaklaşımı). vidIQ kredisi: 73 harcandı, 42 kaldı (19 Aralık'ta yenilenir).
+**Sıradaki:** sahip prototipi izler. Beğenirse: üretim için görsel API anahtarı (video başına ~0,2–1 $ tahmini) ve 3 videoluk test (ölçüt: biri 7 günde 50 bin+).
 Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
