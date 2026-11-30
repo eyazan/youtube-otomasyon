@@ -1,4 +1,4 @@
-# STATUS — 2026-11-22 (son şans testi yayında)
+# STATUS — 2026-11-30 (son şans testi olumlu)
 
 Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stages.json`, `premium/approvals/`), üretim çalışması günlükleri (14–15 Kasım), herkese açık izlenmeler (vidIQ, 15 Kasım).
 
@@ -25,16 +25,16 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
 - PR #411 ve #416 açık. Dört videonun sahip onayı bekliyor (`docs/review/final-2026-11-04/`). Studio düzeltmeleri yapılmadı.
 
 ## Sıradaki TEK adım
-**Son şans testi başladı (22 Kasım).** PR #491 birleşti, `IB_PREMIUM_PUBLISH=0`. 3 stok IB videosu yüklendi, otomatik yayın 21:00 TR:
+**Son şans testi: OLUMLU (30 Kasım, vidIQ, herkese açık sayılar).** Karar kuralı (en az 2 video 400+) 7. günden önce karşılandı; izlenme geri düşmediği için sonuç değişmez.
 
-| Yayın | Konu | Video |
-|---|---|---|
-| 23 Kasım | IB-EAR-071 Atlantik akıntısı | https://youtu.be/h3v8MvQS-ZU |
-| 24 Kasım | IB-EAR-029 Antarktika buz örtüsü | https://youtu.be/in0IM-aEs3A |
-| 25 Kasım | IB-EAR-049 Hiç yağmur yağmasa | https://youtu.be/UQmcPc4keRo |
+| Video | Yayın | Gün | İzlenme | Beğeni |
+|---|---|---|---|---|
+| Atlantik akıntısı (h3v8MvQS-ZU) | 23 Kas | 7 | 433 | 2 |
+| Antarktika buzu (in0IM-aEs3A) | 24 Kas | 6 | 895 | 9 |
+| Hiç yağmur yağmasa (UQmcPc4keRo) | 25 Kas | 5 | 1.255 | 7 |
 
-IB-SPA-006 ve IB-EAR-086 yayından önce hazırlık eşiğine takıldı (viral puanı 74 < 75), yerlerine yukarıdakiler girdi.
-**2 Aralık:** her videonun 7. gün izlenmesi okunur. En az 2'si 400+ → devam. Üçü de 150 altı → dur. Arada → bir tur daha. O güne kadar yeni geliştirme yok.
+Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örneklem küçük (3 video), yön gösterir.
+**Sıradaki:** stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
 - `tests/js/ib-premium.test.js` "IB readiness" testi ana dalda da başarısız (IB-OTH-020 artık hazır değil; durum verisi kayması). Bu değişiklikle ilgisi yok.
