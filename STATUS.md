@@ -41,6 +41,7 @@ Kıyas: animasyonlu dönemin son IB videoları 6, 14, 81, 137, 284 izlenme. Örn
 **Prototip v2 (30 Kasım):** açılışta parçalanan Ay (1,3 sn), sonra 384.400 → 18.000 km geri sayımı, 7 sahne ~3 sn, sert kesmeler, beyaz kutu kaldırıldı (başlık yalnızca açılış ve kapanışta), sonda "Earth gets a ring" (döngü açılışa bağlanır). 6 görsel. Kurgu betiği: `scripts/prototypes/pov-moon-v2.sh`. vidIQ kredisi: 18 kaldı.
 **Karar (30 Kasım):** sahip v2'yi onayladı, otomatik yayın istedi; 3 videoluk POV testi (ölçüt: biri 7 günde 50 bin+; erken net sonuçta erken değerlendirme).
 - **Karar (1 Aralık):** test tek videoyla. 4 Aralık erken kontrol, 8 Aralık 7. gün kararı (hatırlatmalar kurulu). 50 bin+ → otomasyon; daha azı → 19 Aralık'ta vidIQ kredisi yenilenince 2 video daha (bedava).
+- **2 Aralık ölçümü (vidIQ):** stok testi kesinleşti (Atlantik 433, Antarktika 896, Yağmur 1.255; üçü de 400+, 1 Aralık'tan beri artış yok). Ay videosu 24 saatte 46 izlenme, 3 beğeni, 1 yorum (beğeni oranı %6,5; stoklar %0,6–1).
 - **Video 1 yüklendi:** https://youtu.be/f5Izmudy48c "What If the Moon Kept Getting Closer? 🌕💀", yayın 1 Aralık 21:00 TR (#524 birleşti, run 46577862106).
 - 1 Aralık: #523 birleşti. Deneme çalıştırması temizdi (1 Aralık 21:00 slotu), gerçek çalıştırma hiçbir şey yüklemeden durdu (sonraki kalite kontrolü). Düzeltme PR #524; sahip birleştirince Ay videosu yüklenir.
 - PR #523: elle başlatılan `upload-prepared-short.yml`; `media/prepared-shorts` dalındaki hazır MP4'ü 21:00 slotuna yükler. Sahip birleştirince önce dry run, sonra yükleme.
