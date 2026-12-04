@@ -48,7 +48,7 @@ async function channelStats(yt, ids) {
   const out = {};
   for (const c of chunk([...new Set(ids)], 50)) {
     const r = await yt.call("channels", { part: "snippet,statistics,contentDetails", id: c.join(",") });
-    for (const it of r.items || []) out[it.id] = { id: it.id, name: it.snippet.title, subscribers: it.statistics.hiddenSubscriberCount ? null : Number(it.statistics.subscriberCount), uploads: it.contentDetails.relatedPlaylists.uploads };
+    for (const it of r.items || []) out[it.id] = { id: it.id, name: it.snippet.title, subscribers: it.statistics.hiddenSubscriberCount ? null : Number(it.statistics.subscriberCount), uploads: it.contentDetails.relatedPlaylists.uploads, createdAt: it.snippet.publishedAt || null, videoCount: it.statistics.videoCount == null ? null : Number(it.statistics.videoCount) };
   }
   return out;
 }
@@ -97,6 +97,7 @@ async function collect(config, options = {}) {
   try {
     const { resolved, unresolved } = await resolveHandles(yt, referenceHandles(config));
     report.unresolvedHandles = unresolved; resolved.forEach((id) => channelIds.add(id));
+    (config.referenceChannelIds || []).forEach((id) => channelIds.add(id));
     outer: for (const days of config.windowsDays || [30]) {
       for (const q of config.queries || []) {
         if (yt.used + COST.search > yt.budget - (config.reserveUnits || 500)) { report.stoppedEarly = `search stopped to keep ${config.reserveUnits || 500} units for channel baselines (used ${yt.used}/${yt.budget})`; break outer; }
@@ -111,7 +112,7 @@ async function collect(config, options = {}) {
   for (const [id, st] of Object.entries(stats)) {
     try {
       const vids = await recentVideos(yt, st.uploads, config.baselineVideos || 25);
-      channels.push({ id, name: st.name, subscribers: st.subscribers, videos: vids.filter((v) => v.durationIso !== "P0D").map(({ durationIso, channelId, ...v }) => ({ ...v, durationSec: isoSeconds(durationIso) })) });
+      channels.push({ id, name: st.name, subscribers: st.subscribers, createdAt: st.createdAt, videoCount: st.videoCount, videos: vids.filter((v) => v.durationIso !== "P0D").map(({ durationIso, channelId, ...v }) => ({ ...v, durationSec: isoSeconds(durationIso) })) });
     } catch (e) { report.notes.push(`${st.name}: ${e.message}`); if (e.code === "BUDGET") { report.stoppedEarly = e.message; break; } }
   }
   return { snapshot: { fetchedAt: new Date(now).toISOString(), source: "youtube-data-api-v3", channels }, report: { ...report, channelsCollected: channels.length, quotaUsed: yt.used, quotaBudget: yt.budget } };

@@ -59,7 +59,17 @@ jobs:
           else
             node scripts/intel/collect-competitors.js --channel "$CHANNEL" --auth oauth --budget 1500
           fi
+      - name: Print snapshot (study branch)
+        run: |
+          F=$(ls -t channels/impossible-brief/intel/reference-snapshot-*.json | head -1)
+          node -e '
+          const s = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
+          for (const c of s.channels) {
+            console.log(["CH", c.id, c.name, c.subscribers, c.createdAt, c.videoCount, c.videos.length].join("|"));
+            for (const v of c.videos) console.log(["V", c.id, v.id, v.views, v.likes, v.comments, v.durationSec, v.publishedAt, v.title.replace(/[|\n]/g, " ")].join("|"));
+          }' "$F"
       - name: Commit insight records
+        continue-on-error: true
         env:
           CHANNEL: ${{ inputs.channel }}
         run: |
