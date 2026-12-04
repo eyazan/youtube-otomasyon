@@ -1,0 +1,40 @@
+name: Gemini image probe (POV prototype)
+
+# Prototype branch only. Lists the image models GEMINI_API_KEY can reach and generates the first N prompts of
+# media-gen/planets-prompts.json into media-gen/out/, committed back to this branch. Runs on a push to this branch
+# that touches the prompts or this file, or manually. Nothing is uploaded to YouTube.
+on:
+  push:
+    branches: [claude/pov-planets]
+    paths: [media-gen/planets-prompts.json, media-gen/count.txt, .github/workflows/gemini-image-probe.yml, scripts/prototypes/gemini-images.js]
+  workflow_dispatch:
+
+concurrency:
+  group: gemini-image-probe
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generate images
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/prototypes/gemini-images.js media-gen/planets-prompts.json media-gen/out "$(cat media-gen/count.txt)"
+      - name: Commit images
+        if: always()
+        run: |
+          git config user.name "gemini-image-probe"
+          git config user.email "actions@users.noreply.github.com"
+          git add media-gen/out || true
+          if git diff --cached --quiet; then echo "no images"; exit 0; fi
+          git commit -q -m "media: generated POV images"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
