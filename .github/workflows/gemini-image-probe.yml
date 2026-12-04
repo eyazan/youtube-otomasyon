@@ -6,7 +6,7 @@ name: Gemini image probe (POV prototype)
 on:
   push:
     branches: [claude/pov-planets]
-    paths: [media-gen/planets-prompts.json, media-gen/count.txt, .github/workflows/gemini-image-probe.yml, scripts/prototypes/gemini-images.js]
+    paths: [media-gen/planets-prompts.json, media-gen/count.txt, media-gen/model.txt, .github/workflows/gemini-image-probe.yml, scripts/prototypes/gemini-images.js]
   workflow_dispatch:
 
 concurrency:
@@ -28,7 +28,7 @@ jobs:
       - name: Generate images
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/prototypes/gemini-images.js media-gen/planets-prompts.json media-gen/out "$(cat media-gen/count.txt)"
+        run: node scripts/prototypes/gemini-images.js media-gen/planets-prompts.json media-gen/out "$(cat media-gen/count.txt)" "$(cat media-gen/model.txt)"
       - name: Commit images
         if: always()
         run: |
