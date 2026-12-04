@@ -2,24 +2,24 @@
   "channel": "impossible-brief",
   "status": "sample-floor-met",
   "minimumSample": 5,
-  "sampleSize": 25,
+  "sampleSize": 26,
   "learnedRules": [
     {
       "key": "hookType",
       "value": "number-or-countdown",
       "weakValue": "statement",
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "number-or-countdown",
           "sample": 21,
-          "averagePercentageViewed": 73.13
+          "averagePercentageViewed": 72.95
         },
         {
           "value": "statement",
-          "sample": 4,
-          "averagePercentageViewed": 61.48
+          "sample": 5,
+          "averagePercentageViewed": 62.09
         }
       ]
     },
@@ -27,18 +27,23 @@
       "key": "durationRange",
       "value": "25-35s",
       "weakValue": "over-35s",
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "25-35s",
           "sample": 22,
-          "averagePercentageViewed": 71.36
+          "averagePercentageViewed": 71.2
         },
         {
           "value": "over-35s",
           "sample": 3,
           "averagePercentageViewed": 70.54
+        },
+        {
+          "value": "under-25s",
+          "sample": 1,
+          "averagePercentageViewed": 64.55
         }
       ]
     },
@@ -46,7 +51,7 @@
       "key": "secondBeat",
       "value": "context",
       "weakValue": "technical",
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
@@ -57,7 +62,7 @@
         {
           "value": "context",
           "sample": 22,
-          "averagePercentageViewed": 70.36
+          "averagePercentageViewed": 70.2
         },
         {
           "value": "technical",
@@ -70,7 +75,7 @@
       "key": "visualChangeFrequency",
       "value": null,
       "weakValue": null,
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "INSUFFICIENT_DATA",
       "aggregates": []
     },
@@ -78,13 +83,13 @@
       "key": "questionStyle",
       "value": "question",
       "weakValue": null,
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "question",
-          "sample": 25,
-          "averagePercentageViewed": 71.26
+          "sample": 26,
+          "averagePercentageViewed": 70.86
         }
       ]
     },
@@ -92,7 +97,7 @@
       "key": "category",
       "value": "EARTH",
       "weakValue": "OTHER",
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
@@ -108,7 +113,7 @@
         {
           "value": "SPACE",
           "sample": 5,
-          "averagePercentageViewed": 71.43
+          "averagePercentageViewed": 70.7
         },
         {
           "value": "HUMAN",
@@ -136,17 +141,17 @@
       "key": "ctaStyle",
       "value": "optional curiosity bridge after the scientific payoff",
       "weakValue": null,
-      "evidenceVideos": 25,
+      "evidenceVideos": 26,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "optional curiosity bridge after the scientific payoff",
-          "sample": 25,
-          "averagePercentageViewed": 71.26
+          "sample": 26,
+          "averagePercentageViewed": 70.86
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-04T17:08:47.861Z",
+  "lastUpdated": "2026-12-04T18:10:43.166Z",
   "caveat": "Observed associations only; topic, timing and packaging can confound retention. No causal claim."
 }

@@ -7,11 +7,21 @@ https://youtu.be/f5Izmudy48c
 | Checkpoint | Collected | Views | Likes | Comments | Avg % viewed | Subs (net) | Top traffic |
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-03 | 85 | 4 | 1 | — | — |  |
+| 3d | 2026-12-04 | 213 | 9 | 1 | 64.55 | 0 | Shorts feed 100% |
 
-## Diagnosis at 1d
+## Diagnosis at 3d
 
-- **INSUFFICIENT_DATA** (high) — 85 views after 2 days — too early/small for rate-based conclusions.
+- **HEALTHY** (low) — No problem pattern detected with available data.
 
 ## Suggested interventions
 
-- INSUFFICIENT DATA → no intervention; wait for the next checkpoint.
+- HEALTHY → no action.
+
+## First major observed retention drop
+
+- Timestamp: 12s; magnitude: 30 percentage points.
+- Active sentence: unavailable
+- Visual type: unavailable
+- This is an observed alignment, not proof that the sentence or visual caused the drop.
+
+Views gained between 1d and 3d: 128.

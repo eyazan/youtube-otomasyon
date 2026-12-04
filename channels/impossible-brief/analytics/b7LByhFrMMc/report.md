@@ -10,8 +10,9 @@ https://youtu.be/b7LByhFrMMc
 | 3d | 2026-11-07 | 133 | 7 | 1 | 115.33 | 0 | Shorts feed 99%, Search 1% |
 | 7d | 2026-11-11 | 134 | 7 | 1 | — | — | unavailable |
 | 14d | 2026-11-18 | 135 | 7 | 1 | 118.31 | 0 | Shorts feed 94%, Search 6% |
+| 30d | 2026-12-04 | 137 | 7 | 1 | 114.65 | 0 | Shorts feed 93%, Search 7% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
 - **LOW_IMPRESSIONS_GOOD_RETENTION** (low) — Good retention with low reach (impressions unavailable — views used as a proxy).
 
@@ -21,9 +22,9 @@ https://youtu.be/b7LByhFrMMc
 
 ## First major observed retention drop
 
-- Timestamp: 5s; magnitude: 12 percentage points.
+- Timestamp: 2s; magnitude: 12 percentage points.
 - Active sentence: Earth and Venus side by side to scale
 - Visual type: AI-GENERATED VISUAL
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 7d and 14d: 1.
+Views gained between 14d and 30d: 2.
