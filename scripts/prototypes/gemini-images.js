@@ -49,6 +49,9 @@ async function generate(model, prompt, file) {
 
 async function main([promptsFile, outDir, count = "1", modelArg] = process.argv.slice(2)) {
   if (!KEY) { console.error("GEMINI_API_KEY is not set"); return 2; }
+  // Hard spend guard: at most MAX_IMAGES paid image requests per run, whatever count.txt says.
+  const MAX_IMAGES = 12;
+  if (!(Number(count) >= 1 && Number(count) <= MAX_IMAGES)) { console.error(`count ${count} refused: 1..${MAX_IMAGES} images per run`); return 4; }
   const models = await imageModels();
   console.log("image-capable models:"); for (const m of models) console.log(`  ${m.name}  [${m.methods.join(", ")}]`);
   const candidates = models.filter((m) => m.methods.includes("generateContent"));
