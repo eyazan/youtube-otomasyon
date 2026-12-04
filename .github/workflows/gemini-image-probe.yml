@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "gemini-image-probe"
           git config user.email "actions@users.noreply.github.com"
-          git add media-gen/out || true
+          git add -f media-gen/out || true
           if git diff --cached --quiet; then echo "no images"; exit 0; fi
           git commit -q -m "media: generated POV images"
           git push -q origin "HEAD:${GITHUB_REF_NAME}"
