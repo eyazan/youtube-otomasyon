@@ -36,8 +36,10 @@ async function imageModels() {
 
 async function generate(model, prompt, file) {
   const base = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { responseModalities: ["IMAGE"] } };
-  let r = await request("POST", `/v1beta/${model}:generateContent`, { ...base, generationConfig: { ...base.generationConfig, imageConfig: { aspectRatio: "9:16" } } });
-  if (r.status === 400) r = await request("POST", `/v1beta/${model}:generateContent`, base); // model without imageConfig
+  // 2K vertical first (pro image models), then 9:16 at the default size, then the model's defaults
+  let r = await request("POST", `/v1beta/${model}:generateContent`, { ...base, generationConfig: { ...base.generationConfig, imageConfig: { aspectRatio: "9:16", imageSize: "2K" } } });
+  if (r.status === 400) r = await request("POST", `/v1beta/${model}:generateContent`, { ...base, generationConfig: { ...base.generationConfig, imageConfig: { aspectRatio: "9:16" } } });
+  if (r.status === 400) r = await request("POST", `/v1beta/${model}:generateContent`, base);
   if (r.status !== 200) return { ok: false, status: r.status, error: (r.json && r.json.error && r.json.error.message) || r.text.slice(0, 300) };
   const parts = ((((r.json.candidates || [])[0] || {}).content || {}).parts) || [];
   const img = parts.find((p) => p.inlineData && /^image\//.test(p.inlineData.mimeType || ""));
