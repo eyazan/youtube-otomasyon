@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-04T16:59:21.778Z",
+  "generatedAt": "2026-12-04T23:54:53.056Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -9,9 +9,9 @@
       "mode": "adaptive",
       "publishedVideos": 51,
       "performanceRows": 51,
-      "diagnosisRows": 321,
+      "diagnosisRows": 324,
       "learning": {
-        "updatedAt": "2026-12-04T16:59:17.249Z",
+        "updatedAt": "2026-12-04T23:54:48.590Z",
         "sampleSize": 50,
         "status": "adaptive",
         "observations": 35,
@@ -80,20 +80,6 @@
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
           {
-            "videoId": "FjZmNkYO3RU",
-            "label": "48h",
-            "scheduledHours": 48,
-            "collectedAgeHours": 55.91,
-            "driftHours": 7.91
-          },
-          {
-            "videoId": "n-H4LJkvT1Q",
-            "label": "6h",
-            "scheduledHours": 6,
-            "collectedAgeHours": 19.15,
-            "driftHours": 13.15
-          },
-          {
             "videoId": "n-H4LJkvT1Q",
             "label": "14d",
             "scheduledHours": 336,
@@ -129,6 +115,13 @@
             "driftHours": 12.9
           },
           {
+            "videoId": "OCpJYOYxnjQ",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 19.11,
+            "driftHours": 13.11
+          },
+          {
             "videoId": "qeDBpK7-14E",
             "label": "6h",
             "scheduledHours": 6,
@@ -143,11 +136,18 @@
             "driftHours": 13.01
           },
           {
-            "videoId": "OCpJYOYxnjQ",
+            "videoId": "ZMUBp0hfJLk",
             "label": "6h",
             "scheduledHours": 6,
-            "collectedAgeHours": 19.11,
-            "driftHours": 13.11
+            "collectedAgeHours": 19.13,
+            "driftHours": 13.13
+          },
+          {
+            "videoId": "A-IgHh6J_ZU",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 19.2,
+            "driftHours": 13.2
           }
         ]
       },
@@ -160,9 +160,9 @@
       "mode": "adaptive",
       "publishedVideos": 28,
       "performanceRows": 27,
-      "diagnosisRows": 183,
+      "diagnosisRows": 184,
       "learning": {
-        "updatedAt": "2026-12-04T16:59:18.419Z",
+        "updatedAt": "2026-12-04T23:54:49.686Z",
         "sampleSize": 26,
         "status": "adaptive",
         "observations": 31,
@@ -232,13 +232,6 @@
         "examples": [
           {
             "videoId": "x5VVXKhOhMQ",
-            "label": "12h",
-            "scheduledHours": 12,
-            "collectedAgeHours": 17.4,
-            "driftHours": 5.4
-          },
-          {
-            "videoId": "x5VVXKhOhMQ",
             "label": "6h",
             "scheduledHours": 6,
             "collectedAgeHours": 17.93,
@@ -299,6 +292,13 @@
             "scheduledHours": 24,
             "collectedAgeHours": 36.9,
             "driftHours": 12.9
+          },
+          {
+            "videoId": "b7LByhFrMMc",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 19.2,
+            "driftHours": 13.2
           }
         ]
       },
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-04T16:59:19.731Z",
+        "updatedAt": "2026-12-04T23:54:50.868Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
