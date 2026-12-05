@@ -3,6 +3,10 @@
 Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stages.json`, `premium/approvals/`), üretim çalışması günlükleri (14–15 Kasım), herkese açık izlenmeler (vidIQ, 15 Kasım).
 
 ## Biten
+- **5 Ara — Hareketli girişli Short hazır (yüklenmedi):** "Can You Survive Every Tornado?" (33 sn, EF0–EF5). Veriler NOAA/NWS EF ölçeğinden. Video `claude/pov-planets` dalında: `media-gen/final/tornado-v1.mp4`, script `scripts/prototypes/pov-tornado.sh`.
+  - Giriş: 8 sn'lik Gemini Omni 1.2 Flash klibi (Interactions API, 1080p, 69.504 video tokeni, tahmini ~0,83 $). Video modellerinin yerini Omni almış; anahtar Veo'ya erişemiyor.
+  - Ara görseller: gemini-3.1-flash-image ile 6 görsel; fiyatı bilinmiyor.
+  - Harcama sınırı 130 TL. Script'te en fazla 2 ücretli klip kuralı var (`media-gen/video/ledger.json`); 1'i kullanıldı.
 - **5 Ara — IB izlenme/kaydırma ölçüldü (Analytics API, salt-okunur, `claude/pov-planets` ib-own-stats):** 26 videoda izleyenlerin ortalama **%40,9'u kaldı, ~%59'u ilk saniyelerde kaydırdı** (aralık %27–49). Bu oran engagedViews/views ile ölçüldü; Studio'daki 'İzlendi'ye yakın bir ölçü. Ay POV videosunda bu oran %44,9 ve ortalama izleme %75, yani stok videolardan farkı yok. Toplamda 18.032 izlenme, 3 paylaşım, 15 abone. Planets videosunun verisi henüz yok (Analytics 1 gün gecikmeli).
 - **82 Short yüklendi** (FR 45, IB 24, BTO 5, CT→GLL 8). Son yükleme: FR 10 Kasım, IB 13 Kasım.
 - **Faz 0 Task 1:** Elle başlatmada `topic` girişi (`08c93851`). Yalnızca `channel=impossible-brief` ve `engine=legacy` ile çalışır. Bilinmeyen konu açık hata verir. Lisanslı görseli 4'ten az olan konu nedeniyle reddedilir, yerine başka konu seçilmez. Testler 1064/1064, actionlint temiz.
