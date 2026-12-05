@@ -1,50 +1,23 @@
 [
  {
-  "generationConfig": {
-   "responseModalities": [
-    "VIDEO"
-   ],
-   "videoConfig": {
-    "aspectRatio": "9:16",
-    "durationSeconds": 8,
-    "resolution": "1080p"
-   }
+  "model": "gemini-omni-1.2-flash",
+  "response_format": {
+   "type": "video",
+   "aspect_ratio": "9:16",
+   "resolution": "1080p",
+   "duration_seconds": 8
   },
   "status": 400,
-  "error": "Invalid JSON payload received. Unknown name \"videoConfig\" at 'generation_config': Cannot find field."
+  "error": "Unknown parameter 'duration_seconds' at 'response_format'."
  },
  {
-  "generationConfig": {
-   "responseModalities": [
-    "VIDEO"
-   ],
-   "videoConfig": {
-    "aspectRatio": "9:16",
-    "durationSeconds": 8
-   }
+  "model": "gemini-omni-1.2-flash",
+  "response_format": {
+   "type": "video",
+   "aspect_ratio": "9:16",
+   "resolution": "1080p"
   },
-  "status": 400,
-  "error": "Invalid JSON payload received. Unknown name \"videoConfig\" at 'generation_config': Cannot find field."
- },
- {
-  "generationConfig": {
-   "responseModalities": [
-    "VIDEO"
-   ],
-   "videoConfig": {
-    "aspectRatio": "9:16"
-   }
-  },
-  "status": 400,
-  "error": "Invalid JSON payload received. Unknown name \"videoConfig\" at 'generation_config': Cannot find field."
- },
- {
-  "generationConfig": {
-   "responseModalities": [
-    "VIDEO"
-   ]
-  },
-  "status": 400,
-  "error": "This model only supports Interactions API."
+  "status": 200,
+  "error": null
  }
 ]
