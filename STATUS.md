@@ -7,6 +7,7 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
   - Medyan izlenme: redmark 234k, Lunarzone 124k, Ouranos 71k, space 385 71k, Molli Kroni 63k, Space Journey 53k. Bizde ~600.
   - Çoğu 3D animasyon, sürekli bir hikâye ve tekrar eden bir "sen" karakteri kullanıyor; yazılar küçük ve seslendirme altyazısına benziyor. Ses dinlenemedi, bilinmiyor.
   - Durağan görsel kullanan ama çalışan örnek: Space Journey ("Pov:" beyaz kutu, 26 sn).
+- **Tornado Short planlandı:** `SrWw_ASehLI`, 6 Ara 21:00 TR (18:00Z), özel → planlı. 44 sn, v3, açıklama doğru, çocuklara özel değil. API'den doğrulandı; yapay içerik beyanı API'de okunamıyor. 24 saat kontrolü 7 Ara 21:30 TR'de planlı.
 - **Tornado v3 (önerilen):** Edge seslendirme (ücretsiz, IB'nin onaylı sesi), küçük ve senkron altyazı, üstte küçük soru, kompakt EF rozeti ve ilerleme noktaları; 43 sn. Dosya: `media-gen/final/tornado-v3.mp4`, script: `pov-tornado-v3.js`.
 - **Tornado v2:** titreme kaldırıldı (`media-gen/final/tornado-v2.mp4`).
 - **5 Ara — Hareketli girişli Short hazır (yüklenmedi):** "Can You Survive Every Tornado?" (33 sn, EF0–EF5). Veriler NOAA/NWS EF ölçeğinden. Video `claude/pov-planets` dalında: `media-gen/final/tornado-v1.mp4`, script `scripts/prototypes/pov-tornado.sh`.
