@@ -1,0 +1,43 @@
+name: IB own stats (read-only, POV prototype)
+
+# Prototype branch only. Reads ImpossibleBrief's latest uploads (views, likes, comments, privacy) with the channel's
+# own OAuth credentials through the collector's GET-only allowlist and commits the JSON to this branch.
+on:
+  push:
+    branches: [claude/pov-planets]
+    paths: [media-gen/stats-request.txt, .github/workflows/ib-own-stats.yml, scripts/prototypes/ib-own-stats.js]
+  workflow_dispatch:
+
+concurrency:
+  group: ib-own-stats
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci --no-audit --no-fund
+      - name: Read stats
+        env:
+          IB_CLIENT_ID: ${{ secrets.IB_CLIENT_ID }}
+          IB_CLIENT_SECRET: ${{ secrets.IB_CLIENT_SECRET }}
+          IB_YT_REFRESH_TOKEN: ${{ secrets.IB_YT_REFRESH_TOKEN }}
+          IB_YT_CHANNEL_ID: ${{ vars.IB_YT_CHANNEL_ID }}
+        run: node scripts/prototypes/ib-own-stats.js "media-gen/stats/ib-$(date -u +%Y%m%dT%H%MZ).json" 12
+      - name: Commit stats
+        run: |
+          git config user.name "ib-own-stats"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f media-gen/stats
+          if git diff --cached --quiet; then echo "no stats"; exit 0; fi
+          git commit -q -m "media: IB own stats snapshot"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
