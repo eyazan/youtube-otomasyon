@@ -21,7 +21,7 @@ function request(method, url, body, redirects = 3) {
   return new Promise((resolve, reject) => {
     const data = body ? JSON.stringify(body) : null;
     const headers = { ...(u.hostname === HOST ? { "x-goog-api-key": KEY } : {}), ...(data ? { "content-type": "application/json", "content-length": Buffer.byteLength(data) } : {}) };
-    const req = https.request({ method, hostname: u.hostname, path: u.pathname + u.search, headers, timeout: 180000 }, (res) => {
+    const req = https.request({ method, hostname: u.hostname, path: u.pathname + u.search, headers, timeout: 600000 }, (res) => {
       if ([301, 302, 303, 307, 308].includes(res.statusCode) && res.headers.location && redirects > 0) {
         res.resume(); return resolve(request("GET", new URL(res.headers.location, u).toString(), null, redirects - 1));
       }
@@ -88,6 +88,49 @@ async function generate(req) {
   return 0;
 }
 
+// Gemini Omni (generateContent with video output). The request shape is not documented where this session can
+// read, so a few shapes are tried; a 400 is a rejected request (not generated, not billed). The first 200 is
+// recorded in the ledger before anything else.
+async function omni(req) {
+  const ledger = fs.existsSync(LEDGER) ? JSON.parse(fs.readFileSync(LEDGER, "utf8")) : [];
+  if (ledger.length >= MAX_PAID) { console.error(`refused: ${ledger.length} paid clips already (cap ${MAX_PAID})`); return 4; }
+  if (!CHEAP.test(req.model)) { console.error(`refused: model ${req.model} is not a fast/lite/omni tier`); return 4; }
+  const secs = Number(req.durationSeconds);
+  if (!(secs >= 3 && secs <= 8)) { console.error("refused: durationSeconds must be 3..8"); return 4; }
+  const contents = [{ role: "user", parts: [{ text: req.prompt }] }];
+  const shapes = [
+    { responseModalities: ["VIDEO"], videoConfig: { aspectRatio: "9:16", durationSeconds: secs, resolution: req.resolution || "720p" } },
+    { responseModalities: ["VIDEO"], videoConfig: { aspectRatio: "9:16", durationSeconds: secs } },
+    { responseModalities: ["VIDEO"], videoConfig: { aspectRatio: "9:16" } },
+    { responseModalities: ["VIDEO"] },
+  ];
+  const tried = [];
+  let r = null, used = null;
+  for (const g of shapes) {
+    r = await request("POST", `/v1beta/${req.model}:generateContent`, { contents, generationConfig: g });
+    tried.push({ generationConfig: g, status: r.status, error: r.status === 200 ? null : errText(r) });
+    console.log(`shape ${JSON.stringify(g)} -> HTTP ${r.status}${r.status === 200 ? "" : `: ${errText(r).slice(0, 200)}`}`);
+    if (r.status === 200) { used = g; break; }
+    if (r.status !== 400) break;
+  }
+  fs.writeFileSync(path.join(OUT, `${req.id}.attempts.json`), JSON.stringify(tried, null, 1) + "\n");
+  if (!used) return 1;
+  ledger.push({ at: new Date().toISOString(), id: req.id, model: req.model, generationConfig: used, usage: r.json.usageMetadata || null });
+  fs.writeFileSync(LEDGER, JSON.stringify(ledger, null, 1) + "\n");
+  const parts = ((((r.json.candidates || [])[0] || {}).content || {}).parts) || [];
+  const meta = { usageMetadata: r.json.usageMetadata || null, finishReason: ((r.json.candidates || [])[0] || {}).finishReason || null,
+    parts: parts.map((p) => p.inlineData ? { inlineData: { mimeType: p.inlineData.mimeType, bytes: Math.round((p.inlineData.data || "").length * 0.75) } } : p) };
+  fs.writeFileSync(path.join(OUT, `${req.id}.response.json`), JSON.stringify(meta, null, 1) + "\n");
+  const vid = parts.find((p) => (p.inlineData && /^video\//.test(p.inlineData.mimeType || "")) || (p.fileData && p.fileData.fileUri));
+  if (!vid) { console.error(`no video part (finishReason ${meta.finishReason})`); return 1; }
+  let buf;
+  if (vid.inlineData) buf = Buffer.from(vid.inlineData.data, "base64");
+  else { const d = await request("GET", vid.fileData.fileUri.includes("?") ? vid.fileData.fileUri + "&alt=media" : vid.fileData.fileUri + "?alt=media"); if (d.status !== 200) { console.error(`download HTTP ${d.status}`); return 1; } buf = d.buf; }
+  fs.writeFileSync(path.join(OUT, `${req.id}.mp4`), buf);
+  console.log(`saved ${req.id}.mp4 (${Math.round(buf.length / 1024)} KB) usage=${JSON.stringify(meta.usageMetadata)}`);
+  return 0;
+}
+
 async function main() {
   if (!KEY) { console.error("GEMINI_API_KEY is not set"); return 2; }
   const req = JSON.parse(fs.readFileSync("media-gen/video-request.json", "utf8"));
@@ -99,6 +142,7 @@ async function main() {
     return 0;
   }
   if (req.mode === "gen") return generate(req);
+  if (req.mode === "omni") return omni(req);
   console.error(`unknown mode ${req.mode}`); return 2;
 }
 
