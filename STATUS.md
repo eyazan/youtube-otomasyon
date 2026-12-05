@@ -3,6 +3,7 @@
 Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stages.json`, `premium/approvals/`), üretim çalışması günlükleri (14–15 Kasım), herkese açık izlenmeler (vidIQ, 15 Kasım).
 
 ## Biten
+- **5 Ara — IB izlenme/kaydırma ölçüldü (Analytics API, salt-okunur, `claude/pov-planets` ib-own-stats):** 26 videoda izleyenlerin ortalama **%40,9'u kaldı, ~%59'u ilk saniyelerde kaydırdı** (aralık %27–49). Bu oran engagedViews/views ile ölçüldü; Studio'daki 'İzlendi'ye yakın bir ölçü. Ay POV videosunda bu oran %44,9 ve ortalama izleme %75, yani stok videolardan farkı yok. Toplamda 18.032 izlenme, 3 paylaşım, 15 abone. Planets videosunun verisi henüz yok (Analytics 1 gün gecikmeli).
 - **82 Short yüklendi** (FR 45, IB 24, BTO 5, CT→GLL 8). Son yükleme: FR 10 Kasım, IB 13 Kasım.
 - **Faz 0 Task 1:** Elle başlatmada `topic` girişi (`08c93851`). Yalnızca `channel=impossible-brief` ve `engine=legacy` ile çalışır. Bilinmeyen konu açık hata verir. Lisanslı görseli 4'ten az olan konu nedeniyle reddedilir, yerine başka konu seçilmez. Testler 1064/1064, actionlint temiz.
 - **Faz 0 Task 2:** Yüklemelerin neden durduğu bulundu (aşağıda). Hiçbir ayar değişmedi.
