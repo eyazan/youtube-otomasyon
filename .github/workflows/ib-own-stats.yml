@@ -31,7 +31,7 @@ jobs:
           IB_CLIENT_SECRET: ${{ secrets.IB_CLIENT_SECRET }}
           IB_YT_REFRESH_TOKEN: ${{ secrets.IB_YT_REFRESH_TOKEN }}
           IB_YT_CHANNEL_ID: ${{ vars.IB_YT_CHANNEL_ID }}
-        run: node scripts/prototypes/ib-own-stats.js "media-gen/stats/ib-$(date -u +%Y%m%dT%H%MZ).json" 12
+        run: node scripts/prototypes/ib-own-stats.js "media-gen/stats/ib-$(date -u +%Y%m%dT%H%MZ).json" 30
       - name: Commit stats
         run: |
           git config user.name "ib-own-stats"
