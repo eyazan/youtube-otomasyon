@@ -61,10 +61,10 @@ async function main([out, n = "12"] = process.argv.slice(2)) {
   const c = (ch.items || [])[0]; if (!c) throw new Error("no channel for these credentials");
   const pl = await yt.call("playlistItems", { part: "contentDetails", playlistId: c.contentDetails.relatedPlaylists.uploads, maxResults: String(Math.min(50, Number(n))) });
   const ids = (pl.items || []).map((i) => i.contentDetails.videoId);
-  const v = ids.length ? await yt.call("videos", { part: "snippet,statistics,status", id: ids.join(",") }) : { items: [] };
+  const v = ids.length ? await yt.call("videos", { part: "snippet,statistics,status,contentDetails", id: ids.join(",") }) : { items: [] };
   const result = {
     fetchedAt: new Date().toISOString(), channel: { id: c.id, title: c.snippet.title, subscribers: Number(c.statistics.subscriberCount), videos: Number(c.statistics.videoCount), views: Number(c.statistics.viewCount) },
-    videos: (v.items || []).map((x) => ({ id: x.id, title: x.snippet.title, publishedAt: x.snippet.publishedAt, privacy: x.status.privacyStatus, synthetic: x.status.containsSyntheticMedia === undefined ? null : x.status.containsSyntheticMedia, madeForKids: x.status.madeForKids, publishAt: x.status.publishAt || null, views: Number(x.statistics.viewCount || 0), likes: Number(x.statistics.likeCount || 0), comments: Number(x.statistics.commentCount || 0) })),
+    videos: (v.items || []).map((x) => ({ id: x.id, title: x.snippet.title, publishedAt: x.snippet.publishedAt, privacy: x.status.privacyStatus, synthetic: x.status.containsSyntheticMedia === undefined ? null : x.status.containsSyntheticMedia, madeForKids: x.status.madeForKids, selfDeclaredMadeForKids: x.status.selfDeclaredMadeForKids, description: x.snippet.description, tags: x.snippet.tags || [], publishAt: x.status.publishAt || null, views: Number(x.statistics.viewCount || 0), likes: Number(x.statistics.likeCount || 0), comments: Number(x.statistics.commentCount || 0), duration: x.contentDetails ? x.contentDetails.duration : null })),
     analytics: await analytics(YouTube, tok, log, v.items || [], ids),
     quotaUsed: yt.used, refusedRequests: log.filter((r) => !r.allowed).length,
   };
