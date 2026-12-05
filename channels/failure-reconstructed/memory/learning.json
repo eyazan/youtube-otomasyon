@@ -2,13 +2,13 @@
   "channel": "failure-reconstructed",
   "status": "sample-floor-met",
   "minimumSample": 5,
-  "sampleSize": 48,
+  "sampleSize": 49,
   "learnedRules": [
     {
       "key": "hookType",
       "value": "consequence",
-      "weakValue": "statement",
-      "evidenceVideos": 48,
+      "weakValue": "number-or-countdown",
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
@@ -17,24 +17,29 @@
           "averagePercentageViewed": 100.11
         },
         {
+          "value": "statement",
+          "sample": 35,
+          "averagePercentageViewed": 93.82
+        },
+        {
           "value": "number-or-countdown",
           "sample": 5,
           "averagePercentageViewed": 68.88
-        },
-        {
-          "value": "statement",
-          "sample": 34,
-          "averagePercentageViewed": 63.1
         }
       ]
     },
     {
       "key": "durationRange",
-      "value": "over-35s",
-      "weakValue": "25-35s",
-      "evidenceVideos": 48,
+      "value": "25-35s",
+      "weakValue": "under-25s",
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
+        {
+          "value": "25-35s",
+          "sample": 40,
+          "averagePercentageViewed": 96.15
+        },
         {
           "value": "over-35s",
           "sample": 2,
@@ -44,21 +49,21 @@
           "value": "under-25s",
           "sample": 7,
           "averagePercentageViewed": 71.44
-        },
-        {
-          "value": "25-35s",
-          "sample": 39,
-          "averagePercentageViewed": 69.44
         }
       ]
     },
     {
       "key": "secondBeat",
-      "value": "countdown",
+      "value": "event",
       "weakValue": "escalation",
-      "evidenceVideos": 48,
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
+        {
+          "value": "event",
+          "sample": 19,
+          "averagePercentageViewed": 120.18
+        },
         {
           "value": "countdown",
           "sample": 9,
@@ -68,11 +73,6 @@
           "value": "context",
           "sample": 1,
           "averagePercentageViewed": 74.29
-        },
-        {
-          "value": "event",
-          "sample": 18,
-          "averagePercentageViewed": 63.62
         },
         {
           "value": "emergency",
@@ -90,13 +90,13 @@
       "key": "visualChangeFrequency",
       "value": "fast",
       "weakValue": "measured",
-      "evidenceVideos": 48,
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "fast",
-          "sample": 31,
-          "averagePercentageViewed": 75.72
+          "sample": 32,
+          "averagePercentageViewed": 108.92
         },
         {
           "value": "measured",
@@ -109,13 +109,13 @@
       "key": "questionStyle",
       "value": "question",
       "weakValue": null,
-      "evidenceVideos": 48,
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "question",
-          "sample": 47,
-          "averagePercentageViewed": 70.87
+          "sample": 48,
+          "averagePercentageViewed": 93.1
         },
         {
           "value": "statement",
@@ -126,15 +126,20 @@
     },
     {
       "key": "category",
-      "value": "nuclear-accidents",
+      "value": "aviation-failures",
       "weakValue": "materials-failures",
-      "evidenceVideos": 48,
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "structural-failures",
           "sample": 1,
           "averagePercentageViewed": 375.01
+        },
+        {
+          "value": "aviation-failures",
+          "sample": 7,
+          "averagePercentageViewed": 222.04
         },
         {
           "value": "nuclear-accidents",
@@ -150,11 +155,6 @@
           "value": "rail-disasters",
           "sample": 3,
           "averagePercentageViewed": 84.83
-        },
-        {
-          "value": "aviation-failures",
-          "sample": 6,
-          "averagePercentageViewed": 69.36
         },
         {
           "value": "maritime-disasters",
@@ -202,17 +202,17 @@
       "key": "ctaStyle",
       "value": "adaptive after payoff",
       "weakValue": null,
-      "evidenceVideos": 48,
+      "evidenceVideos": 49,
       "confidence": "SUPPORTED",
       "aggregates": [
         {
           "value": "adaptive after payoff",
-          "sample": 48,
-          "averagePercentageViewed": 70.64
+          "sample": 49,
+          "averagePercentageViewed": 92.43
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-05T17:18:34.430Z",
+  "lastUpdated": "2026-12-05T18:14:15.515Z",
   "caveat": "Observed associations only; topic, timing and packaging can confound retention. No causal claim."
 }
