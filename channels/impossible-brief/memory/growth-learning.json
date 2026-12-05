@@ -1,12 +1,12 @@
 {
   "channel": "impossible-brief",
-  "updatedAt": "2026-12-05T18:49:31.755Z",
+  "updatedAt": "2026-12-05T19:23:32.778Z",
   "caveat": "Associations within this channel only. Topic, timing and packaging confound each other; adopted learning nudges heuristics, it never proves causation.",
   "shorts": {
-    "sampleSize": 26,
+    "sampleSize": 27,
     "status": "adaptive",
     "baselines": {
-      "views": 622,
+      "views": 612,
       "averagePercentageViewed": 64.54,
       "subscribersPer1000Views": 0,
       "watchHoursPer1000Views": 2.53,
@@ -18,23 +18,23 @@
         "dimension": "hookType",
         "value": "visual_first_reveal",
         "sample": 11,
-        "lift": -0.008,
-        "z": -0.09
+        "lift": -0.033,
+        "z": -0.38
       },
       {
         "stage": "OBSERVATION",
         "dimension": "hookType",
         "value": "impossible_question",
         "sample": 5,
-        "lift": 0.055,
-        "z": 0.32
+        "lift": -0.005,
+        "z": -0.03
       },
       {
         "stage": "OBSERVATION",
         "dimension": "hookType",
         "value": "countdown",
         "sample": 1,
-        "lift": 0.115,
+        "lift": 0.083,
         "z": 0
       },
       {
@@ -42,7 +42,7 @@
         "dimension": "hookType",
         "value": "contradiction",
         "sample": 1,
-        "lift": 0.185,
+        "lift": 0.158,
         "z": 0
       },
       {
@@ -50,7 +50,7 @@
         "dimension": "hookType",
         "value": "shocking_consequence",
         "sample": 1,
-        "lift": -0.035,
+        "lift": -0.067,
         "z": 0
       },
       {
@@ -58,7 +58,7 @@
         "dimension": "hookType",
         "value": "number_anomaly",
         "sample": 1,
-        "lift": -0.612,
+        "lift": -0.624,
         "z": 0
       },
       {
@@ -66,47 +66,47 @@
         "dimension": "topicCluster",
         "value": "SPACE",
         "sample": 5,
-        "lift": -0.068,
-        "z": -0.44
+        "lift": -0.094,
+        "z": -0.62
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "EARTH",
         "sample": 7,
-        "lift": -0.01,
-        "z": -0.09
+        "lift": -0.034,
+        "z": -0.29
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "PHYSICS",
         "sample": 3,
-        "lift": -0.136,
-        "z": -0.5
+        "lift": -0.158,
+        "z": -0.59
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "OTHER",
         "sample": 4,
-        "lift": -0.137,
-        "z": -1.88
+        "lift": -0.162,
+        "z": -2.37
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "HUMAN",
         "sample": 2,
-        "lift": 0.038,
-        "z": 0.49
+        "lift": 0.009,
+        "z": 0.12
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "EXTREME SCIENCE",
         "sample": 1,
-        "lift": 0.078,
+        "lift": 0.05,
         "z": 0
       },
       {
@@ -114,39 +114,39 @@
         "dimension": "topicCluster",
         "value": "FUTURE TECHNOLOGY",
         "sample": 3,
-        "lift": 0.12,
-        "z": 0.44
+        "lift": 0.041,
+        "z": 0.18
       },
       {
         "stage": "OBSERVATION",
         "dimension": "durationBucket",
         "value": "26-35s",
         "sample": 7,
-        "lift": 0.076,
-        "z": 0.8
+        "lift": 0.049,
+        "z": 0.53
       },
       {
         "stage": "OBSERVATION",
         "dimension": "durationBucket",
         "value": "18-25s",
         "sample": 13,
-        "lift": -0.053,
-        "z": -0.56
+        "lift": -0.09,
+        "z": -1.03
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "statement",
         "sample": 4,
-        "lift": 0.004,
-        "z": 0.04
+        "lift": -0.025,
+        "z": -0.21
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "why",
         "sample": 1,
-        "lift": -0.215,
+        "lift": -0.239,
         "z": 0
       },
       {
@@ -154,112 +154,112 @@
         "dimension": "titlePattern",
         "value": "question",
         "sample": 5,
-        "lift": 0.073,
-        "z": 0.51
+        "lift": 0.045,
+        "z": 0.32
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "what-if-question",
         "sample": 8,
-        "lift": 0.012,
-        "z": 0.1
+        "lift": -0.032,
+        "z": -0.3
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "how",
         "sample": 2,
-        "lift": -0.214,
-        "z": -0.54
+        "lift": -0.233,
+        "z": -0.6
       },
       {
         "stage": "OBSERVATION",
         "dimension": "storyStructure",
         "value": "IMPOSSIBLE_QUESTION>ASSUMPTION>FIRST_EFFECT>SECOND_ORDER_EFFECT>SCIENTIFIC_PAYOFF",
         "sample": 20,
-        "lift": -0.008,
-        "z": -0.12
+        "lift": -0.042,
+        "z": -0.63
       },
       {
         "stage": "OBSERVATION",
         "dimension": "ctaStyle",
         "value": "NONE",
         "sample": 10,
-        "lift": -0.046,
-        "z": -0.49
+        "lift": -0.07,
+        "z": -0.76
       },
       {
         "stage": "OBSERVATION",
         "dimension": "ctaStyle",
         "value": "COMMENT_PROMPT",
         "sample": 10,
-        "lift": 0.029,
-        "z": 0.27
+        "lift": -0.014,
+        "z": -0.14
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishHourUTC",
         "value": "18",
         "sample": 18,
-        "lift": -0.016,
-        "z": -0.21
+        "lift": -0.05,
+        "z": -0.71
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishHourUTC",
         "value": "22",
         "sample": 2,
-        "lift": 0.059,
-        "z": 0.22
+        "lift": 0.032,
+        "z": 0.12
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishSlot",
         "value": "18:00 New York",
         "sample": 2,
-        "lift": 0.059,
-        "z": 0.22
+        "lift": 0.032,
+        "z": 0.12
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishSlot",
         "value": "21:00 TR",
         "sample": 17,
-        "lift": -0.003,
-        "z": -0.04
+        "lift": -0.038,
+        "z": -0.52
       },
       {
         "stage": "OBSERVATION",
         "dimension": "popularityBand",
         "value": "unknown",
         "sample": 19,
-        "lift": 0.004,
-        "z": 0.05
+        "lift": -0.03,
+        "z": -0.44
       },
       {
         "stage": "OBSERVATION",
         "dimension": "openingVisual",
         "value": "ILLUSTRATION",
         "sample": 20,
-        "lift": -0.008,
-        "z": -0.12
+        "lift": -0.042,
+        "z": -0.63
       },
       {
         "stage": "OBSERVATION",
         "dimension": "bucket",
         "value": "A",
         "sample": 18,
-        "lift": -0.02,
-        "z": -0.27
+        "lift": -0.054,
+        "z": -0.79
       },
       {
         "stage": "OBSERVATION",
         "dimension": "bucket",
         "value": "B",
         "sample": 2,
-        "lift": 0.097,
-        "z": 0.32
+        "lift": 0.074,
+        "z": 0.25
       }
     ],
     "hypotheses": [
@@ -268,33 +268,26 @@
         "dimension": "topicCluster",
         "value": "PHYSICS",
         "sample": 3,
-        "lift": -0.136,
-        "z": -0.5
+        "lift": -0.158,
+        "z": -0.59
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
         "value": "OTHER",
         "sample": 4,
-        "lift": -0.137,
-        "z": -1.88
-      },
-      {
-        "stage": "HYPOTHESIS",
-        "dimension": "topicCluster",
-        "value": "FUTURE TECHNOLOGY",
-        "sample": 3,
-        "lift": 0.12,
-        "z": 0.44
+        "lift": -0.162,
+        "z": -2.37
       }
     ],
     "adopted": [],
     "suppressed": [],
     "adoptedWeights": {
-      "RewatchPotentialScore": 0.888,
-      "SharePotentialScore": 0.894,
-      "CommentPotentialScore": 0.888,
-      "ChannelFitScore": 0.895
+      "VisualImpactScore": 0.893,
+      "RewatchPotentialScore": 0.879,
+      "SharePotentialScore": 0.896,
+      "CommentPotentialScore": 0.879,
+      "ChannelFitScore": 0.88
     },
     "adoptedHookFamilyBonus": {},
     "adoptedTitlePatternBonus": {},

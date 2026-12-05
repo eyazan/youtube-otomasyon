@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-05T18:49:33.924Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-05T19:23:34.754Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -49,9 +49,9 @@ Generated 2026-12-05T18:49:33.924Z. Per-channel baselines are computed separatel
 
 **Content clusters** — 7 · integrity OK
 
-**Growth / subscriber conversion** — tracked 27 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 28 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=26, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=27, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
@@ -59,9 +59,9 @@ Generated 2026-12-05T18:49:33.924Z. Per-channel baselines are computed separatel
 
 - if-a-rogue-planet-vanished-right-now-what-would-change-first (C): VideoPotential 73 in experimental band 58–71; boilerplate 0.5
 - what-if-human-heat-tolerance-doubled-overnight (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
-- could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 - what-breaks-first-if-a-rogue-planet-suddenly-doubles-in-mass (C): VideoPotential 73 in experimental band 58–71; boilerplate 0.5
 - if-a-rogue-planet-moved-twice-as-close-when-would-earth-notice (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
+- could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 
 **Recent alerts**
 
