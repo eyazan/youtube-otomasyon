@@ -75,7 +75,6 @@ LV.forEach(([ef, speed, color], i) => {
   const dots = LV.map((_, k) => (k <= i ? "●" : "○")).join(" ");
   vf.push(dt(dots, 34, color, 510, s, e));
 });
-vf.push(`drawtext=fontfile=${F}:text='AI-generated · EF scale\\: NOAA/NWS':expansion=none:fontsize=24:fontcolor=white@0.6:x=40:y=h-80`);
 vf.push(`subtitles=${seg("captions.ass")}`);
 
 // --- audio: narration on top, music low, the clip's roar under the hook and the end
