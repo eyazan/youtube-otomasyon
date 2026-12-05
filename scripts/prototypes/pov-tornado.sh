@@ -10,7 +10,7 @@ ffmpeg -v error -y -ss 3 -t 5 -i "$CLIP" -vf "fps=$FPS,format=yuv420p" -an -c:v 
 ffmpeg -v error -y -ss 0 -t 3 -i "$CLIP" -vf "fps=$FPS,format=yuv420p" -an -c:v libx264 -crf 17 -preset veryfast s07.mp4
 # still with a fast push-in and wind shake that grows with the level ($3 = shake px)
 shot() { local n=$(awk "BEGIN{print int($2*$FPS)}")
-  ffmpeg -v error -y -loop 1 -i "$IMG/$1" -vf "scale=2160:3870,crop=2160:3840,zoompan=z='1.04+0.0030*on':x='iw/2-(iw/zoom/2)+$3*sin(on*1.9)':y='ih/2-(ih/zoom/2)+$3*cos(on*2.3)':d=$n:s=1080x1920:fps=$FPS,format=yuv420p" -frames:v $n -c:v libx264 -crf 17 -preset veryfast "$4"; }
+  ffmpeg -v error -y -loop 1 -i "$IMG/$1" -vf "scale=4320:7740,crop=4320:7680,zoompan=z='1.0+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=$n:s=1080x1920:fps=$FPS,format=yuv420p" -frames:v $n -c:v libx264 -crf 17 -preset veryfast "$4"; }
 shot t-ef0.jpg 4.2 3 s01.mp4
 shot t-ef1.jpg 4.2 5 s02.mp4
 shot t-ef2.jpg 4.2 7 s03.mp4
