@@ -8,10 +8,11 @@ https://youtu.be/FjZmNkYO3RU
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-11-30 | 955 | 0 | 1 | — | — |  |
 | 3d | 2026-12-03 | 952 | 0 | 1 | 33.7 | 0 | Shorts feed 99%, Search 1% |
+| 7d | 2026-12-06 | 952 | 0 | 1 | 34.03 | 0 | Shorts feed 99%, Search 1% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
-- **OUTPERFORMER** (medium) — 952 views vs channel median 332 (n=49 videos).
+- **OUTPERFORMER** (medium) — 952 views vs channel median 305 (n=50 videos).
 
 ## Suggested interventions
 
@@ -19,9 +20,9 @@ https://youtu.be/FjZmNkYO3RU
 
 ## First major observed retention drop
 
-- Timestamp: 5s; magnitude: 21 percentage points.
-- Active sentence: A bus and cars fell with it, but nobody died.
+- Timestamp: 7s; magnitude: 21 percentage points.
+- Active sentence: The bridge stood on slender steel legs.
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 1d and 3d: -3.
+Views gained between 3d and 7d: 0.
