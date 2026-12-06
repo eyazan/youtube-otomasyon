@@ -1,25 +1,27 @@
 {
-  "at": "2026-12-05T22:45:38.432Z",
-  "runId": "47578528997",
+  "at": "2026-12-06T07:12:49.001Z",
+  "runId": "47621140258",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "before production slot 09:00 Europe/Istanbul",
-      "slug": null,
+      "outcome": "UPLOADED",
+      "category": "SCHEDULED",
+      "scheduled": true,
+      "publication": "SCHEDULED",
+      "publishAt": "2026-12-06T18:00:00.000Z",
+      "reason": "premium FR-northridge-earthquake-1994 -AF_7Q7-7sI",
+      "slug": "northridge-earthquake-1994",
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-06",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261206T070547Z-2d117eb4"
       },
       "stages": {
         "RESEARCH": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "FR-northridge-earthquake-1994",
+          "at": "2026-12-06T07:10:07.898Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -31,36 +33,46 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-06T07:10:07.899Z"
         },
         "QA": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-06T07:10:07.899Z"
         },
         "UPLOAD": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "-AF_7Q7-7sI",
+          "at": "2026-12-06T07:10:07.900Z"
         },
         "SCHEDULE": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "2026-12-06T18:00:00.000Z",
+          "at": "2026-12-06T07:10:07.900Z"
         },
         "PUBLISH": {
-          "status": "not-reached"
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-06T18:00:00.000Z",
+          "at": "2026-12-06T07:10:07.901Z"
         }
       }
     },
     {
       "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:30 Europe/Istanbul",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-06",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261206T070547Z-2d117eb4"
       },
       "stages": {
         "RESEARCH": {
