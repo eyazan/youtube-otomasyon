@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-07T18:58:33.845Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-07T20:00:51.285Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -12,9 +12,9 @@ Generated 2026-12-07T18:58:33.845Z. Per-channel baselines are computed separatel
 
 **Content clusters** — 12 · integrity OK
 
-**Growth / subscriber conversion** — tracked 52 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 53 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=51, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=52, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
