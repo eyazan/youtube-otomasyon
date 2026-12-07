@@ -1,27 +1,25 @@
 {
-  "at": "2026-12-07T13:13:37.398Z",
-  "runId": "47826748833",
+  "at": "2026-12-07T18:58:36.755Z",
+  "runId": "47896566239",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "UPLOADED",
-      "category": "SCHEDULED",
-      "scheduled": true,
-      "publication": "SCHEDULED",
-      "publishAt": "2026-12-07T18:00:00.000Z",
-      "reason": "premium FR-oroville-spillway-2017 Cl82k3U1MA8",
-      "slug": "oroville-spillway-2017",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "today's Short already exists (oroville-spillway-2017)",
+      "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-07",
+      "targetDay": null,
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261207T130518Z-f59b2bcb"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "done",
-          "detail": "FR-oroville-spillway-2017",
-          "at": "2026-12-07T13:10:29.126Z"
+          "status": "not-reached"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -33,46 +31,36 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-12-07T13:10:29.127Z"
+          "status": "not-reached"
         },
         "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-12-07T13:10:29.127Z"
+          "status": "not-reached"
         },
         "UPLOAD": {
-          "status": "done",
-          "detail": "Cl82k3U1MA8",
-          "at": "2026-12-07T13:10:29.128Z"
+          "status": "not-reached"
         },
         "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-07T18:00:00.000Z",
-          "at": "2026-12-07T13:10:29.129Z"
+          "status": "not-reached"
         },
         "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-07T18:00:00.000Z",
-          "at": "2026-12-07T13:10:29.130Z"
+          "status": "not-reached"
         }
       }
     },
     {
       "channel": "impossible-brief",
-      "outcome": "BLOCKED",
-      "category": "QUALITY_REJECTED",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
+      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
       "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-07",
+      "targetDay": null,
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261207T130518Z-f59b2bcb"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {

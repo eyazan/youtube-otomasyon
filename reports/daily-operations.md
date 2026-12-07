@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-07T16:37:34.605Z
+Generated: 2026-12-07T18:58:36.558Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -22,9 +22,9 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | TikTok today | NOT_SENT |
 | TikTok backlog | 42 |
 | Analytics warehouse | through 2026-12-05 (lag 2 d) |
-| Ops (24 h) | publish.public 1, analytics.load 1, publish.success 1, publish.scheduled_verified 1 |
+| Ops (24 h) | analytics.load 1, publish.success 1, publish.scheduled_verified 1, publish.public 1 |
 | Scheduler queue | 2 queued, oldest 2026-12-07 (0 d) |
-| API quota today | 0 / 9800 units (project channel:failure-reconstructed) |
+| API quota today | 1624 / 9800 units (project 1012165386949) |
 | YPP readiness (estimate) | subs 33/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
 ## ImpossibleBrief
@@ -32,7 +32,7 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | due-not-produced |
+| Short | not-due |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
@@ -45,6 +45,6 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Analytics warehouse | through 2026-12-05 (lag 2 d) |
 | Ops (24 h) | analytics.load 1 |
 | Scheduler queue | 2 queued, oldest 2026-12-07 (0 d) |
-| API quota today | 12 / 9800 units (project 684098966511) |
+| API quota today | 14 / 9800 units (project 684098966511) |
 | YPP readiness (estimate) | subs 19/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
