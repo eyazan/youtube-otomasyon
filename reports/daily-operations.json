@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-07T07:11:36.117Z",
+  "generatedAt": "2026-12-07T13:13:37.193Z",
   "date": "2026-12-07",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
       "date": "2026-12-07",
-      "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "todayTopic": "oroville-spillway-2017",
+      "shortStatus": "scheduled",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": null,
-      "youtubeStatus": "not-uploaded",
-      "publishTime": null,
-      "videoId": null,
+      "qualityGate": "PUBLISH",
+      "youtubeStatus": "scheduled",
+      "publishTime": "2026-12-07T18:00:00.000Z",
+      "videoId": "Cl82k3U1MA8",
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
-      "backlog": 336,
+      "schedulerHealth": "healthy",
+      "backlog": 335,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-07T07:11:36.147Z",
+        "calculatedAt": "2026-12-07T13:13:37.240Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
-        "readyShorts": 336,
-        "readyLongForm": 334,
-        "daysOfInventory": 336,
+        "readyShorts": 335,
+        "readyLongForm": 333,
+        "daysOfInventory": 335,
         "monthsOfInventory": 11,
         "categoryDistribution": {
           "software-and-control-failures": 20,
@@ -852,11 +852,13 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 2,
-          "publish.public": 1
+          "publish.public": 1,
+          "analytics.load": 1,
+          "publish.success": 1,
+          "publish.scheduled_verified": 1
         },
         "quota": {
-          "usedToday": 108,
+          "usedToday": 1614,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -865,7 +867,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-07T07:11:08.537Z",
+          "subscribersAt": "2026-12-07T13:13:16.481Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -882,15 +884,15 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NO_TODAY_VIDEO",
+        "todayStatus": "NOT_SENT",
         "sent": 10,
         "publicationStateAvailable": false,
-        "backlog": 41,
+        "backlog": 42,
         "failures": 0
       },
       "stateCounts": {
         "generated": 32,
-        "published": 52,
+        "published": 53,
         "failed": 1
       }
     },
@@ -913,7 +915,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-07T07:11:36.208Z",
+        "calculatedAt": "2026-12-07T13:13:37.331Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1009,10 +1011,10 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 2
+          "analytics.load": 1
         },
         "quota": {
-          "usedToday": 99,
+          "usedToday": 6,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,12 +1022,12 @@
           "channel": "impossible-brief",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
-          "subscribers": 17,
-          "subscribersAt": "2026-12-07T07:11:25.541Z",
+          "subscribers": 19,
+          "subscribersAt": "2026-12-07T13:13:31.352Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
-            "subscribers": 1.7,
+            "subscribers": 1.9,
             "longWatchHours365": null,
             "shortsViews90": null
           },

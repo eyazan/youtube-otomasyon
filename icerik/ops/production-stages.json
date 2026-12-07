@@ -2,52 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "47539884799",
-      "attempt": "1",
-      "startedAt": "2026-12-05T16:06:00.794Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": "2026-12-05",
-      "slug": null,
-      "outcome": "NO_TOPIC",
-      "reason": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-      "stages": {
-        "RESEARCH": {
-          "status": "skipped",
-          "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-          "at": "2026-12-05T16:06:03.867Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-12-05T16:06:03.868Z"
-    },
-    {
       "runId": "47542096743",
       "attempt": "1",
       "startedAt": "2026-12-05T16:28:21.941Z",
@@ -1340,6 +1294,62 @@
         }
       },
       "finishedAt": "2026-12-07T07:08:52.924Z"
+    },
+    {
+      "runId": "47826748833",
+      "attempt": "1",
+      "startedAt": "2026-12-07T13:07:07.050Z",
+      "publish": true,
+      "trigger": {
+        "event": "repository_dispatch",
+        "correlationId": "production-2-20261207T130518Z-f59b2bcb"
+      },
+      "targetDay": "2026-12-07",
+      "slug": "oroville-spillway-2017",
+      "outcome": "UPLOADED",
+      "reason": "premium FR-oroville-spillway-2017 Cl82k3U1MA8",
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "FR-oroville-spillway-2017",
+          "at": "2026-12-07T13:10:29.126Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-07T13:10:29.127Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-07T13:10:29.127Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "Cl82k3U1MA8",
+          "at": "2026-12-07T13:10:29.128Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-12-07T18:00:00.000Z",
+          "at": "2026-12-07T13:10:29.129Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-07T18:00:00.000Z",
+          "at": "2026-12-07T13:10:29.130Z"
+        }
+      },
+      "finishedAt": "2026-12-07T13:10:29.130Z"
     }
   ]
 }
