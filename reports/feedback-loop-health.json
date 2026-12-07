@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-06T21:51:52.223Z",
+  "generatedAt": "2026-12-07T03:29:02.101Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -9,9 +9,9 @@
       "mode": "adaptive",
       "publishedVideos": 52,
       "performanceRows": 52,
-      "diagnosisRows": 329,
+      "diagnosisRows": 330,
       "learning": {
-        "updatedAt": "2026-12-06T21:51:47.958Z",
+        "updatedAt": "2026-12-07T03:28:44.098Z",
         "sampleSize": 51,
         "status": "adaptive",
         "observations": 35,
@@ -76,16 +76,9 @@
         }
       ],
       "timing": {
-        "lateCheckpointCount": 117,
+        "lateCheckpointCount": 118,
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
-          {
-            "videoId": "OCpJYOYxnjQ",
-            "label": "6h",
-            "scheduledHours": 6,
-            "collectedAgeHours": 19.11,
-            "driftHours": 13.11
-          },
           {
             "videoId": "qeDBpK7-14E",
             "label": "6h",
@@ -148,6 +141,13 @@
             "scheduledHours": 6,
             "collectedAgeHours": 18.82,
             "driftHours": 12.82
+          },
+          {
+            "videoId": "-AF_7Q7-7sI",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 9.47,
+            "driftHours": 3.47
           }
         ]
       },
@@ -160,9 +160,9 @@
       "mode": "adaptive",
       "publishedVideos": 28,
       "performanceRows": 29,
-      "diagnosisRows": 190,
+      "diagnosisRows": 191,
       "learning": {
-        "updatedAt": "2026-12-06T21:51:49.015Z",
+        "updatedAt": "2026-12-07T03:28:55.124Z",
         "sampleSize": 28,
         "status": "adaptive",
         "observations": 31,
@@ -227,16 +227,9 @@
         }
       ],
       "timing": {
-        "lateCheckpointCount": 53,
+        "lateCheckpointCount": 54,
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
-          {
-            "videoId": "93dyfZ6S4Iw",
-            "label": "6h",
-            "scheduledHours": 6,
-            "collectedAgeHours": 19.12,
-            "driftHours": 13.12
-          },
           {
             "videoId": "tR0IYVb1pg8",
             "label": "6h",
@@ -299,6 +292,13 @@
             "scheduledHours": 6,
             "collectedAgeHours": 19.15,
             "driftHours": 13.15
+          },
+          {
+            "videoId": "SrWw_ASehLI",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 9.47,
+            "driftHours": 3.47
           }
         ]
       },
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-06T21:51:50.048Z",
+        "updatedAt": "2026-12-07T03:28:59.343Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
