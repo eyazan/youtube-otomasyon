@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:09:32.414Z",
+  "generatedAt": "2026-12-08T16:36:28.629Z",
   "date": "2026-12-08",
   "channels": [
     {
@@ -15,13 +15,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
+      "schedulerHealth": "sla-missed-or-channel-disabled",
       "backlog": 335,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-08T13:09:32.445Z",
+        "calculatedAt": "2026-12-08T16:36:28.678Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -852,13 +852,11 @@
           "errors": []
         },
         "ops24h": {
-          "publish.success": 1,
-          "publish.scheduled_verified": 1,
           "publish.public": 1,
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 8,
+          "usedToday": 18,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -867,7 +865,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-08T13:09:21.092Z",
+          "subscribersAt": "2026-12-08T16:36:16.943Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -909,13 +907,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
+      "schedulerHealth": "sla-missed-or-channel-disabled",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-08T13:09:32.504Z",
+        "calculatedAt": "2026-12-08T16:36:28.768Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1014,9 +1012,9 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 6,
+          "usedToday": 0,
           "budget": 9800,
-          "project": "684098966511"
+          "project": "channel:impossible-brief"
         },
         "monetization": {
           "channel": "impossible-brief",
