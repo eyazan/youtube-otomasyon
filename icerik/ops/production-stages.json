@@ -2,62 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "47621140258",
-      "attempt": "1",
-      "startedAt": "2026-12-06T07:07:10.772Z",
-      "publish": true,
-      "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-1-20261206T070547Z-2d117eb4"
-      },
-      "targetDay": "2026-12-06",
-      "slug": "northridge-earthquake-1994",
-      "outcome": "UPLOADED",
-      "reason": "premium FR-northridge-earthquake-1994 -AF_7Q7-7sI",
-      "stages": {
-        "RESEARCH": {
-          "status": "done",
-          "detail": "FR-northridge-earthquake-1994",
-          "at": "2026-12-06T07:10:07.898Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-12-06T07:10:07.899Z"
-        },
-        "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-12-06T07:10:07.899Z"
-        },
-        "UPLOAD": {
-          "status": "done",
-          "detail": "-AF_7Q7-7sI",
-          "at": "2026-12-06T07:10:07.900Z"
-        },
-        "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-06T18:00:00.000Z",
-          "at": "2026-12-06T07:10:07.900Z"
-        },
-        "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-06T18:00:00.000Z",
-          "at": "2026-12-06T07:10:07.901Z"
-        }
-      },
-      "finishedAt": "2026-12-06T07:10:07.901Z"
-    },
-    {
       "runId": "47652911971",
       "attempt": "1",
       "startedAt": "2026-12-06T13:06:27.899Z",
@@ -1344,6 +1288,50 @@
         }
       },
       "finishedAt": "2026-12-08T03:36:41.462Z"
+    },
+    {
+      "runId": "47986892104",
+      "attempt": "1",
+      "startedAt": "2026-12-08T04:30:56.141Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": null,
+      "slug": null,
+      "outcome": "NOT_DUE",
+      "reason": "before production slot 09:00 Europe/Istanbul",
+      "stages": {
+        "RESEARCH": {
+          "status": "not-reached"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "not-reached"
+        },
+        "QA": {
+          "status": "not-reached"
+        },
+        "UPLOAD": {
+          "status": "not-reached"
+        },
+        "SCHEDULE": {
+          "status": "not-reached"
+        },
+        "PUBLISH": {
+          "status": "not-reached"
+        }
+      },
+      "finishedAt": "2026-12-08T04:30:56.162Z"
     }
   ]
 }
