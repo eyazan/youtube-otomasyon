@@ -8,8 +8,9 @@ https://youtu.be/f5Izmudy48c
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-03 | 85 | 4 | 1 | — | — |  |
 | 3d | 2026-12-04 | 213 | 9 | 1 | 64.55 | 0 | Shorts feed 100% |
+| 7d | 2026-12-08 | 211 | 9 | 1 | 74.6 | 2 | Shorts feed 92%, Search 5% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
 - **HEALTHY** (low) — No problem pattern detected with available data.
 
@@ -19,9 +20,9 @@ https://youtu.be/f5Izmudy48c
 
 ## First major observed retention drop
 
-- Timestamp: 12s; magnitude: 30 percentage points.
+- Timestamp: 5s; magnitude: 8 percentage points.
 - Active sentence: unavailable
 - Visual type: unavailable
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 1d and 3d: 128.
+Views gained between 3d and 7d: -2.
