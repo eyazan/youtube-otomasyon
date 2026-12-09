@@ -1,8 +1,16 @@
-# STATUS — 2026-11-30 (son şans testi olumlu)
+# STATUS — 2026-12-09 (Blender v2: örnek kareler + 5 sn animasyon + M1 benchmark tamam)
 
 Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stages.json`, `premium/approvals/`), üretim çalışması günlükleri (14–15 Kasım), herkese açık izlenmeler (vidIQ, 15 Kasım).
 
 ## Biten
+- **9 Ara — Blender v2 kalite paketi tamam, sahip onayı bekliyor (M1 Metal, doğal 1080x1920, 0 TL):**
+  - Storyboard: `docs/pilots/blender/fr-fern-hollow-v2/STORYBOARD-v2.md`.
+  - 3 stil × 2 kare ile rögar, pas, mekanizma ve ayak yakın planları.
+  - 5 sn gerçek animasyon: Mac'te `~/yt3d-work/fr-fern-hollow-v2/fr-fern-hollow-v2-first5s.mp4`.
+  - M1 benchmark: 6,2 sn/kare (boolean düzeltmesinden önce 121 sn). Ayrıntı: `docs/pilots/blender/fr-fern-hollow-v2/M1-BENCHMARK.md`, `docs/blender/PROGRESS.md`.
+- **8 Ara — Blender geçişi başladı (sahip talimatı):** `core/blender/` headless 3D motoru (Blender 5.3.1, EEVEE, kare bazlı devam eden render, Edge sesi, ASS altyazı, sentez SFX, teknik QC), `config/blender-channels.json`, CLAUDE.md kararları, `docs/blender/` (README, PROGRESS). FR pilotu "How a Clogged Drain Dropped a Bridge 100 Feet" (30,9 sn, NTSB iddiaları) tamamlandı: `docs/pilots/blender/fr-fern-hollow-short-preview.mp4`, QC 10/10 PASS, bulutta 7,8 sn/kare (~2 sa/Short önizleme). Sahip incelemesi bekliyor. Ayrıntı ve sıradaki adımlar: `docs/blender/PROGRESS.md`.
+- **8 Ara POV kontrolü (kanal API'si, 15:00Z):** Tornado 528 izlenme / 6 beğeni (~45 saat); Gezegen 29 izlenme, kalan %46,2; Ay 211 izlenme, kalan %44,9. Tornado'nun Analytics verisi henüz yok (bilinmiyor). Zamanlanmış 7/8 Ara kontrolleri sahip izniyle silindi (Mac bağlantısı için).
+- **6 Ara — FR uzun video pilotu 1 (Fern Hollow) dosyaları hazır, commit edilmedi:** `docs/pilots/fr-fern-hollow/` (README 00). 90 günlük veri (ham 26.267 / engaged 10.245 / YPP bilinmiyor / abone +33), İngilizce anlatım ve iddia→NTSB sayfa tablosu, sahne planı, 2 başlık/kapak, 2 bağlı Short, 7/28 gün ölçüm ve karar kuralları, ikinci pilot önerisi (I-35W). Sahip başlık A'yı seçti; tam videoya onay yok. Önizleme v2 (41,8 sn, soru + şema ile açılır, yaralı kartı yok) üretildi; C22 rapora göre düzeltildi (s. 74), beşinci araç işareti doğrulanamadığı için çıkarıldı; engaged oranının paydası düzeltildi (10.245 / 25.319 = %40,5; 90 günlük ham toplama göre ≈ %39). 0 TL. ZIP: v1 ve v2 sahibe gönderildi. **Sonra:** sahip v2 açılışını ve A başlığını onayladı; tam taslak üretildi: 6:06 MP4, SRT, A kapağı, kaynak listesi (08), zaman/gider 05'te (≈0,4 saat Claude duvar saati, 0 TL). **Tempo incelemesi:** iki altyazılı kesit (3,9 ve 2,3 MB, ses paketleri kaynakla aynı), kare özetleri; ilk SRT'de 1 sn'ye kadar kayma bulundu ve düzeltildi (`full/fern-hollow-draft-duzeltilmis.srt`). ASR yapılamadı (model sunucuları ağ izninde yok); karşılaştırma ses motorunun kelime sınırları ve ses dalgasıyla yapıldı. **Revizyon r2 (17:27–17:55Z, 0 TL):** sahibin 3 düzeltmesi yapıldı (plaka sahnesi adım adım + "≈1/8 left" anlatımla açılıyor; soru kartı ~10 → ~2,8 sn, fotoğraf soru bitince; K-frame'de tabliye/ayak/plaka sesle sırayla, "No backup if this plate fails" aynı şemada). `full/fern-hollow-draft-r2.mp4` (6:05,5) + `-r2.srt`; ilk 23,85 sn kare ve ses aynı, ses hızı aynı; altyazı 180/182 birebir, en büyük kayma 47 ms (`inceleme/revizyon-r2-1x-kontrol.md`). Orijinal taslak değişmedi.
 - **5 Ara — Rakip görsel incelemesi (13 kanal, 26 en çok izlenen Short, ücretsiz):** Video indirme YouTube bot kontrolüne takıldı; yalnızca otomatik 3 kare + kapak alındı (`claude/pov-planets` `media-gen/competitors/`, `top.json` kanal medyanları).
   - Medyan izlenme: redmark 234k, Lunarzone 124k, Ouranos 71k, space 385 71k, Molli Kroni 63k, Space Journey 53k. Bizde ~600.
   - Çoğu 3D animasyon, sürekli bir hikâye ve tekrar eden bir "sen" karakteri kullanıyor; yazılar küçük ve seslendirme altyazısına benziyor. Ses dinlenemedi, bilinmiyor.
@@ -33,10 +41,19 @@ Kaynaklar: `origin/main` durum dosyaları (`channels/*/state/ops/production-stag
 - Faz 1 için 3. konu gerekiyor (IB-EAR-006 yerine, aynı türden). Seçim sahibin.
 
 ## Yarım
+- **IB kontrol (6 Ara 18:34Z, ib-own-stats run 47686089100, `media-gen/stats/ib-20261206T1834Z.json`):** Tornado `SrWw_ASehLI` planlandığı gibi 18:00:34Z'de herkese açık oldu, 34 dk'da 0 izlenme, çocuklara özel değil. Gezegen `ScTTgDcJoII` 24,5 saatte 26 izlenme, 2 beğeni, 1 yorum (Ay POV ilk gün 23; stoklar 369/722/1.136; hedef 50 bin+). İzlendi/Kaydırıldı ve ortalama izleme % Analytics gecikmesi yüzünden henüz yok (bilinmiyor). Sahip kararı: üç POV videosu birlikte 8 Ara (Salı) 21:30 TR'de kontrol edilecek (zamanlanmış görev güncellendi; 7 Ara tornado kontrolü kapatıldı).
+- FR pilotu: tam inceleme taslağı var (müziksiz). Yayın paketi (açıklama metni, bağlı 2 Short'un videosu, sentetik ses beyanı kararı) yapılmadı. Dosyalar commit edilmedi (sahip istemedi).
 - **Oturum 0b (Task 3–4) yapılmadı.** Engel: IB'de `premiumOnlyUploads: true` (`channels/impossible-brief/config.json`, 28 Ekim). Stok hat `PUBLISH=1` ile çalışmıyor, yükleyici de premium hattın hazırlamadığı her MP4'ü reddediyor (`LEGACY_UPLOAD_REFUSED`). Faz 1'in yükleme adımı bu ayar değişmeden imkânsız. Bu bir yayın güvenlik ayarı, karar sahibin.
 - PR #411 ve #416 açık. Dört videonun sahip onayı bekliyor (`docs/review/final-2026-11-04/`). Studio düzeltmeleri yapılmadı.
 
 ## Sıradaki TEK adım
+**Blender v2 (9 Ara):** Sahip stili (A/B/C) seçer ve 5 sn önizlemeyi değerlendirir. Onaydan önce tam video ve seri üretim yok. Aşağıdakiler önceki oturumlardan.
+**Survive serisi video 1 hazır (7 Ara):** `docs/pilots/survive-3d/hurricane-v1.mp4` (46 sn, 3D + Edge sesi + altyazı, 0 TL, yüklenmedi). Sıradaki: video 2–4 (ısı, deprem, dalış) — her biri ayrı oturum. Yükleme için sahip yeni kanalı açıp OAuth bağlar.
+**Ücretsiz 3D örnek (7 Ara):** `docs/pilots/survive-3d/kasirga-ornek-3d.mp4` (10 sn, three.js, 0 TL); sahip stili onaylarsa 4 video (kasırga, ısı, deprem, dalış) yeni kanala, 2 gün × 2. Sahip yeni kanalı seçti; açılış + OAuth sahipte. Ağ: NASA/NOAA görsel sunucuları ortam iznine eklendi.
+**Niş kararı (7 Ara):** önerilen yeni adanmış kanal "Can you survive / Levels of" (afet, uzay, aşırı ortam; kademeli, gerçek rakamlar, 35–50 sn, günde 1–2 video, 30 gün). Sahip: kanal açılışı + OAuth + aylık harcama sınırı. Dayanak: `docs/plans/2026-12-04-ai-shorts-yol-haritasi.md` ve kendi kanal verisi.
+
+**FR (6 Ara):** sahip r2'yi (`docs/pilots/fr-fern-hollow/full/fern-hollow-draft-r2.mp4`, 6:05) izler; kalan düzeltmeleri yazar ya da taslağı kabul eder. Yayın onayı ayrı ve yalnızca sahibin kaydıyla. Aşağıdaki IB maddeleri önceki oturumlardan.
+
 **Son şans testi: OLUMLU (30 Kasım, vidIQ, herkese açık sayılar).** Karar kuralı (en az 2 video 400+) 7. günden önce karşılandı; izlenme geri düşmediği için sonuç değişmez.
 
 | Video | Yayın | Gün | İzlenme | Beğeni |
@@ -69,6 +86,7 @@ Eski not: sahip v2'yi izler. Beğenirse: üretim için görsel API anahtarı (vi
 Eski soru: stok format IB'nin günlük varsayılanı olsun mu? Sahip kararı. 25 Kasım'dan beri IB'ye yeni video çıkmadı; şu an günlük yayın yalnızca elle başlatmayla oluyor.
 
 ## Bloklar
+- FR: Hyatt Regency raporu (nist.gov) ağ izninde yok. Müzik kaynağı yok. Studio-only sayılar (gösterim, CTR, kaydırma, Short→uzun trafik) elle girilmeli.
 - `tests/js/ib-premium.test.js` "IB readiness" testi ana dalda da başarısız (IB-OTH-020 artık hazır değil; durum verisi kayması). Bu değişiklikle ilgisi yok.
 - BTO OAuth `INVALID_CLIENT`.
 - İzlenim ve CTR verisi yok; sahip Studio'dan girmeli.

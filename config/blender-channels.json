@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "note": "3D visual identity per channel for the Blender engine (core/blender). Activation is NOT decided here: config/channels.json `enabled` stays the single source of truth. Owner direction 2026-12-08: Blender is the default visual engine; free tools only.",
+  "defaults": {
+    "short": {
+      "res": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "target_seconds": [
+        20,
+        40
+      ],
+      "codec": "h264",
+      "audio": "aac"
+    },
+    "long": {
+      "res": [
+        1920,
+        1080
+      ],
+      "fps": 30
+    },
+    "publish_times_local": [
+      "21:00",
+      "01:00"
+    ],
+    "timezone": "Europe/Istanbul",
+    "target_shorts_per_channel_per_day": 2,
+    "production_rules": {
+      "standard_docs": [
+        "docs/blender/PROFESSIONAL-QUALITY-STANDARD.md",
+        "docs/blender/MATERIAL-STANDARD.md",
+        "docs/blender/QUALITY-GATE-V2.md",
+        "docs/blender/ASSET-LIBRARY.md"
+      ],
+      "render_host": "owner M1 Mac, Blender Metal backend (log must show METAL)",
+      "native_resolution": true,
+      "upscale_allowed": false,
+      "storyboard_before_render": true,
+      "owner_visual_approval_before_full_render": true,
+      "asset_cache": "~/yt3d-work/assets (licenses.json)",
+      "paid_assets_or_apis": false,
+      "stock_video_fallback": false,
+      "mass_production_blocked_until": "M1 capacity measured and owner approval"
+    }
+  },
+  "channels": {
+    "failure-reconstructed": {
+      "status": "active",
+      "look": "forensic dawn: cold steel-blue world, hazard-orange accents only on the part that fails",
+      "palette": {
+        "base": "#1B2433",
+        "steel": "#3A2A22",
+        "accent": "#FF7A1A",
+        "ghost": "#8CC0FF",
+        "text": "#FFFFFF"
+      },
+      "light": {
+        "sky_top": [
+          0.06,
+          0.1,
+          0.2
+        ],
+        "sky_horizon": [
+          0.42,
+          0.5,
+          0.62
+        ],
+        "key": [
+          0.85,
+          0.9,
+          1.0
+        ],
+        "rim": [
+          1.0,
+          0.62,
+          0.35
+        ]
+      },
+      "camera": "start on the structure under stress (low, wide, 20-26 mm), then follow the load path down to the failing part; cutaway on the number; wide again for the failure",
+      "devices": [
+        "load-path follow",
+        "rust/fatigue creep shader",
+        "cross-section cutaway with as-built ghost",
+        "exploded view",
+        "real-scale collapse with gravity timing"
+      ],
+      "avoid": [
+        "spinning hero objects",
+        "random orbits",
+        "text cards over 2 s"
+      ]
+    },
+    "impossible-brief": {
+      "status": "active",
+      "look": "cosmic scale: deep black space, saturated planet colours, a human-scale object always in frame for comparison",
+      "palette": {
+        "base": "#05060A",
+        "accent": "#FFCC33",
+        "danger": "#D633FF",
+        "text": "#FFFFFF"
+      },
+      "light": {
+        "sky_top": [
+          0.0,
+          0.0,
+          0.01
+        ],
+        "sky_horizon": [
+          0.01,
+          0.01,
+          0.03
+        ],
+        "key": [
+          1.0,
+          0.96,
+          0.9
+        ],
+        "rim": [
+          0.35,
+          0.55,
+          1.0
+        ]
+      },
+      "camera": "scale reveals: start at human scale, pull back by powers of ten; levels 1..N escalate",
+      "devices": [
+        "scale comparison",
+        "level ladder",
+        "planet shaders",
+        "particle debris",
+        "what-if counterfactual split"
+      ],
+      "avoid": [
+        "static planet renders",
+        "stock-photo backdrops"
+      ]
+    },
+    "goal-lore-lab": {
+      "status": "registered, disabled (owner approval pending, config/channels.json)",
+      "look": "night match: floodlit green pitch, chalk-white tactical lines, team colours as the only saturation",
+      "palette": {
+        "pitch": "#1E6B34",
+        "lines": "#F2F2F2",
+        "accent": "#00E0FF",
+        "text": "#FFFFFF"
+      },
+      "light": {
+        "sky_top": [
+          0.01,
+          0.01,
+          0.03
+        ],
+        "sky_horizon": [
+          0.05,
+          0.06,
+          0.1
+        ],
+        "key": [
+          1.0,
+          0.98,
+          0.92
+        ],
+        "rim": [
+          0.6,
+          0.8,
+          1.0
+        ]
+      },
+      "camera": "broadcast high angle -> drop to player eye line on the key pass; freeze-frame with ball trajectory arc",
+      "devices": [
+        "player tokens -> low-poly players",
+        "ball trajectory arcs",
+        "passing lanes",
+        "offside line sweep"
+      ],
+      "avoid": [
+        "real club crests, kits or player likenesses (licensing)"
+      ]
+    },
+    "profitdecoded": {
+      "status": "shadow (config/channels.json enabled:false)",
+      "look": "clean ledger: warm off-white studio, money as physical objects flowing through machines",
+      "palette": {
+        "base": "#F4EFE6",
+        "money": "#2E9E5B",
+        "cost": "#E2483D",
+        "text": "#111111"
+      },
+      "light": {
+        "sky_top": [
+          0.9,
+          0.88,
+          0.84
+        ],
+        "sky_horizon": [
+          0.95,
+          0.93,
+          0.9
+        ],
+        "key": [
+          1.0,
+          0.97,
+          0.92
+        ],
+        "rim": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "camera": "isometric tabletop; follow one coin/unit through the system",
+      "devices": [
+        "money-flow pipes",
+        "factory line",
+        "stacked bar as physical blocks",
+        "org chart as connected rooms"
+      ],
+      "avoid": [
+        "real company logos",
+        "unverified financial figures"
+      ]
+    },
+    "behind-the-ordinary": {
+      "status": "inactive (owner decision 2026-10-11)",
+      "look": "warm macro: everyday objects at extreme close range, cutaways",
+      "palette": {
+        "base": "#14110F",
+        "accent": "#FFB347",
+        "text": "#FFFFFF"
+      },
+      "light": {
+        "sky_top": [
+          0.05,
+          0.04,
+          0.03
+        ],
+        "sky_horizon": [
+          0.12,
+          0.1,
+          0.08
+        ],
+        "key": [
+          1.0,
+          0.9,
+          0.78
+        ],
+        "rim": [
+          0.6,
+          0.75,
+          1.0
+        ]
+      },
+      "camera": "macro dolly into the object, cut into the cross-section",
+      "devices": [
+        "exploded view",
+        "cross-section"
+      ],
+      "avoid": []
+    },
+    "critical-thread": {
+      "status": "retired 2026-10-27 (owner decision): content must never be uploaded again; its YouTube channel became GoalLore Lab",
+      "look": null
+    }
+  }
+}
