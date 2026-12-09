@@ -53,3 +53,14 @@ Variable: CTA position · metric: `subsPer1000` · start: —
 |---|---|---|
 | CTA_MID | contextual CTA after the technical payoff | — |
 | CTA_END | CTA near the end | — |
+
+## visual-engine-blender — planned (owner decision 2026-12-08)
+
+Hypothesis: Blender 3D-animated Shorts earn a higher stayed-to-watch rate and more views per video than the previous static-image/slideshow Shorts on the same channel.
+Variable: visual engine · metric: stayed-to-watch (engagedViews/views), `views_7d`, average % viewed · start: — (first upload after pilot approval)
+Baseline (own Analytics, 2026-12-06/08): ImpossibleBrief stayed ≈ 41% channel mean; Moon POV 44.9%, Planets POV 46.2%.
+
+| Arm | Meaning | Videos |
+|---|---|---|
+| ENGINE_BLENDER | core/blender 3D animation | — |
+| ENGINE_LEGACY | previous image/slideshow engines | existing uploads |

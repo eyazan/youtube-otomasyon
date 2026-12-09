@@ -1,0 +1,62 @@
+[
+ {
+  "time": "2026-12-08T23:15:50",
+  "request": {
+   "type": "get_scene_info",
+   "params": {}
+  },
+  "response": {
+   "status": "success",
+   "result": {
+    "name": "Scene",
+    "object_count": 3,
+    "objects": [
+     {
+      "name": "Cube",
+      "type": "MESH",
+      "location": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "name": "Light",
+      "type": "LIGHT",
+      "location": [
+       4.08,
+       1.01,
+       5.9
+      ]
+     },
+     {
+      "name": "Camera",
+      "type": "CAMERA",
+      "location": [
+       7.36,
+       -6.93,
+       4.96
+      ]
+     }
+    ],
+    "materials_count": 2
+   }
+  },
+  "ms": 103
+ },
+ {
+  "time": "2026-12-08T23:15:50",
+  "request": {
+   "type": "get_polyhaven_status",
+   "params": {}
+  },
+  "response": {
+   "status": "success",
+   "result": {
+    "enabled": true,
+    "message": "PolyHaven integration is enabled and ready to use."
+   }
+  },
+  "ms": 22
+ }
+]
