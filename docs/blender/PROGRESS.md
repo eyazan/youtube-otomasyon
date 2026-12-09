@@ -33,7 +33,9 @@ Son güncelleme: 9 Ara 2026 22:15 TR.
 
 ## Yarım
 - v2 görsel paketi sahip onayında: 3 stil × 2 kare (`stills/A_*`, `B_*`, `C_*`), yakın planlar (rögar, pas, mekanizma, ayak) ve 5 sn MP4. Hepsi Mac'te `~/yt3d-work/fr-fern-hollow-v2/`. Onay kaydını sahip yazar.
-- Bu dosyalar ve repo belgeleri commit edilmedi (sahip onayı yok).
+- 9 Ara: glow düzeltildi; kareler 29–150 yeniden render edildi. Optimizasyon `core/blender/s3d/perf.py` ile kalıcı koda alındı ve doğrulandı.
+  - Kaynak, belge ve pilot betikleri `claude/jolly-galileo-538eda` dalına push edildi. Render, varlık önbelleği ve .blend dosyaları repoya alınmadı.
+  - İnceleme ZIP'i: `~/yt3d-work/fr-fern-hollow-v2-review-2026-12-09.zip`. Betik: `core/blender/pilots/fr_fern_hollow_v2/make_review_zip.sh`.
 
 ## Sıradaki
 1. Sahip stil seçer (A/B/C) ve 5 sn'yi değerlendirir. Onaydan önce tam video ya da seri üretim yok.
