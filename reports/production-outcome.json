@@ -1,27 +1,25 @@
 {
-  "at": "2026-12-09T07:10:33.003Z",
-  "runId": "48248983428",
+  "at": "2026-12-09T13:09:45.814Z",
+  "runId": "48308410127",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "UPLOADED",
-      "category": "SCHEDULED",
-      "scheduled": true,
-      "publication": "SCHEDULED",
-      "publishAt": "2026-12-09T18:00:00.000Z",
-      "reason": "premium FR-uss-miami-fire-2012 96gbv89W8GY",
-      "slug": "uss-miami-fire-2012",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "today's Short already exists (uss-miami-fire-2012)",
+      "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-09",
+      "targetDay": null,
       "trigger": {
         "event": "repository_dispatch",
-        "correlationId": "production-1-20261209T070504Z-86d81d13"
+        "correlationId": "production-2-20261209T130504Z-179ffacc"
       },
       "stages": {
         "RESEARCH": {
-          "status": "done",
-          "detail": "FR-uss-miami-fire-2012",
-          "at": "2026-12-09T07:08:30.565Z"
+          "status": "not-reached"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -33,29 +31,19 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-12-09T07:08:30.565Z"
+          "status": "not-reached"
         },
         "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-12-09T07:08:30.566Z"
+          "status": "not-reached"
         },
         "UPLOAD": {
-          "status": "done",
-          "detail": "96gbv89W8GY",
-          "at": "2026-12-09T07:08:30.566Z"
+          "status": "not-reached"
         },
         "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-09T18:00:00.000Z",
-          "at": "2026-12-09T07:08:30.566Z"
+          "status": "not-reached"
         },
         "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-09T18:00:00.000Z",
-          "at": "2026-12-09T07:08:30.567Z"
+          "status": "not-reached"
         }
       }
     },
@@ -72,7 +60,7 @@
       "targetDay": "2026-12-09",
       "trigger": {
         "event": "repository_dispatch",
-        "correlationId": "production-1-20261209T070504Z-86d81d13"
+        "correlationId": "production-2-20261209T130504Z-179ffacc"
       },
       "stages": {
         "RESEARCH": {
