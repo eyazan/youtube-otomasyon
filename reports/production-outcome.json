@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-09T13:09:45.814Z",
-  "runId": "48308410127",
+  "at": "2026-12-09T20:28:24.816Z",
+  "runId": "48397703890",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -14,8 +14,8 @@
       "videoId": null,
       "targetDay": null,
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261209T130504Z-179ffacc"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {
@@ -49,18 +49,18 @@
     },
     {
       "channel": "impossible-brief",
-      "outcome": "BLOCKED",
-      "category": "QUALITY_REJECTED",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
+      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
       "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-09",
+      "targetDay": null,
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261209T130504Z-179ffacc"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {

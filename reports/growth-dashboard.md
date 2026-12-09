@@ -1,20 +1,20 @@
 # Growth dashboard
 
-Generated 2026-12-09T13:09:42.848Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-09T20:28:22.651Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
-**Shorts health** — last published 2026-12-09T18:00:00.000Z · 54 published · inventory A70/B141/C60/D59 · next: swissair-111-1998 (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-09T18:00:00.000Z · 54 published · inventory A70/B141/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W50: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W50 already QUALITY_BLOCKED)
 
-**Long-form backlog** — challenger-1986 86/A, chernobyl-1986 86/A, columbia-2003 86/A, air-france-447-2009 85/A, apollo-13-1970 84/A
+**Long-form backlog** — challenger-1986 86/A, chernobyl-1986 86/A, columbia-2003 86/A, air-france-447-2009 85/A, deepwater-horizon-2010 85/A
 
 **Content clusters** — 12 · integrity OK
 
-**Growth / subscriber conversion** — tracked 53 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 54 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=52, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=53, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
@@ -41,7 +41,7 @@ Generated 2026-12-09T13:09:42.848Z. Per-channel baselines are computed separatel
 
 ## ImpossibleBrief
 
-**Shorts health** — last published 2026-12-01T18:00:00.000Z · 28 published · inventory A98/B27/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-01T18:00:00.000Z · 28 published · inventory A99/B27/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W50: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W50 already QUALITY_BLOCKED)
 
@@ -59,9 +59,9 @@ Generated 2026-12-09T13:09:42.848Z. Per-channel baselines are computed separatel
 
 - if-a-rogue-planet-vanished-right-now-what-would-change-first (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
 - what-if-human-heat-tolerance-doubled-overnight (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
-- could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 - what-breaks-first-if-a-rogue-planet-suddenly-doubles-in-mass (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
 - if-a-rogue-planet-moved-twice-as-close-when-would-earth-notice (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
+- could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 
 **Recent alerts**
 

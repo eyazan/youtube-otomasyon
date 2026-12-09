@@ -8,8 +8,9 @@ https://youtu.be/qeDBpK7-14E
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-03 | 79 | 0 | 1 | — | — |  |
 | 3d | 2026-12-05 | 121 | 0 | 1 | 1138.11 | 0 | Shorts feed 68%, Search 32% |
+| 7d | 2026-12-09 | 124 | 0 | 1 | 765.74 | 0 | Shorts feed 63%, Search 37% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
 - **LOW_IMPRESSIONS_GOOD_RETENTION** (low) — Good retention with low reach (impressions unavailable — views used as a proxy).
 - **WEAK_TOPIC_PACKAGING** (low) — Current title scores 44.7/100 in the title engine; best editorial option scores 44.7.
@@ -21,9 +22,9 @@ https://youtu.be/qeDBpK7-14E
 
 ## First major observed retention drop
 
-- Timestamp: 6s; magnitude: 27 percentage points.
+- Timestamp: 6s; magnitude: 26 percentage points.
 - Active sentence: It broke apart and fell into the ocean, killing everyone aboard.
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 1d and 3d: 42.
+Views gained between 3d and 7d: 3.

@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-09T16:37:38.062Z
+Generated: 2026-12-09T20:28:24.653Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -21,10 +21,10 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Errors/review/blocks | 21 |
 | TikTok today | NOT_SENT |
 | TikTok backlog | 43 |
-| Analytics warehouse | through 2026-12-06 (lag 3 d) |
-| Ops (24 h) | analytics.load 1, publish.success 1, publish.scheduled_verified 1 |
+| Analytics warehouse | through 2026-12-07 (lag 2 d) |
+| Ops (24 h) | analytics.load 2, publish.success 1, publish.scheduled_verified 1, publish.public 1 |
 | Scheduler queue | 2 queued, oldest 2026-12-09 (0 d) |
-| API quota today | 0 / 9800 units (project channel:failure-reconstructed) |
+| API quota today | 20 / 9800 units (project 1012165386949) |
 | YPP readiness (estimate) | subs 33/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
 ## ImpossibleBrief
@@ -32,7 +32,7 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | due-not-produced |
+| Short | not-due |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
@@ -42,9 +42,9 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Scheduler | sla-missed-or-channel-disabled |
 | Ready topic backlog | 468 |
 | Errors/review/blocks | 6 |
-| Analytics warehouse | through 2026-12-06 (lag 3 d) |
-| Ops (24 h) | analytics.load 1 |
+| Analytics warehouse | through 2026-12-07 (lag 2 d) |
+| Ops (24 h) | analytics.load 2 |
 | Scheduler queue | 2 queued, oldest 2026-12-09 (0 d) |
-| API quota today | 12 / 9800 units (project 684098966511) |
-| YPP readiness (estimate) | subs 18/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
+| API quota today | 15 / 9800 units (project 684098966511) |
+| YPP readiness (estimate) | subs 17/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 

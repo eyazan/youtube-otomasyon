@@ -9,11 +9,12 @@ https://youtu.be/UQmcPc4keRo
 | 1d | 2026-11-26 | 1141 | 6 | 1 | — | — |  |
 | 3d | 2026-11-28 | 1254 | 7 | 1 | 78.5 | 0 | Shorts feed 98%, Browse/other YouTube 1% |
 | 7d | 2026-12-03 | 1255 | 7 | 1 | 76.02 | 0 | Shorts feed 97%, Browse/other YouTube 1% |
+| 14d | 2026-12-09 | 1257 | 7 | 1 | 75.85 | 0 | Shorts feed 97%, Browse/other YouTube 1% |
 
-## Diagnosis at 7d
+## Diagnosis at 14d
 
 - **HIGH_VIEWS_LOW_SUB_CONVERSION** (medium) — 0.0 subscribers per 1,000 views.
-- **OUTPERFORMER** (medium) — 1255 views vs channel median 620.5 (n=26 videos).
+- **OUTPERFORMER** (medium) — 1257 views vs channel median 607.5 (n=28 videos).
 
 ## Suggested interventions
 
@@ -27,4 +28,4 @@ https://youtu.be/UQmcPc4keRo
 - Visual type: AI-GENERATED VISUAL
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 3d and 7d: 1.
+Views gained between 7d and 14d: 2.

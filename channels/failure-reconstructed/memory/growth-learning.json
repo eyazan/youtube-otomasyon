@@ -1,16 +1,16 @@
 {
   "channel": "failure-reconstructed",
-  "updatedAt": "2026-12-09T13:09:28.885Z",
+  "updatedAt": "2026-12-09T20:27:47.878Z",
   "caveat": "Associations within this channel only. Topic, timing and packaging confound each other; adopted learning nudges heuristics, it never proves causation.",
   "shorts": {
-    "sampleSize": 52,
+    "sampleSize": 53,
     "status": "adaptive",
     "baselines": {
-      "views": 271,
+      "views": 261,
       "averagePercentageViewed": 60.01,
       "subscribersPer1000Views": 0,
       "watchHoursPer1000Views": 1.92,
-      "engagementPer1000Views": 18.52
+      "engagementPer1000Views": 18.22
     },
     "observations": [
       {
@@ -18,31 +18,31 @@
         "dimension": "hookType",
         "value": "shocking_consequence",
         "sample": 12,
-        "lift": -0.003,
-        "z": -0.05
+        "lift": 0,
+        "z": 0
       },
       {
         "stage": "OBSERVATION",
         "dimension": "hookType",
         "value": "hidden_cause",
         "sample": 4,
-        "lift": 0.129,
-        "z": 0.82
+        "lift": 0.13,
+        "z": 0.84
       },
       {
         "stage": "OBSERVATION",
         "dimension": "hookType",
         "value": "visual_first_reveal",
         "sample": 2,
-        "lift": -0.024,
-        "z": -0.22
+        "lift": -0.019,
+        "z": -0.17
       },
       {
         "stage": "OBSERVATION",
         "dimension": "hookType",
         "value": "human_consequence",
         "sample": 1,
-        "lift": -0.035,
+        "lift": -0.028,
         "z": 0
       },
       {
@@ -50,7 +50,7 @@
         "dimension": "hookType",
         "value": "mechanism_reveal",
         "sample": 1,
-        "lift": -0.257,
+        "lift": -0.24,
         "z": 0
       },
       {
@@ -58,32 +58,32 @@
         "dimension": "topicCluster",
         "value": "structural-failures",
         "sample": 2,
-        "lift": 0.102,
-        "z": 5.79
+        "lift": 0.111,
+        "z": 18.83
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "bridge-failures",
         "sample": 5,
-        "lift": -0.294,
-        "z": -2.03
+        "lift": -0.289,
+        "z": -2.02
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "aviation-failures",
         "sample": 7,
-        "lift": 0.053,
-        "z": 0.36
+        "lift": 0.048,
+        "z": 0.33
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "natural-hazards",
         "sample": 8,
-        "lift": 0.179,
-        "z": 1.31
+        "lift": 0.168,
+        "z": 1.17
       },
       {
         "stage": "OBSERVATION",
@@ -91,70 +91,70 @@
         "value": "nuclear-accidents",
         "sample": 2,
         "lift": 0.124,
-        "z": 0.52
+        "z": 0.53
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "spaceflight-disasters",
         "sample": 3,
-        "lift": 0.206,
-        "z": 0.99
+        "lift": 0.207,
+        "z": 1.02
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "industrial-disasters",
         "sample": 3,
-        "lift": -0.087,
-        "z": -0.34
+        "lift": -0.03,
+        "z": -0.1
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "maritime-disasters",
         "sample": 5,
-        "lift": 0.034,
-        "z": 0.18
+        "lift": 0.044,
+        "z": 0.23
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "infrastructure-failures",
         "sample": 6,
-        "lift": -0.06,
-        "z": -0.41
+        "lift": -0.177,
+        "z": -2.24
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "fire-and-explosions",
-        "sample": 3,
-        "lift": -0.25,
-        "z": -3.22
+        "sample": 4,
+        "lift": -0.057,
+        "z": -0.29
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "rail-disasters",
         "sample": 3,
-        "lift": 0.059,
-        "z": 0.31
+        "lift": 0.063,
+        "z": 0.34
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "materials-failures",
         "sample": 3,
-        "lift": -0.25,
-        "z": -13.93
+        "lift": -0.243,
+        "z": -14.26
       },
       {
         "stage": "OBSERVATION",
         "dimension": "topicCluster",
         "value": "software-and-control-failures",
         "sample": 1,
-        "lift": 0.175,
+        "lift": 0.183,
         "z": 0
       },
       {
@@ -162,87 +162,87 @@
         "dimension": "durationBucket",
         "value": "18-25s",
         "sample": 10,
-        "lift": 0.041,
-        "z": 0.48
+        "lift": 0.044,
+        "z": 0.51
       },
       {
         "stage": "OBSERVATION",
         "dimension": "durationBucket",
         "value": "26-35s",
         "sample": 10,
-        "lift": -0.028,
-        "z": -0.41
+        "lift": -0.022,
+        "z": -0.33
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "why",
         "sample": 5,
-        "lift": 0.003,
-        "z": 0.03
+        "lift": 0.007,
+        "z": 0.07
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "label-colon",
         "sample": 6,
-        "lift": 0.107,
-        "z": 1.09
+        "lift": 0.11,
+        "z": 1.12
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "inside",
         "sample": 4,
-        "lift": 0.01,
-        "z": 0.07
+        "lift": 0.008,
+        "z": 0.05
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "statement",
         "sample": 2,
-        "lift": -0.216,
-        "z": -2.66
+        "lift": -0.207,
+        "z": -2.64
       },
       {
         "stage": "OBSERVATION",
         "dimension": "titlePattern",
         "value": "how",
         "sample": 3,
-        "lift": -0.043,
-        "z": -0.25
+        "lift": -0.032,
+        "z": -0.19
       },
       {
         "stage": "OBSERVATION",
         "dimension": "storyStructure",
         "value": "CONSEQUENCE>FAILURE>CAUSE>ESCALATION>ENGINEERING_REVEAL",
         "sample": 20,
-        "lift": 0.007,
-        "z": 0.12
+        "lift": 0.011,
+        "z": 0.2
       },
       {
         "stage": "OBSERVATION",
         "dimension": "ctaStyle",
         "value": "COMMENT_PROMPT",
         "sample": 8,
-        "lift": 0.054,
-        "z": 0.6
+        "lift": 0.055,
+        "z": 0.61
       },
       {
         "stage": "OBSERVATION",
         "dimension": "ctaStyle",
         "value": "NONE",
         "sample": 12,
-        "lift": -0.025,
-        "z": -0.35
+        "lift": -0.018,
+        "z": -0.26
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishHourUTC",
         "value": "22",
         "sample": 1,
-        "lift": 0.085,
+        "lift": 0.105,
         "z": 0
       },
       {
@@ -250,15 +250,15 @@
         "dimension": "publishHourUTC",
         "value": "18",
         "sample": 19,
-        "lift": 0.003,
-        "z": 0.05
+        "lift": 0.006,
+        "z": 0.11
       },
       {
         "stage": "OBSERVATION",
         "dimension": "publishSlot",
         "value": "18:00 New York",
         "sample": 1,
-        "lift": 0.085,
+        "lift": 0.105,
         "z": 0
       },
       {
@@ -266,32 +266,32 @@
         "dimension": "publishSlot",
         "value": "21:00 TR",
         "sample": 17,
-        "lift": -0.025,
-        "z": -0.47
+        "lift": -0.022,
+        "z": -0.41
       },
       {
         "stage": "OBSERVATION",
         "dimension": "popularityBand",
         "value": "unknown",
         "sample": 18,
-        "lift": -0.019,
-        "z": -0.38
+        "lift": -0.015,
+        "z": -0.29
       },
       {
         "stage": "OBSERVATION",
         "dimension": "openingVisual",
         "value": "REAL_ARCHIVAL",
         "sample": 20,
-        "lift": 0.007,
-        "z": 0.12
+        "lift": 0.011,
+        "z": 0.2
       },
       {
         "stage": "OBSERVATION",
         "dimension": "bucket",
         "value": "A",
         "sample": 20,
-        "lift": 0.007,
-        "z": 0.12
+        "lift": 0.011,
+        "z": 0.2
       }
     ],
     "hypotheses": [
@@ -300,65 +300,65 @@
         "dimension": "hookType",
         "value": "hidden_cause",
         "sample": 4,
-        "lift": 0.129,
-        "z": 0.82
+        "lift": 0.13,
+        "z": 0.84
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
         "value": "bridge-failures",
         "sample": 5,
-        "lift": -0.294,
-        "z": -2.03
+        "lift": -0.289,
+        "z": -2.02
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
         "value": "natural-hazards",
         "sample": 8,
-        "lift": 0.179,
-        "z": 1.31
+        "lift": 0.168,
+        "z": 1.17
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
         "value": "spaceflight-disasters",
         "sample": 3,
-        "lift": 0.206,
-        "z": 0.99
+        "lift": 0.207,
+        "z": 1.02
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
-        "value": "fire-and-explosions",
-        "sample": 3,
-        "lift": -0.25,
-        "z": -3.22
+        "value": "infrastructure-failures",
+        "sample": 6,
+        "lift": -0.177,
+        "z": -2.24
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "topicCluster",
         "value": "materials-failures",
         "sample": 3,
-        "lift": -0.25,
-        "z": -13.93
+        "lift": -0.243,
+        "z": -14.26
       },
       {
         "stage": "HYPOTHESIS",
         "dimension": "titlePattern",
         "value": "label-colon",
         "sample": 6,
-        "lift": 0.107,
-        "z": 1.09
+        "lift": 0.11,
+        "z": 1.12
       }
     ],
     "adopted": [],
     "suppressed": [],
     "adoptedWeights": {
-      "CuriosityScore": 1.109,
-      "EmotionalImpactScore": 1.189,
+      "CuriosityScore": 1.113,
+      "EmotionalImpactScore": 1.186,
       "CommentPotentialScore": 1.114,
-      "NoveltyScore": 1.168
+      "NoveltyScore": 1.175
     },
     "adoptedHookFamilyBonus": {},
     "adoptedTitlePatternBonus": {},

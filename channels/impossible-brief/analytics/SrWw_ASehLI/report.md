@@ -7,11 +7,14 @@ https://youtu.be/SrWw_ASehLI
 | Checkpoint | Collected | Views | Likes | Comments | Avg % viewed | Subs (net) | Top traffic |
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-07 | 342 | 5 | 0 | — | — |  |
+| 3d | 2026-12-09 | 603 | 9 | 0 | 47.94 | 3 | Shorts feed 94%, Search 5% |
 
-## Diagnosis at 1d
+## Diagnosis at 3d
 
-- **INSUFFICIENT_DATA** (high) — 342 views after 1 days — too early/small for rate-based conclusions.
+- **HEALTHY** (low) — No problem pattern detected with available data.
 
 ## Suggested interventions
 
-- INSUFFICIENT DATA → no intervention; wait for the next checkpoint.
+- HEALTHY → no action.
+
+Views gained between 1d and 3d: 261.
