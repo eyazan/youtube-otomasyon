@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-09T02:30:57.151Z",
+  "generatedAt": "2026-12-09T07:10:32.865Z",
   "date": "2026-12-09",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
       "date": "2026-12-09",
-      "todayTopic": null,
-      "shortStatus": "not-due",
+      "todayTopic": "uss-miami-fire-2012",
+      "shortStatus": "scheduled",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": null,
-      "youtubeStatus": "not-uploaded",
-      "publishTime": null,
-      "videoId": null,
+      "qualityGate": "PUBLISH",
+      "youtubeStatus": "scheduled",
+      "publishTime": "2026-12-09T18:00:00.000Z",
+      "videoId": "96gbv89W8GY",
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
-      "backlog": 335,
+      "schedulerHealth": "healthy",
+      "backlog": 334,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-09T02:30:57.185Z",
+        "calculatedAt": "2026-12-09T07:10:32.894Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
-        "readyShorts": 335,
-        "readyLongForm": 333,
-        "daysOfInventory": 335,
+        "readyShorts": 334,
+        "readyLongForm": 332,
+        "daysOfInventory": 334,
         "monthsOfInventory": 11,
         "categoryDistribution": {
           "software-and-control-failures": 20,
@@ -840,7 +840,7 @@
       },
       "platform": {
         "queue": {
-          "depth": 1,
+          "depth": 2,
           "oldestDate": "2026-12-09",
           "oldestAgeDays": 0
         },
@@ -852,10 +852,12 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 2
+          "analytics.load": 1,
+          "publish.success": 1,
+          "publish.scheduled_verified": 1
         },
         "quota": {
-          "usedToday": 136,
+          "usedToday": 1745,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -864,7 +866,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-09T01:58:33.090Z",
+          "subscribersAt": "2026-12-09T07:10:19.957Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -881,15 +883,15 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NO_TODAY_VIDEO",
+        "todayStatus": "NOT_SENT",
         "sent": 10,
         "publicationStateAvailable": false,
-        "backlog": 42,
+        "backlog": 43,
         "failures": 0
       },
       "stateCounts": {
         "generated": 32,
-        "published": 53,
+        "published": 54,
         "failed": 1
       }
     },
@@ -898,7 +900,7 @@
       "name": "ImpossibleBrief",
       "date": "2026-12-09",
       "todayTopic": null,
-      "shortStatus": "not-due",
+      "shortStatus": "due-not-produced",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -912,7 +914,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-09T02:30:57.258Z",
+        "calculatedAt": "2026-12-09T07:10:32.953Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -996,7 +998,7 @@
       },
       "platform": {
         "queue": {
-          "depth": 1,
+          "depth": 2,
           "oldestDate": "2026-12-09",
           "oldestAgeDays": 0
         },
@@ -1008,19 +1010,19 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 2
+          "analytics.load": 1
         },
         "quota": {
-          "usedToday": 0,
+          "usedToday": 99,
           "budget": 9800,
-          "project": "channel:impossible-brief"
+          "project": "684098966511"
         },
         "monetization": {
           "channel": "impossible-brief",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 17,
-          "subscribersAt": "2026-12-09T01:58:39.843Z",
+          "subscribersAt": "2026-12-09T07:10:29.466Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {

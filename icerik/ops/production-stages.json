@@ -2,50 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "47906061972",
-      "attempt": "1",
-      "startedAt": "2026-12-07T20:00:36.213Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": null,
-      "slug": null,
-      "outcome": "NOT_DUE",
-      "reason": "today's Short already exists (oroville-spillway-2017)",
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-12-07T20:00:36.277Z"
-    },
-    {
       "runId": "47911850928",
       "attempt": "1",
       "startedAt": "2026-12-07T20:30:01.133Z",
@@ -1326,6 +1282,62 @@
         }
       },
       "finishedAt": "2026-12-09T01:58:30.225Z"
+    },
+    {
+      "runId": "48248983428",
+      "attempt": "1",
+      "startedAt": "2026-12-09T07:06:10.909Z",
+      "publish": true,
+      "trigger": {
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261209T070504Z-86d81d13"
+      },
+      "targetDay": "2026-12-09",
+      "slug": "uss-miami-fire-2012",
+      "outcome": "UPLOADED",
+      "reason": "premium FR-uss-miami-fire-2012 96gbv89W8GY",
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "FR-uss-miami-fire-2012",
+          "at": "2026-12-09T07:08:30.565Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-09T07:08:30.565Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-09T07:08:30.566Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "96gbv89W8GY",
+          "at": "2026-12-09T07:08:30.566Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-12-09T18:00:00.000Z",
+          "at": "2026-12-09T07:08:30.566Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-09T18:00:00.000Z",
+          "at": "2026-12-09T07:08:30.567Z"
+        }
+      },
+      "finishedAt": "2026-12-09T07:08:30.567Z"
     }
   ]
 }

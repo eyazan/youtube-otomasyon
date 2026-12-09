@@ -1,25 +1,27 @@
 {
-  "at": "2026-12-09T01:58:43.144Z",
-  "runId": "48209104236",
+  "at": "2026-12-09T07:10:33.003Z",
+  "runId": "48248983428",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "before production slot 09:00 Europe/Istanbul",
-      "slug": null,
+      "outcome": "UPLOADED",
+      "category": "SCHEDULED",
+      "scheduled": true,
+      "publication": "SCHEDULED",
+      "publishAt": "2026-12-09T18:00:00.000Z",
+      "reason": "premium FR-uss-miami-fire-2012 96gbv89W8GY",
+      "slug": "uss-miami-fire-2012",
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-09",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261209T070504Z-86d81d13"
       },
       "stages": {
         "RESEARCH": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "FR-uss-miami-fire-2012",
+          "at": "2026-12-09T07:08:30.565Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -31,36 +33,46 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-09T07:08:30.565Z"
         },
         "QA": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-09T07:08:30.566Z"
         },
         "UPLOAD": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "96gbv89W8GY",
+          "at": "2026-12-09T07:08:30.566Z"
         },
         "SCHEDULE": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "2026-12-09T18:00:00.000Z",
+          "at": "2026-12-09T07:08:30.566Z"
         },
         "PUBLISH": {
-          "status": "not-reached"
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-09T18:00:00.000Z",
+          "at": "2026-12-09T07:08:30.567Z"
         }
       }
     },
     {
       "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:30 Europe/Istanbul",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-09",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261209T070504Z-86d81d13"
       },
       "stages": {
         "RESEARCH": {
