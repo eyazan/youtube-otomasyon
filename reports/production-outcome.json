@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-10T13:09:41.668Z",
-  "runId": "48552383451",
+  "at": "2026-12-10T16:36:27.944Z",
+  "runId": "48594572411",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -9,64 +9,19 @@
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
+      "reason": "NO_QUALIFIED_TOPIC: 0 A/B, 0 C (C fallback disabled); skipping is better than publishing weak content [47 unused A topic(s), best viral score 74 < minimum 75; 14 topic(s) at the minimum are bucket B/C, not selectable]",
       "slug": null,
       "videoId": null,
       "targetDay": "2026-12-10",
       "trigger": {
         "event": "repository_dispatch",
-        "correlationId": "production-2-20261210T130504Z-a5441f29"
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "skipped",
-          "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-          "at": "2026-12-10T13:06:35.826Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      }
-    },
-    {
-      "channel": "impossible-brief",
-      "outcome": "BLOCKED",
-      "category": "QUALITY_REJECTED",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
-      "slug": null,
-      "videoId": null,
-      "targetDay": "2026-12-10",
-      "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261210T130504Z-a5441f29"
-      },
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
+          "status": "failed",
+          "detail": "NO_QUALIFIED_TOPIC: 0 A/B, 0 C (C fallback disabled); skipping is better than publishing weak content [47 unused A topic(s), best viral score 74 < minimum 75; 14 topic(s) at the minimum are bucket B/C, not selectable]",
+          "at": "2026-12-10T16:36:27.885Z"
         },
         "SCRIPT": {
           "status": "not-reached"
