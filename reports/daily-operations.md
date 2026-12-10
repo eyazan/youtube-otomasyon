@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-10T16:38:20.033Z
+Generated: 2026-12-10T16:39:17.646Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -45,6 +45,6 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Analytics warehouse | through 2026-12-07 (lag 3 d) |
 | Ops (24 h) | analytics.load 1 |
 | Scheduler queue | 2 queued, oldest 2026-12-10 (0 d) |
-| API quota today | 8 / 9800 units (project 684098966511) |
+| API quota today | 12 / 9800 units (project 684098966511) |
 | YPP readiness (estimate) | subs 17/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
