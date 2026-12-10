@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-10T06:20:55.383Z",
-  "runId": "48486406294",
+  "at": "2026-12-10T07:10:01.447Z",
+  "runId": "48492630282",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -14,14 +14,14 @@
       "videoId": null,
       "targetDay": "2026-12-10",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261210T070504Z-40a37802"
       },
       "stages": {
         "RESEARCH": {
           "status": "skipped",
           "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-          "at": "2026-12-10T06:20:34.573Z"
+          "at": "2026-12-10T07:06:43.688Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -51,18 +51,18 @@
     },
     {
       "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:30 Europe/Istanbul",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-10",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261210T070504Z-40a37802"
       },
       "stages": {
         "RESEARCH": {
