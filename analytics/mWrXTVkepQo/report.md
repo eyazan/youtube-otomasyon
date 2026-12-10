@@ -10,10 +10,11 @@ https://youtu.be/mWrXTVkepQo
 | 3d | 2026-11-13 | 31 | 0 | 1 | 88.8 | 0 | Shorts feed 86%, Search 14% |
 | 7d | 2026-11-17 | 36 | 0 | 1 | 52.400000000000006 | 0 | Search 78%, Shorts feed 22% |
 | 14d | 2026-11-24 | 37 | 0 | 1 | 51.44 | 0 | Search 78%, Shorts feed 22% |
+| 30d | 2026-12-10 | 37 | 0 | 1 | 51.44 | 0 | Search 78%, Shorts feed 22% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
-- **INSUFFICIENT_DATA** (high) — 37 views after 14 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 37 views after 30 days — too early/small for rate-based conclusions.
 - **WEAK_TOPIC_PACKAGING** (low) — Current title scores 25.8/100 in the title engine; best editorial option scores 39.6.
 
 ## Suggested interventions
@@ -28,4 +29,4 @@ https://youtu.be/mWrXTVkepQo
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 7d and 14d: 1.
+Views gained between 14d and 30d: 0.
