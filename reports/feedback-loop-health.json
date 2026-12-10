@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-09T16:39:02.147Z",
+  "generatedAt": "2026-12-10T06:52:37.753Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -8,36 +8,36 @@
       "verdict": "CLOSED_LOOP_WORKING",
       "mode": "adaptive",
       "publishedVideos": 54,
-      "performanceRows": 53,
-      "diagnosisRows": 338,
+      "performanceRows": 54,
+      "diagnosisRows": 344,
       "learning": {
-        "updatedAt": "2026-12-09T16:38:56.679Z",
-        "sampleSize": 52,
+        "updatedAt": "2026-12-10T06:52:33.135Z",
+        "sampleSize": 53,
         "status": "adaptive",
         "observations": 35,
-        "hypotheses": 7,
+        "hypotheses": 8,
         "adopted": 0,
         "suppressed": 0
       },
       "metricCoverage": {
         "views": {
-          "available": 52,
-          "total": 52,
+          "available": 53,
+          "total": 53,
           "ratio": 1
         },
         "retention": {
-          "available": 48,
-          "total": 52,
-          "ratio": 0.923
+          "available": 50,
+          "total": 53,
+          "ratio": 0.943
         },
         "subscribersPer1000": {
-          "available": 48,
-          "total": 52,
-          "ratio": 0.923
+          "available": 50,
+          "total": 53,
+          "ratio": 0.943
         },
         "engagement": {
-          "available": 52,
-          "total": 52,
+          "available": 53,
+          "total": 53,
           "ratio": 1
         }
       },
@@ -79,20 +79,6 @@
         "lateCheckpointCount": 118,
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
-          {
-            "videoId": "qeDBpK7-14E",
-            "label": "1h",
-            "scheduledHours": 1,
-            "collectedAgeHours": 14.01,
-            "driftHours": 13.01
-          },
-          {
-            "videoId": "ZMUBp0hfJLk",
-            "label": "6h",
-            "scheduledHours": 6,
-            "collectedAgeHours": 19.13,
-            "driftHours": 13.13
-          },
           {
             "videoId": "A-IgHh6J_ZU",
             "label": "6h",
@@ -148,6 +134,20 @@
             "scheduledHours": 6,
             "collectedAgeHours": 19.15,
             "driftHours": 13.15
+          },
+          {
+            "videoId": "qeDBpK7-14E",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 13.16,
+            "driftHours": 7.16
+          },
+          {
+            "videoId": "qeDBpK7-14E",
+            "label": "1h",
+            "scheduledHours": 1,
+            "collectedAgeHours": 14.01,
+            "driftHours": 13.01
           }
         ]
       },
@@ -160,9 +160,9 @@
       "mode": "adaptive",
       "publishedVideos": 28,
       "performanceRows": 29,
-      "diagnosisRows": 198,
+      "diagnosisRows": 199,
       "learning": {
-        "updatedAt": "2026-12-09T16:38:57.933Z",
+        "updatedAt": "2026-12-10T06:52:34.231Z",
         "sampleSize": 28,
         "status": "adaptive",
         "observations": 31,
@@ -245,13 +245,6 @@
             "driftHours": 12.6
           },
           {
-            "videoId": "UQmcPc4keRo",
-            "label": "7d",
-            "scheduledHours": 168,
-            "collectedAgeHours": 180.9,
-            "driftHours": 12.9
-          },
-          {
             "videoId": "b7LByhFrMMc",
             "label": "6h",
             "scheduledHours": 6,
@@ -299,6 +292,13 @@
             "scheduledHours": 168,
             "collectedAgeHours": 175.91,
             "driftHours": 7.91
+          },
+          {
+            "videoId": "UQmcPc4keRo",
+            "label": "7d",
+            "scheduledHours": 168,
+            "collectedAgeHours": 180.9,
+            "driftHours": 12.9
           }
         ]
       },
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-09T16:38:59.007Z",
+        "updatedAt": "2026-12-10T06:52:35.471Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
