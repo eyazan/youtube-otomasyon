@@ -1,10 +1,10 @@
 # Growth dashboard
 
-Generated 2026-12-10T23:44:56.243Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-11T00:23:45.382Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
-**Shorts health** — last published 2026-12-09T18:00:00.000Z · 54 published · inventory A70/B141/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-09T18:00:00.000Z · 54 published · inventory A70/B141/C60/D59 · next: ocean-ranger-1982 (EXPLORE (0.25): under-sampled cluster industrial-disasters)
 
 **Long-form health** — cycle 2026-W50: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W50 already QUALITY_BLOCKED)
 
