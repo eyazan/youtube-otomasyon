@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T16:38:18.521Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T23:11:43.176Z",
+  "date": "2026-12-12",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "shortStatus": "not-due",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -15,13 +15,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 334,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-11T16:38:18.550Z",
+        "calculatedAt": "2026-12-11T23:11:43.223Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -840,31 +840,31 @@
       },
       "platform": {
         "queue": {
-          "depth": 2,
-          "oldestDate": "2026-12-11",
-          "oldestAgeDays": 0
+          "depth": 1,
+          "oldestDate": "2026-12-12",
+          "oldestAgeDays": -1
         },
         "analyticsFreshness": {
           "channel": "failure-reconstructed",
-          "lastSyncAt": "2026-12-10T22:18:56.000Z",
-          "newestDay": "2026-12-08",
-          "lagDays": 3,
+          "lastSyncAt": "2026-12-11T23:11:21.873Z",
+          "newestDay": "2026-12-09",
+          "lagDays": 2,
           "errors": []
         },
         "ops24h": {
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 0,
+          "usedToday": 35,
           "budget": 9800,
-          "project": "channel:failure-reconstructed"
+          "project": "1012165386949"
         },
         "monetization": {
           "channel": "failure-reconstructed",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-11T16:36:26.056Z",
+          "subscribersAt": "2026-12-11T23:11:12.402Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -896,9 +896,9 @@
     {
       "channel": "impossible-brief",
       "name": "ImpossibleBrief",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "shortStatus": "not-due",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -906,13 +906,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-11T16:38:18.606Z",
+        "calculatedAt": "2026-12-11T23:11:43.312Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -996,22 +996,22 @@
       },
       "platform": {
         "queue": {
-          "depth": 2,
-          "oldestDate": "2026-12-11",
-          "oldestAgeDays": 0
+          "depth": 1,
+          "oldestDate": "2026-12-12",
+          "oldestAgeDays": -1
         },
         "analyticsFreshness": {
           "channel": "impossible-brief",
-          "lastSyncAt": "2026-12-10T22:19:17.778Z",
-          "newestDay": "2026-12-08",
-          "lagDays": 3,
+          "lastSyncAt": "2026-12-11T23:11:38.588Z",
+          "newestDay": "2026-12-09",
+          "lagDays": 2,
           "errors": []
         },
         "ops24h": {
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 18,
+          "usedToday": 21,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,7 +1020,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 17,
-          "subscribersAt": "2026-12-11T13:09:14.611Z",
+          "subscribersAt": "2026-12-11T23:11:32.766Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
