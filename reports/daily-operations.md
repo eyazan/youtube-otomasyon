@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-12T16:38:00.024Z
+Generated: 2026-12-12T21:56:33.587Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -9,22 +9,22 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | due-not-produced |
+| Short | not-due |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
 | Publish time | unavailable |
 | Video ID | unavailable |
 | Analytics | measured |
-| Scheduler | sla-missed-or-channel-disabled |
+| Scheduler | pending-before-deadline |
 | Ready topic backlog | 334 |
 | Errors/review/blocks | 21 |
 | TikTok today | NO_TODAY_VIDEO |
 | TikTok backlog | 43 |
-| Analytics warehouse | through 2026-12-09 (lag 3 d) |
-| Ops (24 h) | analytics.load 1 |
-| Scheduler queue | 2 queued, oldest 2026-12-12 (0 d) |
-| API quota today | 0 / 9800 units (project channel:failure-reconstructed) |
+| Analytics warehouse | through 2026-12-10 (lag 2 d) |
+| Ops (24 h) | analytics.load 2 |
+| Scheduler queue | 1 queued, oldest 2026-12-13 (-1 d) |
+| API quota today | 35 / 9800 units (project 1012165386949) |
 | YPP readiness (estimate) | subs 33/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
 ## ImpossibleBrief
@@ -32,19 +32,19 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | due-not-produced |
+| Short | not-due |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
 | Publish time | unavailable |
 | Video ID | unavailable |
 | Analytics | measured |
-| Scheduler | sla-missed-or-channel-disabled |
+| Scheduler | pending-before-deadline |
 | Ready topic backlog | 468 |
 | Errors/review/blocks | 6 |
-| Analytics warehouse | through 2026-12-09 (lag 3 d) |
-| Ops (24 h) | analytics.load 1 |
-| Scheduler queue | 2 queued, oldest 2026-12-12 (0 d) |
-| API quota today | 18 / 9800 units (project 684098966511) |
+| Analytics warehouse | through 2026-12-10 (lag 2 d) |
+| Ops (24 h) | analytics.load 2 |
+| Scheduler queue | 1 queued, oldest 2026-12-13 (-1 d) |
+| API quota today | 21 / 9800 units (project 684098966511) |
 | YPP readiness (estimate) | subs 17/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 

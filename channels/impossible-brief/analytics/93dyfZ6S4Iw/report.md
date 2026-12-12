@@ -10,13 +10,14 @@ https://youtu.be/93dyfZ6S4Iw
 | 3d | 2026-11-15 | 14 | 2 | 1 | 39.26 | 0 | Shorts feed 100%, Direct/unknown 0% |
 | 7d | 2026-11-19 | 14 | 2 | 1 | 39.26 | 0 | Shorts feed 79%, Search 21% |
 | 14d | 2026-11-26 | 14 | 2 | 1 | 39.26 | 0 | Shorts feed 79%, Search 21% |
+| 30d | 2026-12-12 | 14 | 2 | 1 | 39.26 | 0 | Shorts feed 79%, Search 21% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
-- **INSUFFICIENT_DATA** (high) — 14 views after 14 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 14 views after 30 days — too early/small for rate-based conclusions.
 
 ## Suggested interventions
 
 - INSUFFICIENT DATA → no intervention; wait for the next checkpoint.
 
-Views gained between 7d and 14d: 0.
+Views gained between 14d and 30d: 0.
