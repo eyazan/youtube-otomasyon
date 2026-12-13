@@ -9,10 +9,11 @@ https://youtu.be/FjZmNkYO3RU
 | 1d | 2026-11-30 | 955 | 0 | 1 | — | — |  |
 | 3d | 2026-12-03 | 952 | 0 | 1 | 33.7 | 0 | Shorts feed 99%, Search 1% |
 | 7d | 2026-12-06 | 952 | 0 | 1 | 34.03 | 0 | Shorts feed 99%, Search 1% |
+| 14d | 2026-12-13 | 953 | 0 | 1 | 34.03 | 0 | Shorts feed 99%, Search 1% |
 
-## Diagnosis at 7d
+## Diagnosis at 14d
 
-- **OUTPERFORMER** (medium) — 952 views vs channel median 305 (n=50 videos).
+- **OUTPERFORMER** (medium) — 953 views vs channel median 274.5 (n=52 videos).
 
 ## Suggested interventions
 
@@ -25,4 +26,4 @@ https://youtu.be/FjZmNkYO3RU
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 3d and 7d: 0.
+Views gained between 7d and 14d: 1.

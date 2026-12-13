@@ -8,8 +8,9 @@ https://youtu.be/SrWw_ASehLI
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-07 | 342 | 5 | 0 | — | — |  |
 | 3d | 2026-12-09 | 603 | 9 | 0 | 47.94 | 3 | Shorts feed 94%, Search 5% |
+| 7d | 2026-12-13 | 625 | 10 | 0 | 55.48 | 3 | Shorts feed 93%, Search 6% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
 - **HEALTHY** (low) — No problem pattern detected with available data.
 
@@ -17,4 +18,4 @@ https://youtu.be/SrWw_ASehLI
 
 - HEALTHY → no action.
 
-Views gained between 1d and 3d: 261.
+Views gained between 3d and 7d: 22.
