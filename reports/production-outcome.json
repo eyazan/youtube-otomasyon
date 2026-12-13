@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-13T06:01:07.325Z",
-  "runId": "49074363264",
+  "at": "2026-12-13T06:34:43.755Z",
+  "runId": "49077040633",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -21,7 +21,7 @@
         "RESEARCH": {
           "status": "skipped",
           "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-          "at": "2026-12-13T06:00:53.659Z"
+          "at": "2026-12-13T06:32:08.195Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -51,15 +51,15 @@
     },
     {
       "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:30 Europe/Istanbul",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-13",
       "trigger": {
         "event": "schedule",
         "correlationId": null
