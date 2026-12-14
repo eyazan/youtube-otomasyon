@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-14T05:04:07.251Z",
+  "generatedAt": "2026-12-14T22:35:22.710Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -9,9 +9,9 @@
       "mode": "adaptive",
       "publishedVideos": 54,
       "performanceRows": 54,
-      "diagnosisRows": 349,
+      "diagnosisRows": 350,
       "learning": {
-        "updatedAt": "2026-12-14T05:04:03.023Z",
+        "updatedAt": "2026-12-14T22:35:03.906Z",
         "sampleSize": 53,
         "status": "adaptive",
         "observations": 35,
@@ -76,16 +76,9 @@
         }
       ],
       "timing": {
-        "lateCheckpointCount": 123,
+        "lateCheckpointCount": 124,
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
-          {
-            "videoId": "qeDBpK7-14E",
-            "label": "1h",
-            "scheduledHours": 1,
-            "collectedAgeHours": 14.01,
-            "driftHours": 13.01
-          },
           {
             "videoId": "mWrXTVkepQo",
             "label": "6h",
@@ -148,6 +141,13 @@
             "scheduledHours": 336,
             "collectedAgeHours": 339.23,
             "driftHours": 3.23
+          },
+          {
+            "videoId": "Cl82k3U1MA8",
+            "label": "7d",
+            "scheduledHours": 168,
+            "collectedAgeHours": 172.58,
+            "driftHours": 4.58
           }
         ]
       },
@@ -162,7 +162,7 @@
       "performanceRows": 29,
       "diagnosisRows": 203,
       "learning": {
-        "updatedAt": "2026-12-14T05:04:03.981Z",
+        "updatedAt": "2026-12-14T22:35:14.914Z",
         "sampleSize": 28,
         "status": "adaptive",
         "observations": 31,
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-14T05:04:04.926Z",
+        "updatedAt": "2026-12-14T22:35:20.723Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
