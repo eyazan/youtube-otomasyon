@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:09:30.290Z",
+  "generatedAt": "2026-12-14T17:01:13.579Z",
   "date": "2026-12-14",
   "channels": [
     {
@@ -7,7 +7,7 @@
       "name": "Failure Reconstructed",
       "date": "2026-12-14",
       "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "shortStatus": "not-due",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -15,13 +15,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
+      "schedulerHealth": "sla-missed-or-channel-disabled",
       "backlog": 334,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-14T13:09:30.325Z",
+        "calculatedAt": "2026-12-14T17:01:13.623Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -855,7 +855,7 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 8,
+          "usedToday": 18,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -864,7 +864,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-14T13:09:16.608Z",
+          "subscribersAt": "2026-12-14T17:00:58.879Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -898,7 +898,7 @@
       "name": "ImpossibleBrief",
       "date": "2026-12-14",
       "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "shortStatus": "not-due",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -906,13 +906,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
+      "schedulerHealth": "sla-missed-or-channel-disabled",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-14T13:09:30.399Z",
+        "calculatedAt": "2026-12-14T17:01:13.713Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1011,9 +1011,9 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 6,
+          "usedToday": 0,
           "budget": 9800,
-          "project": "684098966511"
+          "project": "channel:impossible-brief"
         },
         "monetization": {
           "channel": "impossible-brief",
