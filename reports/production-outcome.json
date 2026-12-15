@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-14T17:00:57.578Z",
-  "runId": "49336655556",
+  "at": "2026-12-15T01:15:15.382Z",
+  "runId": "49436333895",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -9,12 +9,57 @@
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
+      "reason": "before production slot 09:00 Europe/Istanbul",
       "slug": null,
       "videoId": null,
       "targetDay": null,
       "trigger": {
-        "event": "repository_dispatch",
+        "event": "schedule",
+        "correlationId": null
+      },
+      "stages": {
+        "RESEARCH": {
+          "status": "not-reached"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "not-reached"
+        },
+        "QA": {
+          "status": "not-reached"
+        },
+        "UPLOAD": {
+          "status": "not-reached"
+        },
+        "SCHEDULE": {
+          "status": "not-reached"
+        },
+        "PUBLISH": {
+          "status": "not-reached"
+        }
+      }
+    },
+    {
+      "channel": "impossible-brief",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "before production slot 09:30 Europe/Istanbul",
+      "slug": null,
+      "videoId": null,
+      "targetDay": null,
+      "trigger": {
+        "event": "schedule",
         "correlationId": null
       },
       "stages": {

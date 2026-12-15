@@ -8,10 +8,11 @@ https://youtu.be/Cl82k3U1MA8
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-08 | 45 | 0 | 1 | — | — |  |
 | 3d | 2026-12-10 | 61 | 0 | 1 | 38.22 | 0 | Shorts feed 58%, Search 37% |
+| 7d | 2026-12-15 | 65 | 0 | 1 | 37.34 | 0 | Shorts feed 55%, Search 41% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
-- **INSUFFICIENT_DATA** (high) — 61 views after 3 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 65 views after 8 days — too early/small for rate-based conclusions.
 
 ## Suggested interventions
 
@@ -19,9 +20,9 @@ https://youtu.be/Cl82k3U1MA8
 
 ## First major observed retention drop
 
-- Timestamp: 8s; magnitude: 27 percentage points.
+- Timestamp: 8s; magnitude: 31 percentage points.
 - Active sentence: A hole had opened in the concrete chute.
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 1d and 3d: 16.
+Views gained between 3d and 7d: 4.
