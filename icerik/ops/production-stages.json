@@ -2,50 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "49704423839",
-      "attempt": "1",
-      "startedAt": "2026-12-16T02:48:00.166Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": null,
-      "slug": null,
-      "outcome": "NOT_DUE",
-      "reason": "before production slot 09:00 Europe/Istanbul",
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-12-16T02:48:00.187Z"
-    },
-    {
       "runId": "49706197862",
       "attempt": "1",
       "startedAt": "2026-12-16T03:01:03.136Z",
@@ -1338,6 +1294,62 @@
         }
       },
       "finishedAt": "2026-12-17T07:09:28.649Z"
+    },
+    {
+      "runId": "50055780770",
+      "attempt": "1",
+      "startedAt": "2026-12-17T12:45:53.554Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": "2026-12-17",
+      "slug": "ups-1354-2013",
+      "outcome": "UPLOADED",
+      "reason": "premium FR-ups-1354-2013 F9Z54IirLeM",
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "FR-ups-1354-2013",
+          "at": "2026-12-17T12:49:07.324Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-17T12:49:07.325Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-17T12:49:07.326Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "F9Z54IirLeM",
+          "at": "2026-12-17T12:49:07.326Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-12-17T18:00:00.000Z",
+          "at": "2026-12-17T12:49:07.327Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-17T18:00:00.000Z",
+          "at": "2026-12-17T12:49:07.327Z"
+        }
+      },
+      "finishedAt": "2026-12-17T12:49:07.328Z"
     }
   ]
 }

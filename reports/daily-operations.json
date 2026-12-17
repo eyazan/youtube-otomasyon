@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-17T07:12:35.547Z",
+  "generatedAt": "2026-12-17T12:52:11.311Z",
   "date": "2026-12-17",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
       "date": "2026-12-17",
-      "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "todayTopic": "ups-1354-2013",
+      "shortStatus": "scheduled",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": null,
-      "youtubeStatus": "not-uploaded",
-      "publishTime": null,
-      "videoId": null,
+      "qualityGate": "PUBLISH",
+      "youtubeStatus": "scheduled",
+      "publishTime": "2026-12-17T18:00:00.000Z",
+      "videoId": "F9Z54IirLeM",
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
-      "backlog": 334,
+      "schedulerHealth": "healthy",
+      "backlog": 333,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-17T07:12:35.591Z",
+        "calculatedAt": "2026-12-17T12:52:11.359Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
-        "readyShorts": 334,
-        "readyLongForm": 332,
-        "daysOfInventory": 334,
-        "monthsOfInventory": 11,
+        "readyShorts": 333,
+        "readyLongForm": 331,
+        "daysOfInventory": 333,
+        "monthsOfInventory": 10.9,
         "categoryDistribution": {
           "software-and-control-failures": 20,
           "industrial-disasters": 26,
@@ -852,10 +852,12 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 1
+          "analytics.load": 1,
+          "publish.success": 1,
+          "publish.scheduled_verified": 1
         },
         "quota": {
-          "usedToday": 139,
+          "usedToday": 1614,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -864,7 +866,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-17T07:12:18.183Z",
+          "subscribersAt": "2026-12-17T12:51:51.425Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -881,15 +883,15 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NO_TODAY_VIDEO",
+        "todayStatus": "NOT_SENT",
         "sent": 10,
         "publicationStateAvailable": false,
-        "backlog": 43,
+        "backlog": 44,
         "failures": 0
       },
       "stateCounts": {
         "generated": 32,
-        "published": 54,
+        "published": 55,
         "failed": 1
       }
     },
@@ -912,7 +914,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-17T07:12:35.684Z",
+        "calculatedAt": "2026-12-17T12:52:11.447Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1011,7 +1013,7 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 99,
+          "usedToday": 6,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,7 +1022,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 17,
-          "subscribersAt": "2026-12-17T07:12:30.097Z",
+          "subscribersAt": "2026-12-17T12:52:05.647Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
