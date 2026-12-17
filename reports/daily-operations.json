@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-17T20:41:51.216Z",
-  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T21:08:59.684Z",
+  "date": "2026-12-18",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
-      "date": "2026-12-17",
-      "todayTopic": "ups-1354-2013",
-      "shortStatus": "scheduled",
+      "date": "2026-12-18",
+      "todayTopic": null,
+      "shortStatus": "not-due",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": "PUBLISH",
-      "youtubeStatus": "scheduled",
-      "publishTime": "2026-12-17T18:00:00.000Z",
-      "videoId": "F9Z54IirLeM",
+      "qualityGate": null,
+      "youtubeStatus": "not-uploaded",
+      "publishTime": null,
+      "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "healthy",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 333,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-17T20:41:51.260Z",
+        "calculatedAt": "2026-12-17T21:08:59.712Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -858,7 +858,7 @@
           "publish.public": 1
         },
         "quota": {
-          "usedToday": 1738,
+          "usedToday": 1744,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -884,7 +884,7 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NOT_SENT",
+        "todayStatus": "NO_TODAY_VIDEO",
         "sent": 10,
         "publicationStateAvailable": false,
         "backlog": 44,
@@ -899,7 +899,7 @@
     {
       "channel": "impossible-brief",
       "name": "ImpossibleBrief",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "todayTopic": null,
       "shortStatus": "not-due",
       "longStatus": "due-not-produced",
@@ -909,13 +909,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-17T20:41:51.344Z",
+        "calculatedAt": "2026-12-17T21:08:59.771Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1014,9 +1014,9 @@
           "analytics.load": 2
         },
         "quota": {
-          "usedToday": 93,
+          "usedToday": 0,
           "budget": 9800,
-          "project": "684098966511"
+          "project": "channel:impossible-brief"
         },
         "monetization": {
           "channel": "impossible-brief",
