@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-17T18:31:37.055Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-17T19:06:11.129Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -12,9 +12,9 @@ Generated 2026-12-17T18:31:37.055Z. Per-channel baselines are computed separatel
 
 **Content clusters** — 12 · integrity OK
 
-**Growth / subscriber conversion** — tracked 54 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 55 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=53, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=54, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
@@ -23,8 +23,8 @@ Generated 2026-12-17T18:31:37.055Z. Per-channel baselines are computed separatel
 - apollo-1-1967 (C): VideoPotential 87 in experimental band 58–71; sources 41 < 62
 - munich-1958 (C): VideoPotential 85 in experimental band 58–71; sources 41 < 62
 - skylab-1973 (C): VideoPotential 84 in experimental band 58–71; sources 41 < 62
-- vanguard-1957 (C): VideoPotential 83 in experimental band 58–71; sources 41 < 62
 - castle-bravo-1954 (C): VideoPotential 84 in experimental band 58–71; sources 41 < 62
+- vanguard-1957 (C): VideoPotential 83 in experimental band 58–71; sources 41 < 62
 
 **Recent alerts**
 
