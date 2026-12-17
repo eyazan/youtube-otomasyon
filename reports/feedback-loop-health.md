@@ -1,11 +1,11 @@
 # Growth Feedback Loop Health
 
-Generated: 2026-12-17T14:26:03.707Z
+Generated: 2026-12-17T19:44:54.864Z
 Portfolio verdict: **CLOSED_LOOP_WORKING**
 
 | Channel | Verdict | Mode | Samples | Performance rows | Diagnoses | Late checkpoints |
 |---|---|---|---:|---:|---:|---:|
-| failure-reconstructed | CLOSED_LOOP_WORKING | adaptive | 53 | 54 | 353 | 124 |
+| failure-reconstructed | CLOSED_LOOP_WORKING | adaptive | 54 | 55 | 355 | 124 |
 | impossible-brief | CLOSED_LOOP_WORKING | adaptive | 28 | 29 | 204 | 59 |
 | critical-thread | CLOSED_LOOP_WORKING | observing | 6 | 7 | 27 | 22 |
 | behind-the-ordinary | CLOSED_LOOP_WORKING | observing | 2 | 2 | 3 | 6 |
