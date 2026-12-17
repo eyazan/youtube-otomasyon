@@ -10,10 +10,11 @@ https://youtu.be/n-H4LJkvT1Q
 | 3d | 2026-11-20 | 74 | 0 | 1 | 46.16 | 0 | Shorts feed 60%, Search 37% |
 | 7d | 2026-11-24 | 78 | 0 | 1 | 45.25 | 0 | Search 53%, Shorts feed 45% |
 | 14d | 2026-12-02 | 79 | 0 | 1 | 44.65 | 0 | Search 56%, Shorts feed 43% |
+| 30d | 2026-12-17 | 79 | 0 | 1 | 44.65 | 0 | Search 56%, Shorts feed 43% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
-- **INSUFFICIENT_DATA** (high) — 79 views after 15 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 79 views after 30 days — too early/small for rate-based conclusions.
 
 ## Suggested interventions
 
@@ -26,4 +27,4 @@ https://youtu.be/n-H4LJkvT1Q
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 7d and 14d: 1.
+Views gained between 14d and 30d: 0.
