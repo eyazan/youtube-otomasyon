@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-18T21:04:48.886Z
+Generated: 2026-12-19T07:10:01.127Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -9,7 +9,7 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | not-due |
+| Short | due-not-produced |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
@@ -21,10 +21,10 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Errors/review/blocks | 21 |
 | TikTok today | NO_TODAY_VIDEO |
 | TikTok backlog | 44 |
-| Analytics warehouse | through 2026-12-16 (lag 2 d) |
+| Analytics warehouse | through 2026-12-16 (lag 3 d) |
 | Ops (24 h) | analytics.load 1 |
-| Scheduler queue | 2 queued, oldest 2026-12-18 (0 d) |
-| API quota today | 147 / 9800 units (project 1012165386949) |
+| Scheduler queue | 2 queued, oldest 2026-12-19 (0 d) |
+| API quota today | 149 / 9800 units (project 1012165386949) |
 | YPP readiness (estimate) | subs 33/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
 ## ImpossibleBrief
@@ -32,7 +32,7 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Signal | Status |
 |---|---|
 | Today topic | unavailable |
-| Short | not-due |
+| Short | due-not-produced |
 | Long | due-not-produced |
 | Quality | unavailable / unavailable |
 | YouTube | not-uploaded |
@@ -42,9 +42,9 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Scheduler | pending-before-deadline |
 | Ready topic backlog | 468 |
 | Errors/review/blocks | 6 |
-| Analytics warehouse | through 2026-12-16 (lag 2 d) |
+| Analytics warehouse | through 2026-12-16 (lag 3 d) |
 | Ops (24 h) | analytics.load 1 |
-| Scheduler queue | 2 queued, oldest 2026-12-18 (0 d) |
-| API quota today | 0 / 9800 units (project channel:impossible-brief) |
+| Scheduler queue | 2 queued, oldest 2026-12-19 (0 d) |
+| API quota today | 99 / 9800 units (project 684098966511) |
 | YPP readiness (estimate) | subs 17/1,000 · long-form watch h (365 d) unavailable/4,000 · Shorts views (90 d) unavailable/10M |
 
