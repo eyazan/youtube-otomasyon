@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-20T17:51:19.370Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-20T18:33:54.384Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -23,8 +23,8 @@ Generated 2026-12-20T17:51:19.370Z. Per-channel baselines are computed separatel
 - apollo-1-1967 (C): VideoPotential 87 in experimental band 58–71; sources 41 < 62
 - munich-1958 (C): VideoPotential 85 in experimental band 58–71; sources 41 < 62
 - skylab-1973 (C): VideoPotential 84 in experimental band 58–71; sources 41 < 62
-- castle-bravo-1954 (C): VideoPotential 84 in experimental band 58–71; sources 41 < 62
 - vanguard-1957 (C): VideoPotential 83 in experimental band 58–71; sources 41 < 62
+- castle-bravo-1954 (C): VideoPotential 84 in experimental band 58–71; sources 41 < 62
 
 **Recent alerts**
 
