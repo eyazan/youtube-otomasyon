@@ -1,6 +1,6 @@
 # Growth Feedback Loop Health
 
-Generated: 2026-12-20T10:49:20.460Z
+Generated: 2026-12-20T16:08:17.993Z
 Portfolio verdict: **CLOSED_LOOP_WORKING**
 
 | Channel | Verdict | Mode | Samples | Performance rows | Diagnoses | Late checkpoints |
