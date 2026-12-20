@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T20:14:09.270Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T07:09:20.644Z",
+  "date": "2026-12-20",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "todayTopic": null,
-      "shortStatus": "not-due",
+      "shortStatus": "due-not-produced",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -15,13 +15,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 333,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-19T20:14:09.311Z",
+        "calculatedAt": "2026-12-20T07:09:20.673Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -841,30 +841,30 @@
       "platform": {
         "queue": {
           "depth": 2,
-          "oldestDate": "2026-12-19",
+          "oldestDate": "2026-12-20",
           "oldestAgeDays": 0
         },
         "analyticsFreshness": {
           "channel": "failure-reconstructed",
           "lastSyncAt": "2026-12-19T11:50:13.823Z",
           "newestDay": "2026-12-17",
-          "lagDays": 2,
+          "lagDays": 3,
           "errors": []
         },
         "ops24h": {
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 0,
+          "usedToday": 149,
           "budget": 9800,
-          "project": "channel:failure-reconstructed"
+          "project": "1012165386949"
         },
         "monetization": {
           "channel": "failure-reconstructed",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-19T19:55:26.106Z",
+          "subscribersAt": "2026-12-20T07:09:09.016Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -896,9 +896,9 @@
     {
       "channel": "impossible-brief",
       "name": "ImpossibleBrief",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "todayTopic": null,
-      "shortStatus": "not-due",
+      "shortStatus": "due-not-produced",
       "longStatus": "due-not-produced",
       "qualityScore": null,
       "qualityGate": null,
@@ -906,13 +906,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-19T20:14:09.399Z",
+        "calculatedAt": "2026-12-20T07:09:20.732Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -997,21 +997,21 @@
       "platform": {
         "queue": {
           "depth": 2,
-          "oldestDate": "2026-12-19",
+          "oldestDate": "2026-12-20",
           "oldestAgeDays": 0
         },
         "analyticsFreshness": {
           "channel": "impossible-brief",
           "lastSyncAt": "2026-12-19T11:50:29.890Z",
           "newestDay": "2026-12-17",
-          "lagDays": 2,
+          "lagDays": 3,
           "errors": []
         },
         "ops24h": {
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 99,
+          "usedToday": 101,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,7 +1020,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 17,
-          "subscribersAt": "2026-12-19T19:55:35.426Z",
+          "subscribersAt": "2026-12-20T07:09:16.682Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
