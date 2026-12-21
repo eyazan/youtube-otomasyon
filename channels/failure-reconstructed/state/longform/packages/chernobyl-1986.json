@@ -3,7 +3,7 @@
   "channel": "failure-reconstructed",
   "channelName": "Failure Reconstructed",
   "contentType": "long",
-  "createdAt": "2026-12-14T01:10:32.464Z",
+  "createdAt": "2026-12-21T07:09:08.115Z",
   "topic": {
     "id": "chernobyl-1986",
     "slug": "chernobyl-1986",
@@ -60,7 +60,7 @@
       "ShortsEvidence": {
         "value": 76,
         "basis": "measured",
-        "note": "best cluster Short 1383 views vs channel median 261; best subscriber conversion 0.00145; best growth score 69.9 — MODE B: Short proved demand"
+        "note": "best cluster Short 1383 views vs channel median 261; best subscriber conversion 0.00145; best growth score 71 — MODE B: Short proved demand"
       },
       "SeriesPotential": {
         "value": 91,
@@ -117,7 +117,7 @@
       "licence": "CC BY-SA 4.0 — facts only; never narrate verbatim"
     },
     "gaps": [],
-    "reuseCount": 8
+    "reuseCount": 9
   },
   "outline": {
     "structure": [
@@ -1607,29 +1607,29 @@
         "ungrammatical": false
       },
       {
-        "title": "The Hidden Weakness Inside Chernobyl",
-        "source": "hidden-weakness",
-        "pattern": "statement",
+        "title": "The Failure Chain That Destroyed Chernobyl",
+        "source": "failure-chain",
+        "pattern": "the-x-that",
         "scores": {
-          "clarity": 94,
-          "curiosity": 76,
-          "specificity": 71,
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 77,
           "truthfulness": 100,
           "searchIntent": 75,
-          "channelIdentity": 50,
-          "ctrPotential": 79,
-          "novelty": 77,
+          "channelIdentity": 74,
+          "ctrPotential": 63,
+          "novelty": 73,
           "evergreenPotential": 85,
-          "consequence": 42,
+          "consequence": 80,
           "compactness": 100,
           "recognizability": 100,
-          "nonRedundancy": 77,
+          "nonRedundancy": 73,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
           "patternFreshness": 70
         },
-        "total": 81,
-        "patternPenalty": 7,
+        "total": 78,
+        "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
         "adjustedTotal": 74,
@@ -1740,6 +1740,38 @@
         "ungrammatical": false
       },
       {
+        "title": "The Hidden Weakness Inside Chernobyl",
+        "source": "hidden-weakness",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 94,
+          "curiosity": 76,
+          "specificity": 71,
+          "truthfulness": 100,
+          "searchIntent": 75,
+          "channelIdentity": 50,
+          "ctrPotential": 79,
+          "novelty": 77,
+          "evergreenPotential": 85,
+          "consequence": 42,
+          "compactness": 100,
+          "recognizability": 100,
+          "nonRedundancy": 77,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 40
+        },
+        "total": 81,
+        "patternPenalty": 11,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 70,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
         "title": "The Engineering Mistakes Behind Chernobyl",
         "source": "engineering-mistakes",
         "pattern": "statement",
@@ -1759,45 +1791,13 @@
           "nonRedundancy": 87,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 80,
-        "patternPenalty": 7,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 73,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Failure Chain That Destroyed Chernobyl",
-        "source": "failure-chain",
-        "pattern": "the-x-that",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 40,
-          "specificity": 77,
-          "truthfulness": 100,
-          "searchIntent": 75,
-          "channelIdentity": 74,
-          "ctrPotential": 63,
-          "novelty": 73,
-          "evergreenPotential": 85,
-          "consequence": 80,
-          "compactness": 100,
-          "recognizability": 100,
-          "nonRedundancy": 73,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
           "patternFreshness": 40
         },
-        "total": 78,
-        "patternPenalty": 8,
+        "total": 80,
+        "patternPenalty": 11,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 70,
+        "adjustedTotal": 69,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1823,13 +1823,13 @@
           "nonRedundancy": 87,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 40
         },
         "total": 76,
-        "patternPenalty": 7,
+        "patternPenalty": 11,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 69,
+        "adjustedTotal": 65,
         "unsupportedWords": [
           "disaster"
         ],
@@ -1857,13 +1857,13 @@
           "nonRedundancy": 90,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 40
+          "patternFreshness": 70
         },
         "total": 63,
-        "patternPenalty": 8,
+        "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 55,
+        "adjustedTotal": 59,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
