@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-22T11:33:49.724Z",
+  "generatedAt": "2026-12-22T19:18:05.761Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -9,13 +9,13 @@
       "mode": "adaptive",
       "publishedVideos": 55,
       "performanceRows": 55,
-      "diagnosisRows": 362,
+      "diagnosisRows": 363,
       "learning": {
-        "updatedAt": "2026-12-22T11:33:37.169Z",
+        "updatedAt": "2026-12-22T19:18:00.680Z",
         "sampleSize": 54,
         "status": "adaptive",
         "observations": 35,
-        "hypotheses": 7,
+        "hypotheses": 8,
         "adopted": 0,
         "suppressed": 0
       },
@@ -80,13 +80,6 @@
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
           {
-            "videoId": "96gbv89W8GY",
-            "label": "48h",
-            "scheduledHours": 48,
-            "collectedAgeHours": 53.18,
-            "driftHours": 5.18
-          },
-          {
             "videoId": "qeDBpK7-14E",
             "label": "6h",
             "scheduledHours": 6,
@@ -148,6 +141,13 @@
             "scheduledHours": 168,
             "collectedAgeHours": 175.24,
             "driftHours": 7.24
+          },
+          {
+            "videoId": "WuutOhaDkZI",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 19.11,
+            "driftHours": 13.11
           }
         ]
       },
@@ -162,7 +162,7 @@
       "performanceRows": 29,
       "diagnosisRows": 206,
       "learning": {
-        "updatedAt": "2026-12-22T11:33:44.032Z",
+        "updatedAt": "2026-12-22T19:18:01.764Z",
         "sampleSize": 28,
         "status": "adaptive",
         "observations": 31,
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-22T11:33:48.212Z",
+        "updatedAt": "2026-12-22T19:18:02.794Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
