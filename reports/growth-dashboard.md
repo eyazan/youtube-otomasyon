@@ -1,10 +1,10 @@
 # Growth dashboard
 
-Generated 2026-12-23T17:58:43.832Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-23T19:10:03.987Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
-**Shorts health** — last published 2026-12-23T18:00:00.000Z · 56 published · inventory A67/B141/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-23T18:00:00.000Z · 56 published · inventory A68/B140/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W52: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W52 already QUALITY_BLOCKED)
 
@@ -12,9 +12,9 @@ Generated 2026-12-23T17:58:43.832Z. Per-channel baselines are computed separatel
 
 **Content clusters** — 12 · integrity OK
 
-**Growth / subscriber conversion** — tracked 55 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 56 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=54, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=55, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
