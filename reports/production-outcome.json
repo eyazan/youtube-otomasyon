@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-23T16:49:32.529Z",
-  "runId": "51385481965",
+  "at": "2026-12-23T17:25:35.761Z",
+  "runId": "51393605400",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -49,15 +49,15 @@
     },
     {
       "channel": "impossible-brief",
-      "outcome": "BLOCKED",
-      "category": "QUALITY_REJECTED",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
+      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
       "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-23",
+      "targetDay": null,
       "trigger": {
         "event": "schedule",
         "correlationId": null
