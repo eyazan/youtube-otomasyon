@@ -1,10 +1,10 @@
 # Growth dashboard
 
-Generated 2026-12-22T21:37:46.451Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-23T07:12:02.112Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
-**Shorts health** — last published 2026-12-17T18:00:00.000Z · 55 published · inventory A68/B141/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-23T18:00:00.000Z · 56 published · inventory A67/B141/C60/D59 · next: titanic-1912 (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W52: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W52 already QUALITY_BLOCKED)
 
@@ -41,7 +41,7 @@ Generated 2026-12-22T21:37:46.451Z. Per-channel baselines are computed separatel
 
 ## ImpossibleBrief
 
-**Shorts health** — last published 2026-12-01T18:00:00.000Z · 28 published · inventory A102/B24/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-01T18:00:00.000Z · 28 published · inventory A101/B24/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W52: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W52 already QUALITY_BLOCKED)
 

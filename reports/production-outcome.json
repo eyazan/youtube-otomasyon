@@ -1,25 +1,27 @@
 {
-  "at": "2026-12-22T21:37:49.543Z",
-  "runId": "51176035438",
+  "at": "2026-12-23T07:12:04.320Z",
+  "runId": "51272257872",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "before production slot 09:00 Europe/Istanbul",
-      "slug": null,
+      "outcome": "UPLOADED",
+      "category": "SCHEDULED",
+      "scheduled": true,
+      "publication": "SCHEDULED",
+      "publishAt": "2026-12-23T18:00:00.000Z",
+      "reason": "premium FR-costa-concordia-2012 sQj2OuQ4TMY",
+      "slug": "costa-concordia-2012",
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-23",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261223T070509Z-7ad1aac1"
       },
       "stages": {
         "RESEARCH": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "FR-costa-concordia-2012",
+          "at": "2026-12-23T07:09:36.067Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -31,36 +33,46 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-23T07:09:36.068Z"
         },
         "QA": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-23T07:09:36.068Z"
         },
         "UPLOAD": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "sQj2OuQ4TMY",
+          "at": "2026-12-23T07:09:36.069Z"
         },
         "SCHEDULE": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "2026-12-23T18:00:00.000Z",
+          "at": "2026-12-23T07:09:36.069Z"
         },
         "PUBLISH": {
-          "status": "not-reached"
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-23T18:00:00.000Z",
+          "at": "2026-12-23T07:09:36.229Z"
         }
       }
     },
     {
       "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:30 Europe/Istanbul",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-23",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261223T070509Z-7ad1aac1"
       },
       "stages": {
         "RESEARCH": {
