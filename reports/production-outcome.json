@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-25T16:02:11.462Z",
-  "runId": "51811158578",
+  "at": "2026-12-25T16:36:44.327Z",
+  "runId": "51815447774",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -14,14 +14,14 @@
       "videoId": null,
       "targetDay": "2026-12-25",
       "trigger": {
-        "event": "schedule",
+        "event": "repository_dispatch",
         "correlationId": null
       },
       "stages": {
         "RESEARCH": {
           "status": "failed",
           "detail": "NO_QUALIFIED_TOPIC: 0 A/B, 0 C (C fallback disabled); skipping is better than publishing weak content [44 unused A topic(s), best viral score 74 < minimum 75; 15 topic(s) at the minimum are bucket B/C, not selectable]",
-          "at": "2026-12-25T16:02:11.425Z"
+          "at": "2026-12-25T16:36:44.289Z"
         },
         "SCRIPT": {
           "status": "not-reached"
