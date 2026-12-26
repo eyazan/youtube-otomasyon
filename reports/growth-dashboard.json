@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:57:01.942Z",
+  "generatedAt": "2026-12-26T19:30:38.138Z",
   "note": "Per-channel baselines are computed separately and never blended.",
   "channels": [
     {
@@ -418,8 +418,8 @@
         "lastPublished": "2026-12-26T18:00:00.000Z",
         "published": 29,
         "inventory": {
-          "A": 99,
-          "B": 26,
+          "A": 101,
+          "B": 24,
           "C": 140,
           "D": 206
         },
@@ -435,8 +435,8 @@
           "reason": "EXPLORE (0.25): under-sampled cluster EXTREME SCIENCE"
         },
         "baseline": {
-          "n": 28,
-          "views": 622,
+          "n": 29,
+          "views": 612,
           "averagePercentageViewed": 66.34,
           "subscribersPer1000Views": 0,
           "engagementPer1000Views": 19.95,
@@ -502,6 +502,12 @@
         "episodes": 0,
         "backlog": [
           {
+            "slug": "could-earth-survive-one-day-without-earth-s-magnetic-field",
+            "LongFormPotentialScore": 84,
+            "bucket": "A",
+            "mode": "B_SHORT_PROVES_DEMAND"
+          },
+          {
             "slug": "what-if-we-mined-a-metal-asteroid",
             "LongFormPotentialScore": 84,
             "bucket": "A",
@@ -514,19 +520,13 @@
             "mode": "B_SHORT_PROVES_DEMAND"
           },
           {
+            "slug": "what-if-yellowstone-erupted-again",
+            "LongFormPotentialScore": 83,
+            "bucket": "A",
+            "mode": "B_SHORT_PROVES_DEMAND"
+          },
+          {
             "slug": "what-if-the-tunguska-blast-happened-over-a-city",
-            "LongFormPotentialScore": 83,
-            "bucket": "A",
-            "mode": "B_SHORT_PROVES_DEMAND"
-          },
-          {
-            "slug": "could-earth-survive-one-day-without-earth-s-magnetic-field",
-            "LongFormPotentialScore": 83,
-            "bucket": "A",
-            "mode": "B_SHORT_PROVES_DEMAND"
-          },
-          {
-            "slug": "what-if-the-permafrost-thawed",
             "LongFormPotentialScore": 83,
             "bucket": "A",
             "mode": "B_SHORT_PROVES_DEMAND"
@@ -558,7 +558,7 @@
         "pendingRelatedVideoManualActions": 0
       },
       "growth": {
-        "trackedVideos": 29,
+        "trackedVideos": 30,
         "subscriberConversion": {
           "shorts": 0,
           "longform": null
@@ -567,7 +567,7 @@
       "learning": {
         "shorts": {
           "status": "adaptive",
-          "sampleSize": 28,
+          "sampleSize": 29,
           "adopted": 0,
           "hypotheses": 3
         },
@@ -605,14 +605,14 @@
           "reason": "VideoPotential 72 in experimental band 58–71; boilerplate 0.5"
         },
         {
-          "slug": "what-happens-if-the-global-ocean-doubles",
-          "bucket": "C",
-          "reason": "VideoPotential 71 in experimental band 58–71; boilerplate 0.5"
-        },
-        {
           "slug": "could-commercial-fusion-power-scale-worldwide-in-ten-years",
           "bucket": "C",
           "reason": "VideoPotential 68 in experimental band 58–71; boilerplate 0.67"
+        },
+        {
+          "slug": "what-happens-if-the-global-ocean-doubles",
+          "bucket": "C",
+          "reason": "VideoPotential 71 in experimental band 58–71; boilerplate 0.5"
         },
         {
           "slug": "what-if-the-brain-s-energy-use-doubled-overnight",

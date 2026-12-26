@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-26T18:57:01.942Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-26T19:30:38.138Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -41,17 +41,17 @@ Generated 2026-12-26T18:57:01.942Z. Per-channel baselines are computed separatel
 
 ## ImpossibleBrief
 
-**Shorts health** — last published 2026-12-26T18:00:00.000Z · 29 published · inventory A99/B26/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLORE (0.25): under-sampled cluster EXTREME SCIENCE)
+**Shorts health** — last published 2026-12-26T18:00:00.000Z · 29 published · inventory A101/B24/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLORE (0.25): under-sampled cluster EXTREME SCIENCE)
 
 **Long-form health** — cycle 2026-W52: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W52 already QUALITY_BLOCKED)
 
-**Long-form backlog** — what-if-we-mined-a-metal-asteroid 84/A, what-if-the-ozone-hole-never-closed 83/A, what-if-the-tunguska-blast-happened-over-a-city 83/A, could-earth-survive-one-day-without-earth-s-magnetic-field 83/A, what-if-the-permafrost-thawed 83/A
+**Long-form backlog** — could-earth-survive-one-day-without-earth-s-magnetic-field 84/A, what-if-we-mined-a-metal-asteroid 84/A, what-if-the-ozone-hole-never-closed 83/A, what-if-yellowstone-erupted-again 83/A, what-if-the-tunguska-blast-happened-over-a-city 83/A
 
 **Content clusters** — 7 · integrity OK
 
-**Growth / subscriber conversion** — tracked 29 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 30 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=28, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=29, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
