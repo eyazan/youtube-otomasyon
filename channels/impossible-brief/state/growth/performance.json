@@ -36,7 +36,7 @@
     "publishHourUTC": 18,
     "readiness": 91,
     "normalized": {
-      "ageHours": 2101.17,
+      "ageHours": 2107.02,
       "viewsPerHour": null,
       "recentViewVelocity": null,
       "likeRate": null,
@@ -17403,12 +17403,12 @@
       "subscribersPer1000Views": 1.65
     },
     "performance": {
-      "growthScore": 68,
+      "growthScore": 68.7,
       "classification": "NORMAL",
       "percentiles": {
         "viewVelocity": 80.4,
         "retention": 66.7,
-        "engagement": 25,
+        "engagement": 28.6,
         "subscriberConversion": 85.2,
         "views": 78.6
       },
@@ -67996,6 +67996,111 @@
         "traffic": [],
         "retention": [],
         "analyticsStatus": "ok"
+      },
+      "6h": {
+        "collectedAt": "2026-12-27T13:01:18.321Z",
+        "metrics": {
+          "views": {
+            "value": 323,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "likes": {
+            "value": 3,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "comments": {
+            "value": 1,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "shares": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_gained": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_lost": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "net_subscribers": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "average_view_duration": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "average_percentage_viewed": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "watch_time_minutes": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "impressions": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed by YouTube APIs — export from Studio into studio-manual.json"
+          },
+          "ctr": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed by YouTube APIs — export from Studio into studio-manual.json"
+          },
+          "returning_viewers": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed per video by the public API"
+          },
+          "stayed_to_watch": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "Shorts 'Viewed vs swiped away' is Studio only — import with scripts/studio-import.js"
+          },
+          "first_30s_retention": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "engaged_views": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "net_subscribers_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "engagement_per_1000_views": {
+            "value": 12.38,
+            "status": "DERIVED",
+            "from": "likes+comments+shares / views"
+          },
+          "watch_hours_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        },
+        "traffic": [],
+        "retention": [],
+        "analyticsStatus": "ok"
       }
     },
     "videoId": "mnCocT5BZrs",
@@ -68008,7 +68113,7 @@
     "durationSeconds": 32,
     "registeredBy": "analytics-pass",
     "metrics": {
-      "views": 318,
+      "views": 323,
       "averagePercentageViewed": null,
       "averageViewDuration": null,
       "likes": 3,
@@ -68020,7 +68125,7 @@
       "netSubscribers": null,
       "subscribersPer1000Views": null,
       "netSubscribersPer1000Views": null,
-      "engagementPer1000Views": 12.58,
+      "engagementPer1000Views": 12.38,
       "watchHoursPer1000Views": null,
       "ctr": null,
       "stayedToWatch": null,
@@ -68028,26 +68133,26 @@
       "shortsFeedShare": null,
       "searchShare": null
     },
-    "latestCheckpoint": "12h",
+    "latestCheckpoint": "6h",
     "normalized": {
-      "ageHours": 12,
-      "viewsPerHour": 26.5,
-      "recentViewVelocity": 22.73,
-      "likeRate": 0.00943,
-      "commentRate": 0.00314,
+      "ageHours": 19.01,
+      "viewsPerHour": 16.99,
+      "recentViewVelocity": 0.71,
+      "likeRate": 0.00929,
+      "commentRate": 0.0031,
       "shareRate": null,
-      "engagementRate": 0.01258,
+      "engagementRate": 0.01238,
       "engagedViewRate": null,
       "subscriberConversion": null,
       "subscribersPer1000Views": null
     },
     "performance": {
-      "growthScore": 70.1,
+      "growthScore": 68.6,
       "classification": "NORMAL",
       "percentiles": {
         "viewVelocity": 100,
         "retention": null,
-        "engagement": 28.6,
+        "engagement": 25,
         "subscriberConversion": null,
         "views": 100
       },
