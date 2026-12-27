@@ -2,62 +2,6 @@
   "channel": "impossible-brief",
   "runs": [
     {
-      "runId": "51913170995",
-      "attempt": "1",
-      "startedAt": "2026-12-26T07:07:38.226Z",
-      "publish": true,
-      "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-1-20261226T070549Z-31864d99"
-      },
-      "targetDay": "2026-12-26",
-      "slug": "could-earth-survive-one-day-without-earth-s-magnetic-field",
-      "outcome": "UPLOADED",
-      "reason": "premium IB-EAR-019 mnCocT5BZrs",
-      "stages": {
-        "RESEARCH": {
-          "status": "done",
-          "detail": "IB-EAR-019",
-          "at": "2026-12-26T07:10:56.285Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-12-26T07:10:56.285Z"
-        },
-        "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-12-26T07:10:56.286Z"
-        },
-        "UPLOAD": {
-          "status": "done",
-          "detail": "mnCocT5BZrs",
-          "at": "2026-12-26T07:10:56.286Z"
-        },
-        "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-26T18:00:00.000Z",
-          "at": "2026-12-26T07:10:56.287Z"
-        },
-        "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-26T18:00:00.000Z",
-          "at": "2026-12-26T07:10:56.287Z"
-        }
-      },
-      "finishedAt": "2026-12-26T07:10:56.288Z"
-    },
-    {
       "runId": "51949629827",
       "attempt": "1",
       "startedAt": "2026-12-26T12:47:35.608Z",
@@ -1332,6 +1276,50 @@
         }
       },
       "finishedAt": "2026-12-27T18:31:31.277Z"
+    },
+    {
+      "runId": "52155689679",
+      "attempt": "1",
+      "startedAt": "2026-12-27T18:56:22.919Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": null,
+      "slug": null,
+      "outcome": "NOT_DUE",
+      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
+      "stages": {
+        "RESEARCH": {
+          "status": "not-reached"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "not-reached"
+        },
+        "QA": {
+          "status": "not-reached"
+        },
+        "UPLOAD": {
+          "status": "not-reached"
+        },
+        "SCHEDULE": {
+          "status": "not-reached"
+        },
+        "PUBLISH": {
+          "status": "not-reached"
+        }
+      },
+      "finishedAt": "2026-12-27T18:56:22.938Z"
     }
   ]
 }
