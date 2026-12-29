@@ -10,10 +10,11 @@ https://youtu.be/FjZmNkYO3RU
 | 3d | 2026-12-03 | 952 | 0 | 1 | 33.7 | 0 | Shorts feed 99%, Search 1% |
 | 7d | 2026-12-06 | 952 | 0 | 1 | 34.03 | 0 | Shorts feed 99%, Search 1% |
 | 14d | 2026-12-13 | 953 | 0 | 1 | 34.03 | 0 | Shorts feed 99%, Search 1% |
+| 30d | 2026-12-29 | 954 | 0 | 1 | 33.82 | 0 | Shorts feed 98%, Search 1% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
-- **OUTPERFORMER** (medium) — 953 views vs channel median 274.5 (n=52 videos).
+- **OUTPERFORMER** (medium) — 954 views vs channel median 272 (n=54 videos).
 
 ## Suggested interventions
 
@@ -21,9 +22,9 @@ https://youtu.be/FjZmNkYO3RU
 
 ## First major observed retention drop
 
-- Timestamp: 7s; magnitude: 21 percentage points.
+- Timestamp: 7s; magnitude: 20 percentage points.
 - Active sentence: The bridge stood on slender steel legs.
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 7d and 14d: 1.
+Views gained between 14d and 30d: 1.
