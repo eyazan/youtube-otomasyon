@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-30T13:12:31.192Z",
+  "generatedAt": "2026-12-30T14:02:55.844Z",
   "date": "2026-12-30",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
       "date": "2026-12-30",
-      "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "todayTopic": "fiu-pedestrian-bridge-2018",
+      "shortStatus": "scheduled",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": null,
-      "youtubeStatus": "not-uploaded",
-      "publishTime": null,
-      "videoId": null,
+      "qualityGate": "PUBLISH",
+      "youtubeStatus": "scheduled",
+      "publishTime": "2026-12-30T18:00:00.000Z",
+      "videoId": "whLlBCFLxI8",
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
-      "backlog": 332,
+      "schedulerHealth": "healthy",
+      "backlog": 331,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-30T13:12:31.228Z",
+        "calculatedAt": "2026-12-30T14:02:55.875Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
-        "readyShorts": 332,
-        "readyLongForm": 330,
-        "daysOfInventory": 332,
+        "readyShorts": 331,
+        "readyLongForm": 329,
+        "daysOfInventory": 331,
         "monthsOfInventory": 10.9,
         "categoryDistribution": {
           "software-and-control-failures": 20,
@@ -852,10 +852,12 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 1
+          "analytics.load": 1,
+          "publish.success": 1,
+          "publish.scheduled_verified": 1
         },
         "quota": {
-          "usedToday": 9,
+          "usedToday": 1623,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -864,7 +866,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-30T13:12:02.244Z",
+          "subscribersAt": "2026-12-30T14:02:41.642Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -881,15 +883,15 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NO_TODAY_VIDEO",
+        "todayStatus": "NOT_SENT",
         "sent": 10,
         "publicationStateAvailable": false,
-        "backlog": 45,
+        "backlog": 46,
         "failures": 0
       },
       "stateCounts": {
         "generated": 32,
-        "published": 56,
+        "published": 57,
         "failed": 1
       }
     },
@@ -912,7 +914,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-30T13:12:31.300Z",
+        "calculatedAt": "2026-12-30T14:02:55.934Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1011,7 +1013,7 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 7,
+          "usedToday": 13,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,7 +1022,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 17,
-          "subscribersAt": "2026-12-30T13:12:21.664Z",
+          "subscribersAt": "2026-12-30T14:02:51.871Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {

@@ -2,50 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "52353237343",
-      "attempt": "1",
-      "startedAt": "2026-12-28T18:02:08.881Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": null,
-      "slug": null,
-      "outcome": "NOT_DUE",
-      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-12-28T18:02:08.902Z"
-    },
-    {
       "runId": "52366184947",
       "attempt": "1",
       "startedAt": "2026-12-28T19:15:06.469Z",
@@ -1340,6 +1296,62 @@
         }
       },
       "finishedAt": "2026-12-30T13:09:40.293Z"
+    },
+    {
+      "runId": "52764656676",
+      "attempt": "1",
+      "startedAt": "2026-12-30T13:58:13.130Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": "2026-12-30",
+      "slug": "fiu-pedestrian-bridge-2018",
+      "outcome": "UPLOADED",
+      "reason": "premium FR-fiu-pedestrian-bridge-2018 whLlBCFLxI8",
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "FR-fiu-pedestrian-bridge-2018",
+          "at": "2026-12-30T14:00:41.296Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-12-30T14:00:41.296Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-12-30T14:00:41.297Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "whLlBCFLxI8",
+          "at": "2026-12-30T14:00:41.297Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-12-30T18:00:00.000Z",
+          "at": "2026-12-30T14:00:41.297Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-30T18:00:00.000Z",
+          "at": "2026-12-30T14:00:41.298Z"
+        }
+      },
+      "finishedAt": "2026-12-30T14:00:41.299Z"
     }
   ]
 }
