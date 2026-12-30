@@ -133,6 +133,61 @@ test("signed policy: a topic refused for its content stays reserved with the rea
   assert.equal(J(path.join(ch2.paths.base, "premium", "approvals", "HLT-T1.json")).refused, undefined);
 });
 
+// Actions runs 52699992818 and 52756043799 (FR-fiu-pedestrian-bridge-2018): the job log said only "final render failed
+// (exit 1)", the studio's own error was discarded, and the crash was reported as a quality rejection
+test("a crashed final render keeps its reason: redacted log and diagnostic on disk, tail in the job log, topic neither refused nor lost", () => {
+  const ch = fakeChannel([topic()], { policy: POLICY() }); const lines = [];
+  const crash = (bin, args, opts) => { assert.ok(!("YT_REFRESH_TOKEN" in opts.env)); return { status: 1, stdout: "dependencies: OK\n", stderr: "key supersecretvalue99 and Bearer abc.def\nSTUDIO FAILED [narrate]: Edge narration failed: HTTP 403\n" }; };
+  let r = null; const ret = Publish.run(ch, { onRenderFailure: (f) => { r = f; }, env: { ...ON, PUBLISH: "1", YT_REFRESH_TOKEN: "supersecretvalue99", GITHUB_RUN_ID: "77" }, spawn: crash, gate: gateOk, log: (l) => lines.push(l), nextTopic: () => topic() });
+  assert.equal(ret, null); assert.equal(r.topicId, "HLT-T1"); assert.equal(r.stage, "narrate");
+  assert.match(r.reason, /Edge narration failed: HTTP 403/);
+  const out = path.join(ch.paths.base, "premium", "HLT-T1", "out");
+  const saved = fs.readFileSync(path.join(out, "render.log"), "utf8"); const diag = J(path.join(out, "render-failure.json"));
+  assert.match(saved, /dependencies: OK/); assert.match(saved, /STUDIO FAILED \[narrate\]/);
+  assert.equal(diag.stage, "narrate"); assert.equal(diag.exitCode, 1); assert.equal(diag.runId, "77"); assert.match(diag.reason, /HTTP 403/);
+  for (const text of [saved, JSON.stringify(diag), lines.join("\n"), r.reason]) assert.doesNotMatch(text, /supersecretvalue99|abc\.def/);
+  assert.match(lines.join("\n"), /STUDIO FAILED \[narrate\]: Edge narration failed: HTTP 403/, "the job log carries the reason");
+  const rec = J(path.join(ch.paths.base, "premium", "approvals", "HLT-T1.json")); assert.equal(rec.refused, undefined); assert.equal(rec.contentSha256, null);
+  // the next run renders the same reservation; a success clears the old diagnostic
+  const ok = fakeSpawn(ch); assert.equal(Publish.run(ch, { env: { ...ON, PUBLISH: "1" }, spawn: ok.spawn, gate: gateOk, log: quiet, nextTopic: () => null }).uploaded, true);
+  assert.ok(!fs.existsSync(path.join(out, "render-failure.json")));
+});
+
+test("a render killed by its timeout or a signal is diagnosed too", () => {
+  const ch = fakeChannel([topic()], { policy: POLICY() });
+  let r = null; Publish.run(ch, { onRenderFailure: (f) => { r = f; }, env: { ...ON, PUBLISH: "1" }, spawn: () => ({ status: null, signal: "SIGTERM", error: Object.assign(new Error("spawnSync ETIMEDOUT"), { code: "ETIMEDOUT" }), stdout: "", stderr: "" }), gate: gateOk, log: quiet, nextTopic: () => topic() });
+  assert.match(r.reason, /ETIMEDOUT/);
+  const d = J(path.join(ch.paths.base, "premium", "HLT-T1", "out", "render-failure.json")); assert.equal(d.signal, "SIGTERM"); assert.equal(d.stage, null);
+});
+
+test("lane: a crashed render is FAILED (PRODUCTION_FAILED) with stage and reason; only a content refusal is BLOCKED", () => {
+  const Outcome = require("../../scripts/production-outcome"); const plan = require("../../core/scheduling"); const orig = plan.channelPlan;
+  plan.channelPlan = () => ({ short: { due: true, targetDay: "2026-10-28" } });
+  try {
+    for (const [stage, row] of [["narrate", "NARRATION"], ["render", "RENDER"], ["qa", "QA"], [null, "RENDER"]]) {
+      const ch = fakeChannel([topic()], { policy: POLICY() });
+      const premium = { ...Publish, run: (c, o) => { o.onRenderFailure({ stage, reason: `final render failed at ${stage}: boom`, topicId: "HLT-T1", slug: "t1" }); return null; } };
+      const code = Lane.runChannel("behind-the-ordinary", [], { env: { ...ON, HLT_PREMIUM_PRIMARY: "1", PUBLISH: "1" }, spawn: () => { throw new Error("no second render"); }, log: quiet, channel: ch, premium, bar: null });
+      assert.equal(code, 1);
+      const rec = J(path.join(ch.paths.state, "ops", "production-stages.json")).runs.pop();
+      assert.equal(rec.outcome, "FAILED"); assert.match(rec.reason, /boom/); assert.equal(rec.stages[row].status, "failed"); assert.equal(rec.slug, "t1");
+      assert.equal(Outcome.classify(rec), "PRODUCTION_FAILED");
+    }
+  } finally { plan.channelPlan = orig; }
+});
+
+test("studio names the failing stage; the workflow uploads render diagnostics; no channel commits them", () => {
+  const cp = require("child_process");
+  const s = cp.spawnSync(process.execPath, [path.join(ROOT, "scripts/bto-studio/studio.js"), "--channel", "impossible-brief", "--topic", "NO-SUCH-TOPIC"], { env: { ...process.env, BTO_PREMIUM_RENDER: "final" }, encoding: "utf8" });
+  assert.equal(s.status, 1); assert.match(s.stderr, /STUDIO FAILED \[load\]: /);
+  const wf = fs.readFileSync(path.join(ROOT, ".github/workflows/portfolio-production.yml"), "utf8");
+  const step = wf.slice(wf.indexOf("- name: Render diagnostics"), wf.indexOf("- name: Commit isolated state"));
+  assert.match(step, /if: always\(\)/); assert.match(step, /upload-artifact@v4/); assert.match(step, /retention-days: 30/);
+  for (const f of ["render.log", "render-failure.json", "production.log", "validation.json", "qa-report.json"]) assert.ok(step.includes(`channels/*/premium/*/out/${f}`), f);
+  for (const d of ["failure-reconstructed/premium/FR-x", "impossible-brief/premium/IB-x", "behind-the-ordinary/premium/HLT-x", "goal-lore-lab/premium/GLL-x"]) for (const f of ["render.log", "render-failure.json"])
+    assert.equal(cp.spawnSync("git", ["check-ignore", "-q", `channels/${d}/out/${f}`], { cwd: ROOT }).status, 0, `${d}/${f}`);
+});
+
 test("premium primary on a publication day with a policy that refused: BLOCKED, no review render, the legacy renderer never runs", () => {
   const ch = fakeChannel([topic()], { policy: POLICY() }); const calls = [];
   const premium = { ...Publish, run: () => null };

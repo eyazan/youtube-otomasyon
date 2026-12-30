@@ -3,7 +3,9 @@
 // publish gate, and the default-OFF premium shadow in the live pipeline.
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("fs");
 const path = require("path");
+const Lane = require("../../core/pipeline/premium-lane");
 const Channel = require("../../core/channel-context");
 const Adapter = require("../../scripts/bto-studio/adapter");
 const Generator = require("../../scripts/bto-studio/auto/impossible-brief");
@@ -101,9 +103,13 @@ test("auto storyboard: the subject picks the visual, plates never repeat back to
 });
 
 test("IB readiness: researched records pass without stored quotes (warned); visual pre-check blocks are tolerated, others are not", () => {
-  // IB-PHY-065 was published on 2026-10-29 (5cNecwSkYDo), so an unpublished researched record with a visual pre-check block stands in
-  const { channel, topic } = Adapter.loadTopic("impossible-brief", "IB-OTH-020");
-  const r = Adapter.readiness(channel, topic);
+  // chosen from the live inventory: a fixed id stops being ready the day it is published (IB-PHY-065, then IB-OTH-020)
+  const channel = Channel.getChannel("impossible-brief");
+  const topic = Lane.universeTopics(channel).filter((x) => x.topic).map((x) => x.topic).find((t) => Adapter.readiness(channel, t).ready);
+  assert.ok(topic, "at least one researched record is ready");
+  const state = fs.mkdtempSync(path.join(require("os").tmpdir(), "ib-ready-"));
+  fs.writeFileSync(path.join(state, "blocked.json"), JSON.stringify({ [topic.id]: { reason: "visual pre-check: no stock picture" } }));
+  const r = Adapter.readiness({ ...channel, paths: { ...channel.paths, state } }, topic);
   assert.equal(r.ready, true);
   // a content hold (claim check 2026-10-28: unsourced narration lines) keeps a topic out of production
   const held = Adapter.loadTopic("impossible-brief", "IB-EXT-050");
@@ -167,7 +173,8 @@ test("premium shadow runs after the live lane, renders the produced topic, and w
 
 test("no tracked file under channels/impossible-brief/premium/<id>/: a shadow run in production can never be committed", () => {
   const tracked = require("child_process").execSync("git ls-files channels/impossible-brief/premium", { cwd: path.join(__dirname, "../.."), encoding: "utf8" }).trim().split("\n");
-  assert.deepEqual(tracked.filter((f) => /premium\/[^/]+\//.test(f)), [], "evidence lives in docs/premium-studio/evidence/impossible-brief/");
+  // approvals/ is state (reservations and refusals), not render output: it must reach the next run's checkout
+  assert.deepEqual(tracked.filter((f) => /premium\/(?!approvals\/[^/]+\.json$)[^/]+\//.test(f)), [], "evidence lives in docs/premium-studio/evidence/impossible-brief/");
   const probe = "channels/impossible-brief/premium/IB-NEW-001/out/review-package.json";
   assert.equal(require("child_process").spawnSync("git", ["check-ignore", "-q", probe], { cwd: path.join(__dirname, "../..") }).status, 0, "new shadow output is ignored");
 });

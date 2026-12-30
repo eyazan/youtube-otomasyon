@@ -133,7 +133,8 @@ function runChannel(slug, argv = [], { env = process.env, spawn = cp.spawnSync, 
   }
   // 1. an approved premium Short (owner sign-offs, or the owner-signed publication policy) through the existing uploader
   if (!explicit) {
-    const p = premium.run(channel, { env, targetDay, log, nextTopic: (accept) => (qualified(channel, { bar }).ok.find((r) => !accept || accept(r.topic)) || {}).topic || null });
+    let crash = null; // a crashed final render (narration service, browser, encoder): a production failure, not a quality verdict
+    const p = premium.run(channel, { env, targetDay, log, onRenderFailure: (f) => { crash = f; }, nextTopic: (accept) => (qualified(channel, { bar }).ok.find((r) => !accept || accept(r.topic)) || {}).topic || null });
     if (p && p.noTopic) { const why = "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)"; run.skip("RESEARCH", why).outcome("NO_TOPIC", why); return 0; }
     if (p && (p.uploaded || p.dryRun)) {
       run.topic(p.slug).done("RESEARCH", p.topicId).done("RENDER", "premium final").done("QA", "objective PASS, publish gate PUBLISH_APPROVED")
@@ -148,6 +149,7 @@ function runChannel(slug, argv = [], { env = process.env, spawn = cp.spawnSync, 
     // a publication day with an active policy that refused: the refusal is the day's result (no legacy fallback, no
     // second render); the reason was logged by premium-publish and the next run picks again
     if (env.PUBLISH === "1" && premium.policyActive && premium.policyActive(channel, env)) {
+      if (crash) { run.topic(crash.slug).fail({ narrate: "NARRATION", qa: "QA", package: "QA" }[crash.stage] || "RENDER", crash.reason).outcome("FAILED", `premium ${crash.topicId}: ${crash.reason}; reservation kept for the next run`); return 1; }
       run.outcome("BLOCKED", "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used");
       return 0;
     }

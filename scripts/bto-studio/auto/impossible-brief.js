@@ -162,7 +162,8 @@ function build(script, style, topic) {
     if (W === "lake" || W === "earth-surface") return [{ component: "planet", props: { kind: "earth", x: 540, y: 820, r: 330, spin: 0.22, seed: W === "lake" ? 12 : 3, grid: W === "lake" } }];
     if (W === "micro") return [{ component: "microbes", props: { cx: 540, cy: 820, spread: 360, count: 110, seed: 23, ...(field ? { countKeys: [[at, field.from], [off(at, 1.4), Math.min(field.from, field.to)]] } : {}) } }];
     if (W === "orbit" && body) return [{ component: "planet", props: { kind: body, x: 540, y: 820, r: 320, spin: 0.18, seed: 7, ...(body === "gas" ? { rings: /saturn/i.test(topic.title + topic.topic) } : {}) } }];
-    if (W === "orbit") return [{ component: "orbit", props: { cx: 540, cy: 800, a: 360, e: 0.18, tilt: -8, period: 7, trail: 0.22, central: { r: 74 }, body: { r: 26 }, enterAt: 0 } }];
+    // no enterAt: a fade would leave frame 0 without its subject (IB-FUT-042, first frame luma 24.8)
+    if (W === "orbit") return [{ component: "orbit", props: { cx: 540, cy: 800, a: 360, e: 0.18, tilt: -8, period: 7, trail: 0.22, central: { r: 120 }, body: { r: 34 } } }];
     if (W === "sky") return [{ component: "planet", props: { kind: "earth", x: 540, y: 1560, r: 900, spin: 0.03, seed: 2 } }];
     // a human-body topic is drawn as a person (generic silhouette, no likeness), not as a coloured planet
     if (W === "body") return [{ component: "figure", props: { pathKeys: [[0, 540, 1220, 1]], height: 700, color: "#9fb3d6", pose: "think", facing: 1 } }];
@@ -345,6 +346,11 @@ function build(script, style, topic) {
   // (IB-PHY-065 review render: TOUCHING IT IS IMPOSSIBLE still on screen as PRESSURE, NOT HEAT came in)
   const tops = (sc) => sc.layers.filter((l) => l.component === "kinetic-type").flatMap((l) => l.props.items).filter((it) => it.y <= 480);
   scenes.forEach((sc, k) => { if (k < scenes.length - 1 && tops(scenes[k + 1]).length) tops(sc).forEach((it) => { if (it.outAt == null) it.outAt = off(`${sc.lines[0]}.end`, -0.25); }); });
+  // the same for the lower band, where the big number of one scene and the year ruler or number of the next one share a
+  // place (IB-FUT-042 at 21.25 s: "100" under "2032"). The ruler enters 0.1 s before its line, so the 0.28 s exit must
+  // be over by then even when the narrator leaves no pause.
+  const lowerBand = (sc) => sc.layers.flatMap((l) => (l.component === "kinetic-type" ? l.props.items.filter((it) => it.y >= 1100) : l.component === "timeline-ruler" ? [l.props] : l.component === "depth-probe" ? (l.props.readouts || []).filter((r) => r.y >= 1100) : []));
+  scenes.forEach((sc, k) => { if (k < scenes.length - 1 && lowerBand(scenes[k + 1]).length) lowerBand(sc).forEach((it) => { it.outAt = off(`${sc.lines[0]}.end`, -0.45); }); });
   return {
     schema: "bto-studio.storyboard.v1", channel: script.channel, topicId: script.topicId, slug: script.slug, version: 1,
     author: `auto/impossible-brief (deterministic scene grammar, world ${W}; needs creative review before publication)`,

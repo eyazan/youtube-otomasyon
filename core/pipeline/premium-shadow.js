@@ -123,4 +123,4 @@ function render(channel, topic, env, spawn, live, mode, v) {
   }
 }
 
-module.exports = { run, PREFIX, shadowDir, outDir, childEnv, resources, cleanup };
+module.exports = { run, PREFIX, shadowDir, outDir, childEnv, SECRET, resources, cleanup };
