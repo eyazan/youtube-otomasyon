@@ -8,13 +8,14 @@ https://youtu.be/sQj2OuQ4TMY
 |---|---|---:|---:|---:|---:|---:|---|
 | 1d | 2026-12-24 | 3 | 0 | 1 | — | — |  |
 | 3d | 2026-12-26 | 4 | 0 | 1 | 0 | 0 | Search 100%, Direct/unknown 0% |
+| 7d | 2026-12-30 | 5 | 0 | 1 | 61.92999999999999 | 0 | Search 100%, Direct/unknown 0% |
 
-## Diagnosis at 3d
+## Diagnosis at 7d
 
-- **INSUFFICIENT_DATA** (high) — 4 views after 3 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 5 views after 7 days — too early/small for rate-based conclusions.
 
 ## Suggested interventions
 
 - INSUFFICIENT DATA → no intervention; wait for the next checkpoint.
 
-Views gained between 1d and 3d: 1.
+Views gained between 3d and 7d: 1.
