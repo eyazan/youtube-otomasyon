@@ -1,27 +1,25 @@
 {
-  "at": "2026-12-30T14:02:55.993Z",
-  "runId": "52764656676",
+  "at": "2026-12-30T14:39:31.208Z",
+  "runId": "52771370121",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "UPLOADED",
-      "category": "SCHEDULED",
-      "scheduled": true,
-      "publication": "SCHEDULED",
-      "publishAt": "2026-12-30T18:00:00.000Z",
-      "reason": "premium FR-fiu-pedestrian-bridge-2018 whLlBCFLxI8",
-      "slug": "fiu-pedestrian-bridge-2018",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "today's Short already exists (fiu-pedestrian-bridge-2018)",
+      "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-30",
+      "targetDay": null,
       "trigger": {
         "event": "schedule",
         "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "done",
-          "detail": "FR-fiu-pedestrian-bridge-2018",
-          "at": "2026-12-30T14:00:41.296Z"
+          "status": "not-reached"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -33,29 +31,19 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-12-30T14:00:41.296Z"
+          "status": "not-reached"
         },
         "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-12-30T14:00:41.297Z"
+          "status": "not-reached"
         },
         "UPLOAD": {
-          "status": "done",
-          "detail": "whLlBCFLxI8",
-          "at": "2026-12-30T14:00:41.297Z"
+          "status": "not-reached"
         },
         "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-30T18:00:00.000Z",
-          "at": "2026-12-30T14:00:41.297Z"
+          "status": "not-reached"
         },
         "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-30T18:00:00.000Z",
-          "at": "2026-12-30T14:00:41.298Z"
+          "status": "not-reached"
         }
       }
     },
