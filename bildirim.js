@@ -374,6 +374,8 @@ async function gunKontrol(d) {
   const tz = CHANNEL.config.timezone || Calendar.DEFAULT_TIME_ZONE;
   const g = Calendar.dayKey(new Date(), tz);
   if (d.gonderilen["bosgun:" + g]) return;
+  const hold = require("./lib/experiment-hold").check(CHANNEL.slug); // deney icin bilerek bos birakilan gun alarm degildir
+  if (hold.held && hold.until) { console.log(hold.why + " — alarm yok."); return; }
   // Alarm yalnizca uretim SLA son saatinden sonra: sabah slotlari (09:00/09:30/10:00 TR)
   // ile son saat arasinda saatlik yeniden denemeler hala bugunun Short'unu uretebilir.
   const sonSaat = process.env.PRODUCTION_DEADLINE_UTC || "16:30";
