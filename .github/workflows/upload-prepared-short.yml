@@ -1,6 +1,8 @@
 name: Upload a prepared Short (manual)
 
-# Uploads one ImpossibleBrief Short that was assembled outside the production pipeline and approved by the owner
+# Failure Reconstructed variant (branch ops/fr-prepared-short, never merged): the same steps with FR credentials and an
+# explicit publication day (SHORTS_TARGET_DAY: exactly that day's 21:00 Istanbul slot or no upload).
+# Uploads one Failure Reconstructed Short that was assembled outside the production pipeline and approved by the owner
 # (STATUS.md, POV format test). The MP4, YUKLEME.json (title, description, tags) and konu.json live on the
 # media/prepared-shorts branch under <slug>/. The video is uploaded private and scheduled by youtube-yukle.js at the
 # channel's next free 21:00 Europe/Istanbul slot. Manual only: no schedule, no other trigger sets PREPARED_SHORT_SLUG.
@@ -9,6 +11,14 @@ on:
     inputs:
       slug:
         description: Folder on media/prepared-shorts (lowercase slug)
+        type: string
+        required: true
+      target_day:
+        description: Publication day YYYY-MM-DD (21:00 Istanbul)
+        type: string
+        required: true
+      sha256:
+        description: SHA-256 of the MP4 the owner approved
         type: string
         required: true
       dry_run:
@@ -29,10 +39,12 @@ jobs:
     timeout-minutes: 20
     env:
       PREPARED_SHORT_SLUG: ${{ inputs.slug }}
-      IB_CLIENT_ID: ${{ secrets.IB_CLIENT_ID }}
-      IB_CLIENT_SECRET: ${{ secrets.IB_CLIENT_SECRET }}
-      IB_YT_REFRESH_TOKEN: ${{ secrets.IB_YT_REFRESH_TOKEN }}
-      IB_YT_CHANNEL_ID: ${{ vars.IB_YT_CHANNEL_ID }}
+      SHORTS_TARGET_DAY: ${{ inputs.target_day }}
+      APPROVED_SHA256: ${{ inputs.sha256 }}
+      FR_YT_CLIENT_ID: ${{ secrets.FR_YT_CLIENT_ID }}
+      FR_YT_CLIENT_SECRET: ${{ secrets.FR_YT_CLIENT_SECRET }}
+      FR_YT_REFRESH_TOKEN: ${{ secrets.FR_YT_REFRESH_TOKEN }}
+      FR_YT_CHANNEL_ID: ${{ vars.FR_YT_CHANNEL_ID }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -54,14 +66,15 @@ jobs:
           if ! printf '%s' "$PREPARED_SHORT_SLUG" | grep -Eq '^[a-z0-9][a-z0-9-]{0,79}$'; then echo "::error::bad slug"; exit 1; fi
           SRC="prepared-media/$PREPARED_SHORT_SLUG"
           for f in "$PREPARED_SHORT_SLUG.mp4" YUKLEME.json konu.json; do test -f "$SRC/$f" || { echo "::error::missing $SRC/$f"; exit 1; }; done
-          DST="channels/impossible-brief/state/production/$PREPARED_SHORT_SLUG"
+          echo "$APPROVED_SHA256  $SRC/$PREPARED_SHORT_SLUG.mp4" | sha256sum -c -
+          DST="uretim/$PREPARED_SHORT_SLUG"
           mkdir -p "$DST/Videos"
           cp "$SRC/$PREPARED_SHORT_SLUG.mp4" "$DST/Videos/"
           cp "$SRC/YUKLEME.json" "$SRC/konu.json" "$DST/"
       - name: Upload (private, scheduled 21:00 Istanbul)
         run: |
           DRY=""; if [ "${{ inputs.dry_run }}" = "true" ]; then DRY="--dogrula"; fi
-          node youtube-yukle.js --channel impossible-brief "$PREPARED_SHORT_SLUG" $DRY
+          node youtube-yukle.js --channel failure-reconstructed "$PREPARED_SHORT_SLUG" $DRY
       - name: Commit isolated state
         if: ${{ !inputs.dry_run }}
         run: |
