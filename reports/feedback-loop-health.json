@@ -1,6 +1,6 @@
 {
   "schema": "feedback-loop-health/1",
-  "generatedAt": "2026-12-30T21:21:04.498Z",
+  "generatedAt": "2026-12-31T02:40:10.826Z",
   "verdict": "CLOSED_LOOP_WORKING",
   "channels": [
     {
@@ -9,9 +9,9 @@
       "mode": "adaptive",
       "publishedVideos": 58,
       "performanceRows": 57,
-      "diagnosisRows": 373,
+      "diagnosisRows": 374,
       "learning": {
-        "updatedAt": "2026-12-30T21:20:54.117Z",
+        "updatedAt": "2026-12-31T02:40:06.642Z",
         "sampleSize": 56,
         "status": "adaptive",
         "observations": 35,
@@ -76,16 +76,9 @@
         }
       ],
       "timing": {
-        "lateCheckpointCount": 126,
+        "lateCheckpointCount": 127,
         "note": "Historical late collections are retained for audit, but performance math uses their real collection age.",
         "examples": [
-          {
-            "videoId": "ZMUBp0hfJLk",
-            "label": "6h",
-            "scheduledHours": 6,
-            "collectedAgeHours": 19.13,
-            "driftHours": 13.13
-          },
           {
             "videoId": "Cl82k3U1MA8",
             "label": "7d",
@@ -148,6 +141,13 @@
             "scheduledHours": 6,
             "collectedAgeHours": 19.16,
             "driftHours": 13.16
+          },
+          {
+            "videoId": "whLlBCFLxI8",
+            "label": "6h",
+            "scheduledHours": 6,
+            "collectedAgeHours": 8.66,
+            "driftHours": 2.66
           }
         ]
       },
@@ -162,7 +162,7 @@
       "performanceRows": 30,
       "diagnosisRows": 214,
       "learning": {
-        "updatedAt": "2026-12-30T21:20:57.776Z",
+        "updatedAt": "2026-12-31T02:40:08.078Z",
         "sampleSize": 29,
         "status": "adaptive",
         "observations": 31,
@@ -313,7 +313,7 @@
       "performanceRows": 7,
       "diagnosisRows": 27,
       "learning": {
-        "updatedAt": "2026-12-30T21:21:01.811Z",
+        "updatedAt": "2026-12-31T02:40:08.988Z",
         "sampleSize": 6,
         "status": "observing",
         "observations": 25,
