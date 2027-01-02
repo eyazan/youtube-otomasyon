@@ -431,6 +431,12 @@ function main() {
 try {
   // Retired channel (config/channels.json "retired"): nothing is selected, rendered or uploaded in its name.
   if (CHANNEL.retired) { console.log(`[${CHANNEL.name}] retired since ${CHANNEL.retired.since}; no content produced (successor: ${CHANNEL.retired.successor || "none"}).`); process.exit(0); }
+  // Experiment hold (config/experiment-hold.json, off by default): a publishing run of a held channel chooses, reserves
+  // and renders nothing; the day is recorded as not due, so it is neither a failure nor a reason to recover.
+  if (process.env.PUBLISH === "1") {
+    const hold = require("./lib/experiment-hold").check(CHANNEL.slug, SELECTED.argv.find((a) => !a.startsWith("--")) || null);
+    if (hold.held) { require("./lib/run-stages").start(CHANNEL).outcome("NOT_DUE", hold.why); console.log(`[${CHANNEL.name}] ${hold.why}; nothing produced.`); process.exit(0); }
+  }
   // Premium primary (GoalLore Lab always; FR/IB/HLT when <PREFIX>_PREMIUM_PRIMARY=1): the premium lane is the day's
   // production and the legacy renderer below does not run; unset the variable to roll the channel back.
   if (require("./core/pipeline/premium-lane").primary(CHANNEL)) process.exit(CHANNEL.slug === "goal-lore-lab" ? require("./core/pipeline/goal-lore-lab").runChannel(CHANNEL.slug, SELECTED.argv) : require("./core/pipeline/premium-lane").runChannel(CHANNEL.slug, SELECTED.argv));

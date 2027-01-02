@@ -192,6 +192,11 @@ async function main() {
     process.exit(1);
   }
 
+  // Experiment hold (config/experiment-hold.json, off by default): the last check before YouTube, whatever started the
+  // run. Only the experiment's own slugs pass; --dogrula still reports.
+  const hold = kuru ? { held: false } : require("./lib/experiment-hold").check(CHANNEL.slug, IS);
+  if (hold.held) { console.error(`⛔ ${hold.why}. Nothing uploaded.`); process.exit(18); }
+
   const BASE = path.join(CHANNEL.paths.production, IS);
   if (!fs.existsSync(path.join(BASE, "konu.json"))) {
     console.error("Is bulunamadi: " + BASE);

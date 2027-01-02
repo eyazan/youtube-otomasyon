@@ -33,6 +33,7 @@ const W = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.wri
 
 const STAGES = ["load", "storyboard", "narrate", "validate", "render", "audio", "qa", "package"];
 
+let lastDone = null; // the last stage this process finished: a failure is reported against the next one
 async function main() {
   const mode = String(process.env.BTO_PREMIUM_RENDER || "").toLowerCase();
   if (!["preview", "final"].includes(mode)) { console.error("BTO Premium Studio is opt-in: set BTO_PREMIUM_RENDER=preview (or final). Nothing was run."); process.exit(2); }
@@ -83,7 +84,7 @@ async function main() {
   const stateFile = path.join(out, "run-state.json"); const state = fs.existsSync(stateFile) ? J(stateFile) : { stages: {} };
   const fromStage = opt("--from-stage", null); const fromIdx = fromStage ? STAGES.indexOf(fromStage) : -1;
   const fresh = (stage, hash) => !flag("--force") && (fromIdx < 0 || STAGES.indexOf(stage) < fromIdx) && state.stages[stage] && state.stages[stage].hash === hash && state.stages[stage].status === "done";
-  const done = (stage, hash, extra = {}) => { state.stages[stage] = { status: "done", hash, at: new Date().toISOString(), ...extra }; W(stateFile, state); };
+  const done = (stage, hash, extra = {}) => { lastDone = stage; state.stages[stage] = { status: "done", hash, at: new Date().toISOString(), ...extra }; W(stateFile, state); };
   log(`=== BTO Premium Studio: ${topic.id} ${topic.slug} | mode ${mode} | quality ${quality} | voice ${voiceMode} ===`);
   if (pending) log(`RESEARCH PENDING pilot: ${ready.errors.join("; ")}; never publishable`);
   if (shadow) log(`SHADOW of the live render${ready.errors.length ? ` (${ready.errors.join("; ")})` : ""}; never publishable`);
@@ -117,7 +118,7 @@ async function main() {
   const ndir = path.join(dir, "out", "narration"); const nHash = sha({ beats: script.beats, voiceMode, voice: script.voice, kv: opt("--kokoro-voice", "af_heart"), code: fs.readFileSync(path.join(__dirname, "narrate.js"), "utf8") });
   let timeline;
   const hashFile = path.join(ndir, "narration-hash.txt"); const sharedFresh = !flag("--force") && fs.existsSync(hashFile) && fs.readFileSync(hashFile, "utf8").trim() === nHash;
-  if ((fresh("narrate", nHash) || sharedFresh) && fs.existsSync(path.join(ndir, "timeline.json"))) { timeline = J(path.join(ndir, "timeline.json")); log(`narration: cached (${timeline.voice}, ${timeline.duration} s)`); }
+  if ((fresh("narrate", nHash) || sharedFresh) && fs.existsSync(path.join(ndir, "timeline.json"))) { timeline = J(path.join(ndir, "timeline.json")); lastDone = "narrate"; log(`narration: cached (${timeline.voice}, ${timeline.duration} s)`); }
   else { const t0 = Date.now(); timeline = Narrator.narrate(script, ndir, { mode: voiceMode, preview: mode === "preview", kokoroVoice: opt("--kokoro-voice", "af_heart"), log }); fs.writeFileSync(hashFile, nHash + "\n"); done("narrate", nHash, { voice: timeline.voice, approved: timeline.approved, sec: (Date.now() - t0) / 1000 }); log(`narration: ${timeline.voice} ${timeline.duration} s (approved: ${timeline.approved}) in ${((Date.now() - t0) / 1000).toFixed(1)} s${timeline.cache ? `; Edge beats: ${timeline.cache.cacheHits} from cache, ${timeline.cache.edgeRequests} requested, ${timeline.cache.retryWaitSec} s retry wait` : ""}`); }
   const target = (channel.config.publishingCadence.shorts.targetDurationSeconds || [30, 50]);
   const duration = +(timeline.duration + (storyboard.tail || 0)).toFixed(3);
@@ -168,4 +169,4 @@ async function main() {
   done("package", sha(pkg)); log(`package: ${pkg.verdict} -> ${path.relative(ROOT, path.join(out, "review-package.json"))}`);
 }
 
-main().catch((e) => { console.error("STUDIO FAILED:", e.message); process.exit(1); });
+main().catch((e) => { console.error(`STUDIO FAILED [${STAGES[STAGES.indexOf(lastDone) + 1] || "package"}]: ${e.message}`); process.exit(1); });

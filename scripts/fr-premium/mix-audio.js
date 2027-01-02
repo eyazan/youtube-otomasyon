@@ -17,11 +17,17 @@ const loud = (f) => { const e = spawnSync("ffmpeg", ["-hide_banner", "-nostats",
 
 const D = dur(video).toFixed(3);
 const nl = loud(narr); const ng = (-16 - nl.I).toFixed(2);
+// sidechaincompress ends as soon as either input has ended and drops what is still queued on the other one, so how much
+// of the end is lost depends on thread timing (IB-FUT-042: 0.64-0.90 s missing in some runs, none in others). Both of its
+// inputs therefore run PAD seconds past the picture, and only the finished mix is cut to length.
+const PAD = 5; const L = (+D + PAD).toFixed(3);
 const pre = path.join(work, "mix-pre.wav"), master = path.join(work, "mix-master.wav");
 execFileSync("ffmpeg", ["-v", "error", "-y", "-i", narr, "-i", sfx, "-filter_complex",
-  `[0:a]aresample=48000,volume=${ng}dB,apad,atrim=0:${D},pan=stereo|c0=c0|c1=c0,asplit=2[v1][v2];` +
-  `[1:a]aresample=48000,apad,atrim=0:${D}[b];[b][v1]sidechaincompress=threshold=0.025:ratio=5:attack=12:release=320:makeup=1[d];` +
-  `[d][v2]amix=inputs=2:normalize=0:duration=first[m]`, "-map", "[m]", "-c:a", "pcm_s24le", pre]);
+  `[0:a]aresample=48000,volume=${ng}dB,apad,atrim=0:${L},pan=stereo|c0=c0|c1=c0,asplit=2[v1][v2];` +
+  `[1:a]aresample=48000,apad,atrim=0:${L}[b];[b][v1]sidechaincompress=threshold=0.025:ratio=5:attack=12:release=320:makeup=1[d];` +
+  `[d][v2]amix=inputs=2:normalize=0:duration=longest,atrim=0:${D}[m]`, "-map", "[m]", "-c:a", "pcm_s24le", pre]);
+const short = +D - dur(pre);
+if (short > 0.05) { console.error(`mix is ${short.toFixed(3)} s shorter than the picture (${D} s)`); process.exit(1); }
 const pl = loud(pre); const mg = (-14 - pl.I).toFixed(2);
 execFileSync("ffmpeg", ["-v", "error", "-y", "-i", pre, "-af", `volume=${mg}dB,alimiter=limit=0.794:attack=5:release=80:level=disabled`, "-ar", "48000", "-c:a", "pcm_s24le", master]);
 const ml = loud(master);

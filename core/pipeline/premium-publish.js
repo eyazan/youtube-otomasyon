@@ -168,9 +168,35 @@ function stage(channel, a, pkgFile, pkg, mediaSha) {
   return { ok: true, out };
 }
 
+// A failed final render leaves its evidence on the runner: render.log (the studio's own output) and render-failure.json
+// (stage, reason, exit) next to the other outputs; the workflow uploads both ("Render diagnostics") and the job log gets
+// the tail. The studio child has no credentials (Shadow.childEnv); the parent's secret values are masked here as well.
+const DIAGNOSTICS = ["render.log", "render-failure.json"];
+function redactor(env) {
+  const values = Object.entries(env).filter(([k, v]) => Shadow.SECRET.test(k) && String(v || "").length >= 8).map(([, v]) => String(v)).sort((x, y) => y.length - x.length);
+  return (text) => require("../../lib/ops-log").redact(values.reduce((s, v) => s.split(v).join("[redacted]"), String(text)));
+}
+function renderFailure(channel, a, child, { env, log, tag, seconds }) {
+  const redact = redactor(env); const out = path.join(topicDir(channel, a.topicId), "out");
+  const text = redact([child && child.stdout, child && child.stderr].filter(Boolean).join("\n"));
+  const failed = text.match(/^STUDIO FAILED \[(\w+)\]: ([\s\S]*)/m);
+  const exit = child && child.error ? child.error.code || child.error.message : child && child.signal ? `signal ${child.signal}` : `exit ${child && child.status}`;
+  const stage = failed ? failed[1] : null; const detail = failed ? failed[2].trim() : text.trim().split("\n").pop() || "no output";
+  const reason = redact(`final render failed${stage ? ` at ${stage}` : ""} (${exit}): ${detail.replace(/\s+/g, " ").slice(0, 300)}`);
+  // a diagnostic that cannot be written must not hide the failure itself
+  try {
+    fs.mkdirSync(out, { recursive: true });
+    fs.writeFileSync(path.join(out, "render.log"), text + "\n");
+    fs.writeFileSync(path.join(out, "render-failure.json"), JSON.stringify({ schema: "premium.render-failure.v1", channel: channel.slug, topicId: a.topicId, at: new Date().toISOString(), runId: env.GITHUB_RUN_ID || null,
+      stage, reason, exitCode: child ? child.status : null, signal: (child && child.signal) || null, seconds }, null, 2) + "\n");
+  } catch (e) { log(`${tag}: render diagnostics not written: ${e.message}`); }
+  log(`${tag}: ${a.topicId} studio output (tail):\n${text.trim().split("\n").slice(-20).map((l) => `  | ${l}`).join("\n")}`);
+  return { stage, reason };
+}
+
 // The daily hook. Returns null when the lane should continue as usual (flag off, nothing approved, or a refusal before
 // any upload); otherwise { exitCode, uploaded, topicId, slug, videoId } and the lane's day is done.
-function run(channel, { env = process.env, targetDay = null, spawn = cp.spawnSync, gate = require("../../scripts/bto-studio/publish-gate").evaluate, log = console.log, nextTopic = null } = {}) {
+function run(channel, { env = process.env, targetDay = null, spawn = cp.spawnSync, gate = require("../../scripts/bto-studio/publish-gate").evaluate, log = console.log, nextTopic = null, onRenderFailure = null } = {}) {
   if (!enabled(channel, env)) return null;
   const tag = `[${channel.name}] premium publish`;
   const persist = env.PUBLISH === "1";
@@ -197,12 +223,19 @@ function run(channel, { env = process.env, targetDay = null, spawn = cp.spawnSyn
   if (!res.ok) return refuse(`insufficient resources (${res.short.join(", ")})`);
   const slot = Slots.acquireSync(path.join(env.PREMIUM_RENDER_LOCK_DIR || require("os").tmpdir(), "premium-render-slots"), Math.max(1, Number(env.PREMIUM_RENDER_MAX_CONCURRENCY) || 1), { waitMs: 600000 });
   if (!slot) return refuse("no premium render slot free");
-  let child;
+  for (const f of DIAGNOSTICS) fs.rmSync(path.join(topicDir(channel, a.topicId), "out", f), { force: true });
+  let child; const t0 = Date.now();
   try {
     child = spawn(process.execPath, [path.join(ROOT, "scripts", "bto-studio", "studio.js"), "--channel", channel.slug, "--topic", a.topicId, "--quality", "final", "--voice", "edge"],
       { cwd: ROOT, env: { ...Shadow.childEnv(env), BTO_PREMIUM_RENDER: "final" }, encoding: "utf8", timeout: 1500000, maxBuffer: 1 << 26 });
   } finally { Slots.release(slot); }
-  if (!child || child.status !== 0) return refuse(`final render failed (${child && child.error ? child.error.code || child.error.message : `exit ${child && child.status}`})`);
+  if (!child || child.status !== 0) {
+    // a crash is not a verdict on the content: the reservation stays for the next run. The return value is null as for
+    // every refusal (a live lane continues); a caller that has no other renderer learns the reason from onRenderFailure
+    const f = renderFailure(channel, a, child, { env, log, tag, seconds: Math.round((Date.now() - t0) / 1000) });
+    if (onRenderFailure) onRenderFailure({ ...f, topicId: a.topicId, slug: a.slug });
+    return refuse(f.reason);
+  }
   const pkgFile = path.join(topicDir(channel, a.topicId), "out", "review-package.json"); const pkg = J(pkgFile);
   if (!pkg || pkg.verdict !== "READY_FOR_HUMAN_REVIEW") return refuse(`package verdict ${pkg ? pkg.verdict : "missing"}`, true);
   if (!pkg.voice || pkg.voice.approved !== true) return refuse("narration is not the approved voice");

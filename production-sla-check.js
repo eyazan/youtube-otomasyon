@@ -257,6 +257,10 @@ async function check(options = {}) {
     automaticRecoveryStarted: options.automaticRecoveryStarted,
   });
   if (youtubeError) result.youtubeError = youtubeError;
+  // a day held for an experiment (lib/experiment-hold.js) is empty on purpose: never recovered, never alerted
+  const hold = (options.hold || require("./lib/experiment-hold").check)(channel.slug);
+  if (hold.held && hold.until) Object.assign(result, { healthy: true, safeToRecover: false, experimentHold: hold.why });
+  else if (hold.held) Object.assign(result, { safeToRecover: false, experimentHold: hold.why });
   return result;
 }
 

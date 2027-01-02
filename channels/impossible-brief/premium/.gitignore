@@ -15,3 +15,6 @@
 # purpose lives in docs/premium-studio/evidence/impossible-brief/ (tracked files here would be rewritten by a shadow run
 # and committed by production even with this rule).
 /*/
+# reservations and refusals are state, not output: without them the next checkout picks a refused topic again
+# (IB-FUT-042, refused in 252 runs from 2026-11-14 to 2026-12-30)
+!/approvals/
